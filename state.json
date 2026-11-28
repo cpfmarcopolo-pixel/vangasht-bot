@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-23T22:54+03:00",
-   "slot": "s10",
-   "item": "s10:شبتون بخیر",
-   "media": "18151578157574297"
-  },
-  {
    "at": "2026-11-24T08:56+03:00",
    "slot": "s1",
    "item": "s1:صبح بخیر",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "18142535089629140"
+  },
+  {
+   "at": "2026-11-28T22:56+03:00",
+   "slot": "s10",
+   "item": "s10:شبتون آروم",
+   "media": "18123115481015845"
   }
  ],
  "media_done": [
@@ -903,7 +903,8 @@
   "1MaeJUPFLjS7dTteFX0KI_kIEz94_hKQy": "2026-11-26T22:53+03:00",
   "1PYFYrwUtX26kTesTdFbf4lsKfAR98xv-": "2026-11-27T08:52+03:00",
   "1oNszGMSMWbyw_bBoDC0-FBSzIuiIK6MR": "2026-11-27T22:52+03:00",
-  "1Pwd6CkDPCaknVySWk0nwWBqbYNudHxsV": "2026-11-28T08:53+03:00"
+  "1Pwd6CkDPCaknVySWk0nwWBqbYNudHxsV": "2026-11-28T08:53+03:00",
+  "1sHvqfM5_y_JTU8lZhV7GVEOoTL4PuJfb": "2026-11-28T22:53+03:00"
  },
  "vlog_i": 11,
  "card_log": {
@@ -3735,7 +3736,7 @@
  },
  "replied_comments": [],
  "s1_g": 21,
- "s10_g": 20,
+ "s10_g": 21,
  "reply_error": {
   "at": "2026-11-22T18:57+03:00",
   "error": "Instagram API error 400 on 17897276169504822/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALh9B3Qk7RZ5UpI8RQsRDNc\"}}"
