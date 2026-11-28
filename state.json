@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-23T18:57+03:00",
-   "slot": "s8",
-   "item": "s8:آبشار مرادیه، رقص ماهی‌ها 🐟",
-   "media": "18232745095336067"
-  },
-  {
    "at": "2026-11-23T20:54+03:00",
    "slot": "s9",
    "item": "todayposts",
@@ -361,6 +355,12 @@
    "slot": "s8",
    "item": "s8:آکدامار، جزیرهٔ عاشقانه‌ها 💙",
    "media": "18079747559460912"
+  },
+  {
+   "at": "2026-11-28T19:39+03:00",
+   "slot": "p2",
+   "item": "tour:edremit4.mp4",
+   "media": "18649814395046491"
   }
  ],
  "media_done": [
@@ -1013,7 +1013,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "لحظهٔ سفال‌گری زوج مسافر در کارگاه غارما",
    "ویدیوی کامل تور کشتی‌های بزرگ تفریحی روی",
    "حال‌وهوای شبانهٔ شهر وان؛ شیرینی، خرید و",
    "ویدیوی تور وان گشت؛ وان با هماهنگی فارسی",
@@ -1032,7 +1031,8 @@
    "ویدیوی دریاچهٔ ارچک؛ لانهٔ فلامینگوهای و",
    "ویدیوی گشت وان گشت؛ جمعهٔ پاییزی",
    "ویدیوی کامل یکی از تورهای وان گشت؛ حال‌و",
-   "ویدیوی کامل تور کشتی‌های بزرگ تفریحی وان"
+   "ویدیوی کامل تور کشتی‌های بزرگ تفریحی وان",
+   "ساحل ادرمیت در یک روز ابری و آرام؛ اسکله"
   ]
  },
  "s4_i": 5,
@@ -3683,6 +3683,34 @@
    "text_pos": "",
    "dur": 0,
    "v": 4
+  },
+  "1oHPxw6ohK4qhdVV8s-IN6Le57YP8Xaw-": {
+   "text": "VAN\nRüya gibi …",
+   "greeting": "",
+   "other_page": true,
+   "page": "@vanbuyuksehir65",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "مناظر وان در روز: دریاچهٔ وان و کوه‌های برفی از کشتی، کلیسای قدیمی، مسیر برفی، آبشار و صبحانهٔ ترکی",
+   "place": "آبشار مرادیه",
+   "text_pos": "middle",
+   "dur": 15.14,
+   "v": 4
+  },
+  "1u4e01ihl2jJjS7ytdKEUCGG00sJ2r2Wa": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "ساحل ادرمیت وان در روزی ابری و آرام؛ دریاچه، اسکلهٔ شیشه‌ای، کوه‌های برفی و آسمان آبی با ابرهای سبک",
+   "place": "ساحل ادرمیت",
+   "text_pos": "",
+   "dur": 25.35,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -3702,7 +3730,8 @@
   "cpfmarco_884d04392c76419fa7031665f87a6735.mp4": "Recep DAĞ Drone Photography & Video (rec",
   "Ins2916310794_d6c1801330ba4476b8d2ec5fe666c5f4.mp4": "@muzaffer_ss",
   "vankalesi2.mp4": "@zeus_rentacar, @lezgin.delen",
-  "adiradasi.mp4": "@mert_usluu"
+  "adiradasi.mp4": "@mert_usluu",
+  "vangezi3.mp4": "@vanbuyuksehir65"
  },
  "replied_comments": [],
  "s1_g": 21,
@@ -3776,10 +3805,11 @@
   "1_4HkGc9K_zNiBqCg1QmzAUFtsy9sMPgw": "2026-11-26T18:38+03:00",
   "1_7vOZUqThy84BPeLJQrp8l-741pQ7EJL": "2026-11-27T12:38+03:00",
   "1Xy8SbkHxKMDj0fee7t1r4hjFnq0YVVD_": "2026-11-27T19:38+03:00",
-  "1PSQD1At-fbQ-7AYSjlZ31YXjLnhJsdqY": "2026-11-28T12:38+03:00"
+  "1PSQD1At-fbQ-7AYSjlZ31YXjLnhJsdqY": "2026-11-28T12:38+03:00",
+  "1u4e01ihl2jJjS7ytdKEUCGG00sJ2r2Wa": "2026-11-28T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-11-28T12:37+03:00",
+  "at": "2026-11-28T19:37+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -3819,6 +3849,6 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "vangezi.mp4"
+  "chosen": "edremit4.mp4"
  }
 }
