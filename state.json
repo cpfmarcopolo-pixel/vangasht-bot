@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-25T20:56+03:00",
-   "slot": "s9",
-   "item": "todayposts",
-   "media": "18127528139515947"
-  },
-  {
    "at": "2026-11-25T22:56+03:00",
    "slot": "s10",
    "item": "s10:شبتون آروم",
@@ -361,6 +355,12 @@
    "slot": "p2",
    "item": "tour:edremit1.mp4",
    "media": "18139745587677409"
+  },
+  {
+   "at": "2026-11-30T20:55+03:00",
+   "slot": "s9",
+   "item": "todayposts",
+   "media": "18025586700200150"
   }
  ],
  "media_done": [
@@ -790,7 +790,7 @@
   "x7262"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-11-29T17:23+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-11-30T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-11-30T11:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-11-30T17:24+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-11-29T20:53+03:00",
