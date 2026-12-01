@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-26T11:04+03:00",
-   "slot": "s2",
-   "item": "rates",
-   "media": "18027428255947889"
-  },
-  {
    "at": "2026-11-26T11:58+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبحتون قشنگ",
    "media": "18661120258028545"
+  },
+  {
+   "at": "2026-12-01T11:03+03:00",
+   "slot": "s2",
+   "item": "rates",
+   "media": "18127888462809947"
   }
  ],
  "media_done": [
@@ -798,7 +798,7 @@
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
  },
  "rates_last": {
-  "1sN04QtH7pRQy0As5B7YNmKUyxxRmmrLW": "2026-11-23T11:01+03:00",
+  "1sN04QtH7pRQy0As5B7YNmKUyxxRmmrLW": "2026-12-01T11:01+03:00",
   "16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "13cti3LWYsXUCr-0K14bJGiYd5GMOfRM_": "2026-11-24T11:01+03:00",
   "1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00",
