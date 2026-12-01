@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-26T22:55+03:00",
-   "slot": "s10",
-   "item": "s10:شبتون بخیر",
-   "media": "18076788299599148"
-  },
-  {
    "at": "2026-11-27T08:58+03:00",
    "slot": "s1",
    "item": "s1:صبح بخیر",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "18134314363838863"
+  },
+  {
+   "at": "2026-12-01T22:56+03:00",
+   "slot": "s10",
+   "item": "s10:شبتون آروم",
+   "media": "18135899935759001"
   }
  ],
  "media_done": [
@@ -920,7 +920,8 @@
   "15HXBt6oj1huF1f-M3RRD5dXBpvhi_PUd": "2026-11-30T08:52+03:00",
   "1nPlCidBdtOolOGUweX_xoB7LmgvL9H96": "2026-11-30T22:53+03:00",
   "1b-xLoFWWqZoCno5J3cET1QA1yMgkf8j3": "2026-12-01T08:53+03:00",
-  "1XlBt5DiSvTEjV01-5MGJ3C9jG_DXWRev": "2026-12-01T08:53+03:00"
+  "1XlBt5DiSvTEjV01-5MGJ3C9jG_DXWRev": "2026-12-01T08:53+03:00",
+  "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": "2026-12-01T22:53+03:00"
  },
  "vlog_i": 9,
  "card_log": {
@@ -3925,6 +3926,20 @@
    "text_pos": "bottom",
    "dur": 37.3,
    "v": 4
+  },
+  "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "شب، پیاده‌رو و پل دریایی منحنی با نرده‌های شیشه‌ای کنار دریا، تابلوی نورانی EDREMIT و چراغ‌های شهر در دوردست",
+   "place": "ساحل ادرمیت",
+   "text_pos": "",
+   "dur": 21.2,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -3951,7 +3966,7 @@
  },
  "replied_comments": [],
  "s1_g": 24,
- "s10_g": 23,
+ "s10_g": 24,
  "reply_error": {
   "at": "2026-11-22T18:57+03:00",
   "error": "Instagram API error 400 on 17897276169504822/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALh9B3Qk7RZ5UpI8RQsRDNc\"}}"
