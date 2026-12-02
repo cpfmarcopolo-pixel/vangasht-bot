@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-27T17:27+03:00",
-   "slot": "s7",
-   "item": "vlog",
-   "media": "18071916671782093"
-  },
-  {
    "at": "2026-11-27T18:59+03:00",
    "slot": "s8",
    "item": "s8:سوبهان، قلهٔ برفیِ وان 🏔",
@@ -361,6 +355,12 @@
    "slot": "s6",
    "item": "s6:قلعهٔ وان چند ساله‌ست؟",
    "media": "17946447615380251"
+  },
+  {
+   "at": "2026-12-02T17:27+03:00",
+   "slot": "s7",
+   "item": "vlog",
+   "media": "18124428601981997"
   }
  ],
  "media_done": [
@@ -700,18 +700,18 @@
   "d:1Et1GhmpPzilx9shDBvGfjvEkY1IpPTpT": 3,
   "d:1TPtbt_nYLIfLHMmfkvcMvcpHSI00JmcS": 4,
   "d:1OoRbxYjyTC6WVxfGC8P4Nha-NCz5KKuM": 4,
-  "d:1LUS2KGebMWKSX95u4c84jngFqn5RI6aS": 3,
-  "d:13bOQqlct_BhSsZk2lqI9ZZ7jNm3VlWfA": 3,
-  "d:1g_4XUI_tnz_zaKnhtzhw_fBRE7rFSzmP": 3,
-  "d:1SMQd59gCOURJXYVPEph8elgWzMnk3kcl": 3,
-  "d:1-tKUE4bwpjwueAMqH2CuNgqXKuK-SoFq": 3,
-  "d:1RV-O6fck5bEk50XFGQqi_LZBMXDkftZJ": 3,
+  "d:1LUS2KGebMWKSX95u4c84jngFqn5RI6aS": 4,
+  "d:13bOQqlct_BhSsZk2lqI9ZZ7jNm3VlWfA": 4,
+  "d:1g_4XUI_tnz_zaKnhtzhw_fBRE7rFSzmP": 4,
+  "d:1SMQd59gCOURJXYVPEph8elgWzMnk3kcl": 4,
+  "d:1-tKUE4bwpjwueAMqH2CuNgqXKuK-SoFq": 4,
+  "d:1RV-O6fck5bEk50XFGQqi_LZBMXDkftZJ": 4,
   "d:1WMJt9ZsyomotgQrBPBDMhXwFJHFdVRp_": 3,
   "d:1nm2pR6sVRiTTyWBoYwnvtN_APOpt_9jx": 3,
   "d:1Z52qgrjrHI1dTms25GxptH7UzkPhlO3Q": 3,
   "d:1EPN55-G4G9t78ziYe773YyjcDpH8A7wH": 3,
-  "d:1mePUmImfWrgYTX5cnwr63_mL6onmnUbt": 3,
-  "d:1pKEXyl32R0XgNeOVH_CIhojAv0c8g2CR": 3,
+  "d:1mePUmImfWrgYTX5cnwr63_mL6onmnUbt": 4,
+  "d:1pKEXyl32R0XgNeOVH_CIhojAv0c8g2CR": 4,
   "d:1y6K-Z3UuGYVaJ3Kdt2v5aak02JA5FeoU": 3,
   "d:14Vf6BA1cScJINaXlmdilwB6K0WQefZ_U": 3,
   "d:1VbyElVmizVxZOSyXL2bgr4pmS8pGrcfE": 3,
@@ -763,34 +763,34 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 2
  },
  "pexels_used": [
-  "x50622",
-  "x371424",
-  "x149938",
-  "x273476",
-  "x11284",
+  "x236256",
+  "x25",
+  "x267036",
   "x4730",
-  "x34971",
+  "x173358",
+  "x7262",
+  "x170912",
   "x79899",
   "x381054",
-  "x156103",
-  "x173358",
-  "x25",
-  "x2576",
-  "x119190",
-  "x118768",
-  "x236256",
+  "x50622",
+  "x34971",
   "x140186",
-  "x84906",
-  "x71747",
-  "x31550",
-  "x267036",
-  "x170912",
-  "x222349",
+  "x2576",
+  "x118768",
+  "x119190",
+  "x371424",
   "x67201",
-  "x7262"
+  "x273476",
+  "x71747",
+  "x11284",
+  "x149938",
+  "x222349",
+  "x84906",
+  "x156103",
+  "x31550"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-01T20:53+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-02T17:23+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-02T12:38+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-02T14:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-02T11:53+03:00",
@@ -923,7 +923,7 @@
   "1XlBt5DiSvTEjV01-5MGJ3C9jG_DXWRev": "2026-12-01T08:53+03:00",
   "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": "2026-12-01T22:53+03:00"
  },
- "vlog_i": 12,
+ "vlog_i": 5,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -3953,6 +3953,20 @@
    "place": "ساحل وان",
    "text_pos": "top",
    "dur": 14.51,
+   "v": 4
+  },
+  "1g_4XUI_tnz_zaKnhtzhw_fBRE7rFSzmP": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": false,
+   "own_boxes": [],
+   "ar": 0.75,
+   "scene": "خرابهٔ سنگی یک کلیسای تاریخی روی تپه، با دو نفر مقابلش، یکی در ورودی و یکی در حال عکس‌گرفتن؛ روز و آسمان آبی",
+   "place": "",
+   "text_pos": "",
+   "dur": 0,
    "v": 4
   }
  },
