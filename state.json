@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-27T20:55+03:00",
-   "slot": "s9",
-   "item": "todayposts",
-   "media": "18111914840578632"
-  },
-  {
    "at": "2026-11-27T22:57+03:00",
    "slot": "s10",
    "item": "s10:شب بخیر",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "17932704888181573"
+  },
+  {
+   "at": "2026-12-02T22:58+03:00",
+   "slot": "s10",
+   "item": "s10:شبتون بخیر",
+   "media": "18124078252949330"
   }
  ],
  "media_done": [
@@ -921,7 +921,8 @@
   "1nPlCidBdtOolOGUweX_xoB7LmgvL9H96": "2026-11-30T22:53+03:00",
   "1b-xLoFWWqZoCno5J3cET1QA1yMgkf8j3": "2026-12-01T08:53+03:00",
   "1XlBt5DiSvTEjV01-5MGJ3C9jG_DXWRev": "2026-12-01T08:53+03:00",
-  "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": "2026-12-01T22:53+03:00"
+  "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": "2026-12-01T22:53+03:00",
+  "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00"
  },
  "vlog_i": 5,
  "card_log": {
@@ -3968,6 +3969,20 @@
    "text_pos": "",
    "dur": 0,
    "v": 4
+  },
+  "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "نمای هوایی شب از دیوارهای نورپردازی‌شدهٔ قلعه‌ای روی صخره و شهر پرنور در پس‌زمینه",
+   "place": "قلعهٔ وان",
+   "text_pos": "",
+   "dur": 26.26,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -3994,7 +4009,7 @@
  },
  "replied_comments": [],
  "s1_g": 25,
- "s10_g": 24,
+ "s10_g": 25,
  "reply_error": {
   "at": "2026-11-22T18:57+03:00",
   "error": "Instagram API error 400 on 17897276169504822/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALh9B3Qk7RZ5UpI8RQsRDNc\"}}"
