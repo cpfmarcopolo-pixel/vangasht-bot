@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-29T20:56+03:00",
-   "slot": "s9",
-   "item": "todayposts",
-   "media": "18647330611016908"
-  },
-  {
    "at": "2026-11-29T22:55+03:00",
    "slot": "s10",
    "item": "s10:شبتون بخیر",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "18100892474442870"
+  },
+  {
+   "at": "2026-12-04T22:54+03:00",
+   "slot": "s10",
+   "item": "s10:شبتون آروم",
+   "media": "18101387987553777"
   }
  ],
  "media_done": [
@@ -813,7 +813,7 @@
   "1xxSw_v73UWHsKmVlYum4Uynd34GsMyQO": "2026-12-03T14:23+03:00",
   "1iwmldzc5FeV2O901Psyy0ec-ToCbJhT2": "2026-11-28T15:52+03:00",
   "1o8hbi7E2vAtMtsMU6a7GeQQhmSEYCClV": "2026-11-21T18:52+03:00",
-  "1gwYcT8y4c6oNyO7zRqCKWKLkrKa0fDP8": "2026-11-05T01:54+03:00",
+  "1gwYcT8y4c6oNyO7zRqCKWKLkrKa0fDP8": "2026-12-04T22:52+03:00",
   "1G9DLnYaWoH8yTpJJvcwFRvTOhC9FFrK7": "2026-12-03T08:53+03:00",
   "1lpZ82SZHRhiU7wmo0kGWV9O587NMeLRz": "2026-12-03T11:01+03:00",
   "1cFbuOWVaetKLwBJ4q5btcoEE50TfA1c9": "2026-12-04T14:23+03:00",
@@ -1109,7 +1109,11 @@
    "music": true,
    "own_boxes": [],
    "ar": 0.5555555555555556,
-   "v": 3
+   "scene": "خیابان سنگ‌فرش شبانهٔ شهری توریستی با تپه‌های صخره‌ای مخروطی، چراغ‌های تزئینی، کافه و ماشین‌های پارک‌شده",
+   "place": "",
+   "text_pos": "",
+   "dur": 34.07,
+   "v": 4
   },
   "1K2TYZ5nPFIOpNiuLTrUgj8WA-DwLbtcw": {
    "text": "",
@@ -4071,7 +4075,7 @@
  },
  "replied_comments": [],
  "s1_g": 27,
- "s10_g": 26,
+ "s10_g": 27,
  "reply_error": {
   "at": "2026-11-22T18:57+03:00",
   "error": "Instagram API error 400 on 17897276169504822/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALh9B3Qk7RZ5UpI8RQsRDNc\"}}"
