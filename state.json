@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-30T15:55+03:00",
-   "slot": "s6",
-   "item": "s6:بهارِ وان؛ آبشار یا یاس؟ 🌸",
-   "media": "18407079424205594"
-  },
-  {
    "at": "2026-11-30T17:29+03:00",
    "slot": "s7",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s6",
    "item": "s6:غروب ساحل، چشمت اول کجا می‌ره؟",
    "media": "18118646108108442"
+  },
+  {
+   "at": "2026-12-05T17:27+03:00",
+   "slot": "s7",
+   "item": "vlog",
+   "media": "18002840577105474"
   }
  ],
  "media_done": [
@@ -729,8 +729,8 @@
   "d:1_zSmMoyMGFlQBGMALSCYipZEVVU3_fM7": 4,
   "d:1dJNml14ZPtp6CRymng7ztfWT_OB0ReuO": 4,
   "d:1mm9NaaqAu3Mb-ZI9vCf7cncO-2IUjYp9": 4,
-  "d:1pZShAFG5TewYd_zEjIM_oC-DRbr557z3": 3,
-  "d:1RRRSI3VhtoC6qUIQ8jJ5ClHvF0XWybi9": 3,
+  "d:1pZShAFG5TewYd_zEjIM_oC-DRbr557z3": 4,
+  "d:1RRRSI3VhtoC6qUIQ8jJ5ClHvF0XWybi9": 4,
   "d:1pmrroHbK07iOqDXqVY-2qOyIhQJt62C_": 3,
   "d:1LyOsA_-v6si4Gk7w0QdpWhmHodt3oaJ8": 3,
   "d:15HYZbAJINWRhZVtKk-1dXM3oLDqY3Ujs": 3,
@@ -739,12 +739,12 @@
   "d:111Oc5TIdiXCIo49Ogo3HJmp-KWHi9h01": 3,
   "d:1AYuyHl9vicHg84Jx1VuvlXs8eJD2gtVP": 3,
   "d:1QSbvETkTHk0SwjLBZgH1uzy5q3jMl4Pm": 3,
-  "d:1kKLqjKHcVxZlmWoMS1NXs42bqXMSo9u3": 3,
-  "d:1E0MGaPnMeV0TWbQYcfTA2ooOI4cXaMzO": 3,
-  "d:1Xyu2gMwNrtsblYdDUD3EtWxWC-blBSpp": 3,
-  "d:1t68rAzmW6BBebqhGBaFEBmeIcWHhs3kd": 3,
-  "d:1sOYeGk8T7gPqV2Bmk3KmjNHHB9ngY92K": 3,
-  "d:1Lj01z_9LlQ6Es-tWqTdO7PHUwIEdPL95": 3,
+  "d:1kKLqjKHcVxZlmWoMS1NXs42bqXMSo9u3": 4,
+  "d:1E0MGaPnMeV0TWbQYcfTA2ooOI4cXaMzO": 4,
+  "d:1Xyu2gMwNrtsblYdDUD3EtWxWC-blBSpp": 4,
+  "d:1t68rAzmW6BBebqhGBaFEBmeIcWHhs3kd": 4,
+  "d:1sOYeGk8T7gPqV2Bmk3KmjNHHB9ngY92K": 4,
+  "d:1Lj01z_9LlQ6Es-tWqTdO7PHUwIEdPL95": 4,
   "d:13Yxm1I_TVcK0HUNVpQ89oOJlZS6bFFLN": 3,
   "d:1Wpt_lkK8n8_iIvCvEbH5cTEoBg3xXzI5": 3,
   "d:1ehQKeKZsg_P2mUxPw8qp2g4FXrvnN5dX": 3,
@@ -764,36 +764,36 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 3
  },
  "pexels_used": [
-  "x149938",
   "x371424",
   "x25",
-  "x2576",
-  "x236256",
-  "x170912",
-  "x4730",
-  "x31550",
-  "x11284",
-  "x381054",
-  "x222349",
-  "x173358",
-  "x273476",
-  "x7262",
-  "x140186",
   "x79899",
-  "x84906",
-  "x71747",
-  "x118768",
+  "x236256",
+  "x31550",
   "x267036",
-  "x156103",
-  "x50622",
+  "x11284",
   "x34971",
+  "x156103",
+  "x2576",
+  "x119190",
+  "x118768",
+  "x71747",
+  "x170912",
+  "x149938",
+  "x273476",
+  "x381054",
+  "x7262",
+  "x84906",
   "x67201",
-  "x119190"
+  "x50622",
+  "x4730",
+  "x140186",
+  "x222349",
+  "x173358"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-04T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-05T12:53+03:00",
-  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-04T17:23+03:00",
+  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-05T17:24+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-05T11:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
@@ -925,7 +925,7 @@
   "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": "2026-12-01T22:53+03:00",
   "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00"
  },
- "vlog_i": 10,
+ "vlog_i": 3,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4061,6 +4061,20 @@
    "place": "",
    "text_pos": "",
    "dur": 42.61,
+   "v": 4
+  },
+  "1Xyu2gMwNrtsblYdDUD3EtWxWC-blBSpp": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": false,
+   "own_boxes": [],
+   "ar": 0.75,
+   "scene": "روی باند فرودگاه در روز آفتابی؛ چند نفر از پلهٔ هواپیما پایین می‌آیند، دم و بال هواپیمای ترکیش و دو هواپیمای ای‌جت دور‌تر دیده می‌شود.",
+   "place": "",
+   "text_pos": "",
+   "dur": 0,
    "v": 4
   }
  },
