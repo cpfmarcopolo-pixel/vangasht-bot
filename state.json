@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-11-30T08:55+03:00",
-   "slot": "s1",
-   "item": "s1:صبح بخیر",
-   "media": "18001353600100531"
-  },
-  {
    "at": "2026-11-30T11:06+03:00",
    "slot": "s2",
    "item": "rates",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبحتون بخیر",
    "media": "18113299790215042"
+  },
+  {
+   "at": "2026-12-05T11:05+03:00",
+   "slot": "s2",
+   "item": "rates",
+   "media": "17933031876430309"
   }
  ],
  "media_done": [
@@ -837,7 +837,7 @@
   "17NLbxH1YE108G2mpAfNTBgSW-BK157qB": "2026-11-28T14:22+03:00",
   "1JdNZ1_m7HAT-UsnYmmJwKBdTsVC_f4Ml": "2026-11-07T22:52+03:00",
   "1CkIDqkGc9W8k3aSOu8AyQbYlw32Qn8yc": "2026-11-08T08:52+03:00",
-  "1eK3PtbuoL0e93x7mvCSaawdpmP_0T_If": "2026-11-27T11:01+03:00",
+  "1eK3PtbuoL0e93x7mvCSaawdpmP_0T_If": "2026-12-05T11:01+03:00",
   "19pQrJrvnsddjJXra_8iZYUDx2XuVgm74": "2026-11-29T14:23+03:00",
   "15enA_QM7wwUuYBTWBcUgI3-tcjgY8mG1": "2026-11-30T14:23+03:00",
   "11v-zlnAP32dT7cZe8Ix3quLeWsaKyA7Z": "2026-12-02T15:53+03:00",
