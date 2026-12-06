@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-01T11:03+03:00",
-   "slot": "s2",
-   "item": "rates",
-   "media": "18127888462809947"
-  },
-  {
    "at": "2026-12-01T11:56+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s2",
    "item": "rates",
    "media": "17887617507528387"
+  },
+  {
+   "at": "2026-12-06T11:57+03:00",
+   "slot": "s3",
+   "item": "vlog",
+   "media": "18123173483004163"
   }
  ],
  "media_done": [
@@ -639,7 +639,7 @@
   "d:1PwHVAY7MeGcEkDET3fZYMWzfWzvZJfMz": 4,
   "d:11Do1EatdSuSKZVVwYdLAW9mBmZeCounP": 4,
   "d:12JwOz4uxPQYTMoi8xyBKDpDWPpx2TYf0": 4,
-  "d:1MBdeSYRkbiGnZ94EKUv5ABUw7lazMSj1": 3,
+  "d:1MBdeSYRkbiGnZ94EKUv5ABUw7lazMSj1": 4,
   "d:1poTvlvN-PsJ7tYdIWLLg6Eb55b8kuHr3": 8,
   "d:1XXPmSKgZefrKBOGiDkECLEdZT6Ya7PgT": 8,
   "d:12BZ_878euoOPlDXiLpdKo3HJ0SCXWVYU": 8,
@@ -647,13 +647,13 @@
   "d:1-FVfIeiZZjXFJAzJ5gMN5MVC9fpT6_9n": 8,
   "d:17hKiV-WnBt1mRwctml8gDA-1w8Zc9BOB": 8,
   "d:1IrRS6actyxKTVFTaMyP0Y5ywOSa5NJ5K": 8,
-  "d:1IfLfe4mk-IqOIQfMH5GbmHbt6dMofPI4": 3,
-  "d:1BAzcC5cJo8RuCDQGRJhvpJkG0ST_4ohZ": 3,
-  "d:1tBlkQmkQ2xPHTJAPkhabCvnR5Sr6d-fH": 3,
-  "d:1mb12MD-aoGWdPKlTrEVG1joZOPPE_i4Y": 3,
-  "d:1n1txnHN0mye-4vKpEm0ISy3Ts_NDLfiU": 3,
-  "d:1bDgVWWnG5aIspEdaPExCcujAepvMjEZU": 3,
-  "d:1hSllDF9-sic6ZUoRtqP0Xhf_mREB4Nl4": 3,
+  "d:1IfLfe4mk-IqOIQfMH5GbmHbt6dMofPI4": 4,
+  "d:1BAzcC5cJo8RuCDQGRJhvpJkG0ST_4ohZ": 4,
+  "d:1tBlkQmkQ2xPHTJAPkhabCvnR5Sr6d-fH": 4,
+  "d:1mb12MD-aoGWdPKlTrEVG1joZOPPE_i4Y": 4,
+  "d:1n1txnHN0mye-4vKpEm0ISy3Ts_NDLfiU": 4,
+  "d:1bDgVWWnG5aIspEdaPExCcujAepvMjEZU": 4,
+  "d:1hSllDF9-sic6ZUoRtqP0Xhf_mREB4Nl4": 4,
   "d:1CvUTnXD3QUZ8hQK9yL8jFy3j_f1kUx1k": 3,
   "d:1vbtxtSE2TV6B6zcn-1iWcb2p6h19RTN9": 7,
   "d:1OwkaSEMVxmoonpwNJeywCs00IWMaK4Oq": 4,
@@ -764,37 +764,37 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 3
  },
  "pexels_used": [
-  "x371424",
-  "x25",
-  "x79899",
-  "x236256",
-  "x31550",
-  "x267036",
-  "x11284",
-  "x34971",
-  "x156103",
-  "x2576",
-  "x119190",
-  "x118768",
-  "x71747",
-  "x170912",
-  "x149938",
-  "x273476",
-  "x381054",
   "x7262",
-  "x84906",
+  "x149938",
   "x67201",
-  "x50622",
-  "x4730",
+  "x31550",
+  "x2576",
   "x140186",
+  "x236256",
+  "x84906",
+  "x173358",
+  "x267036",
+  "x34971",
+  "x71747",
+  "x79899",
+  "x11284",
+  "x118768",
+  "x273476",
+  "x25",
+  "x170912",
   "x222349",
-  "x173358"
+  "x4730",
+  "x371424",
+  "x119190",
+  "x156103",
+  "x381054",
+  "x50622"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-05T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-05T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-05T17:24+03:00",
-  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-05T11:53+03:00",
+  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-06T11:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
  },
@@ -925,7 +925,7 @@
   "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": "2026-12-01T22:53+03:00",
   "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00"
  },
- "vlog_i": 3,
+ "vlog_i": 6,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -1297,7 +1297,11 @@
    "music": false,
    "own_boxes": [],
    "ar": 0.75,
-   "v": 3
+   "scene": "اسکلهٔ چوبی نارنجی روی دریاچه با ستون‌های بتنی و حروف بزرگ VAN، در روز آفتابی و آرام، بدون آدم",
+   "place": "ساحل ادرمیت",
+   "text_pos": "",
+   "dur": 0,
+   "v": 4
   },
   "1cFbuOWVaetKLwBJ4q5btcoEE50TfA1c9": {
    "text": "",
