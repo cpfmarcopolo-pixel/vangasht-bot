@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-03T18:58+03:00",
-   "slot": "s8",
-   "item": "s8:حمام ترکی، فقط ویژهٔ بانوان 🧖‍♀️",
-   "media": "17927104332456952"
-  },
-  {
    "at": "2026-12-03T19:40+03:00",
    "slot": "p2",
    "item": "tour:moradiyeselale.mp4",
@@ -361,6 +355,12 @@
    "slot": "s7",
    "item": "vlog",
    "media": "18117457801878960"
+  },
+  {
+   "at": "2026-12-08T18:58+03:00",
+   "slot": "s8",
+   "item": "s8:چارپاناک؛ جزیرهٔ آرام 🌿",
+   "media": "18107942570530194"
   }
  ],
  "media_done": [
@@ -843,16 +843,16 @@
   "19pQrJrvnsddjJXra_8iZYUDx2XuVgm74": "2026-11-29T14:23+03:00",
   "15enA_QM7wwUuYBTWBcUgI3-tcjgY8mG1": "2026-11-30T14:23+03:00",
   "11v-zlnAP32dT7cZe8Ix3quLeWsaKyA7Z": "2026-12-02T15:53+03:00",
-  "1xIAb8pNzW6LDi0fNgkvPBjS5_LSvVWtp": "2026-11-24T18:52+03:00",
+  "1xIAb8pNzW6LDi0fNgkvPBjS5_LSvVWtp": "2026-12-08T18:54+03:00",
   "1fc_rRqd1re4CGcq8e-gN3p60wmYgdqsT": "2026-12-01T14:23+03:00",
   "1sPW3_yStAJDQonT2FUch5LoOPXNUPGl3": "2026-11-08T22:52+03:00",
   "1rUPb0ausPn3yzaZOVQES1DSiLz31BvD2": "2026-12-07T08:53+03:00",
   "1VDE-24ix0DYRvyc0ZVKjz-kz0C18zmeh": "2026-12-06T11:01+03:00",
   "1PQslevjXRiiap_U-hkD09ZoF7HjB0Xn_": "2026-12-03T15:53+03:00",
   "10WuWZaGcRSVxR8xZEVighb58b_f4O1iG": "2026-12-03T15:53+03:00",
-  "1TlrjJvqGOTR44RyUlNV-q8RZrDqf9rhr": "2026-11-24T18:53+03:00",
-  "15RwIzGMNLCEZHhVFaGN2lOC3-rcBpvVA": "2026-11-24T18:53+03:00",
-  "1MBOKD1JCD6RMMpaQ4kcLeJqLDJddHRIE": "2026-11-24T18:53+03:00",
+  "1TlrjJvqGOTR44RyUlNV-q8RZrDqf9rhr": "2026-12-08T18:54+03:00",
+  "15RwIzGMNLCEZHhVFaGN2lOC3-rcBpvVA": "2026-12-08T18:54+03:00",
+  "1MBOKD1JCD6RMMpaQ4kcLeJqLDJddHRIE": "2026-12-08T18:54+03:00",
   "1PCLFToxPUA0cA-UWVjN40H1gf1KFBgkv": "2026-11-09T22:52+03:00",
   "1vc_9WMfXr59VwjePpmbidk6UXqLnVTya": "2026-12-08T08:53+03:00",
   "1JC8rsLHg7MNZhBjl0EbnUIo5GKj9ETFA": "2026-12-07T11:01+03:00",
@@ -1005,7 +1005,6 @@
    "دانستنی گربهٔ وان با چشم‌های دورنگ"
   ],
   "s8": [
-   "ساحل ادرمیت؛ تراس چوبی رو به دریاچه",
    "حمام ترکی ویژهٔ بانوان در وان",
    "خانهٔ گربهٔ وان",
    "جاذبهٔ امروز: جزیرهٔ آکدامار",
@@ -1024,7 +1023,8 @@
    "ساحل ادرمیت",
    "جاذبهٔ امروز: جزیرهٔ آکدامار",
    "جاذبهٔ امروز: دریاچهٔ ارچک",
-   "جاذبهٔ امروز: ماهی‌های پرندهٔ آبشار بهار"
+   "جاذبهٔ امروز: ماهی‌های پرندهٔ آبشار بهار",
+   "جزیرهٔ چارپاناک"
   ],
   "s10": [
    "استوری شب بخیر چهارشنبه ۱۳ آبان",
@@ -1060,7 +1060,7 @@
  },
  "s4_i": 2,
  "s5_i": 2,
- "s8_i": 10,
+ "s8_i": 11,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
    "text": "",
@@ -4140,8 +4140,8 @@
  "s1_g": 31,
  "s10_g": 30,
  "reply_error": {
-  "at": "2026-12-08T17:25+03:00",
-  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-ktNL0qwIw8ZA9Q_0_ooPc\"}}"
+  "at": "2026-12-08T18:58+03:00",
+  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Af6vxvk2fDEiVU-VzCcrGAm\"}}"
  },
  "smart_times": {
   "at": "2026-12-04T08:56+03:00",
