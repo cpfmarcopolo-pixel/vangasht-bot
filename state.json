@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-03T15:56+03:00",
-   "slot": "s6",
-   "item": "s6:رو این تپه، چی‌کار می‌کنی؟ 🌷",
-   "media": "18123216655998348"
-  },
-  {
    "at": "2026-12-03T17:25+03:00",
    "slot": "s7",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "p1",
    "item": "tour:van_omrumun_milad_65_f4d6e4c8f6124b57a8e",
    "media": "18114644954193193"
+  },
+  {
+   "at": "2026-12-08T15:56+03:00",
+   "slot": "s6",
+   "item": "s6:چشم‌هاش دو رنگه 🐾",
+   "media": "18135577996690598"
   }
  ],
  "media_done": [
@@ -875,8 +875,8 @@
   "1IM8F1t-HPmG9v8vpGsYXxWAScZ_Fggr9": "2026-11-13T22:52+03:00",
   "1QzZho0lf0FzeZNSJRP8O692VbUzZ1dGY": "2026-11-14T08:52+03:00",
   "1ijx7vQykVkWaSYbzq7KCoWQ-U-YCPINQ": "2026-11-14T08:52+03:00",
-  "1SBvTS4RHQzAIe0Zh4IMvKtd6om5uc3G0": "2026-11-26T15:52+03:00",
-  "1GXYJQrZXpv1yodSQBkhv7by5x0peCRNu": "2026-11-26T15:52+03:00",
+  "1SBvTS4RHQzAIe0Zh4IMvKtd6om5uc3G0": "2026-12-08T15:53+03:00",
+  "1GXYJQrZXpv1yodSQBkhv7by5x0peCRNu": "2026-12-08T15:53+03:00",
   "1FXt9lbzHEVYfudpg0QOjwZ7_MLakUklM": "2026-11-28T18:52+03:00",
   "1YO4NDbC8pHROirCjXj-gmXGHze_lafqC": "2026-11-14T22:52+03:00",
   "1JsfkqlOpP95SN4VUxZfddkFKwVMr3vU-": "2026-11-15T08:52+03:00",
@@ -983,7 +983,6 @@
    "کف‌بازی و رقص روی عرشه، آبی دریاچه"
   ],
   "s6": [
-   "دانستنی: ماهی مروارید وان و مهاجرت بهاری",
    "سؤال از شما: پاییز وان چه رنگیه؟",
    "دانستنی: گربهٔ وان، چشم‌های دورنگ و علاق",
    "حدس بزن: چرا لالهٔ واژگون سر به زیره (قا",
@@ -1002,7 +1001,8 @@
    "کیا دوست دارن: بهار آکدامار، شکوفهٔ بادا",
    "سؤال از شما: چشمت اول کجا می‌ره؟ غروب سا",
    "آیا می‌دانید؟ بزرگ‌ترین دریاچهٔ ترکیه",
-   "این یا اون؟ بالای صخرهٔ قلعهٔ وان یا پای"
+   "این یا اون؟ بالای صخرهٔ قلعهٔ وان یا پای",
+   "دانستنی گربهٔ وان با چشم‌های دورنگ"
   ],
   "s8": [
    "ساحل ادرمیت؛ تراس چوبی رو به دریاچه",
@@ -4140,8 +4140,8 @@
  "s1_g": 31,
  "s10_g": 30,
  "reply_error": {
-  "at": "2026-12-08T14:40+03:00",
-  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArqYD5MnXlYfEQ1OdAGLIl5\"}}"
+  "at": "2026-12-08T15:56+03:00",
+  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtQidHkGClKfOrnP9SWkUAV\"}}"
  },
  "smart_times": {
   "at": "2026-12-04T08:56+03:00",
