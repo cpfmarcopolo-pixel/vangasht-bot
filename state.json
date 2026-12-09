@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-04T14:29+03:00",
-   "slot": "s5",
-   "item": "s5:آفتاب، موج، یه عرشهٔ رقصان",
-   "media": "18032664644916845"
-  },
-  {
    "at": "2026-12-04T14:44+03:00",
    "slot": "p1",
    "item": "tour:vangasht-xerxes-film-voice.mp4",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:خریدت رو با تخفیف کن 🏷",
    "media": "17957334726340071"
+  },
+  {
+   "at": "2026-12-09T14:26+03:00",
+   "slot": "s5",
+   "item": "s5:آبشار مرادیه، از نزدیک 💧",
+   "media": "18122561627011367"
   }
  ],
  "media_done": [
@@ -835,8 +835,8 @@
   "1-4TXJy0f2BNjoVfbKO0nPbkr0wUkXX20": "2026-12-01T15:53+03:00",
   "1IcxcLSfHQiB684bvYcUkBc9KaaRuGIB3": "2026-12-07T18:54+03:00",
   "1sPp-9i-pKWuCblYPGHmCtgqr0mXP140x": "2026-12-07T18:54+03:00",
-  "1Yy3dDwE5eHIzFq4INlVOtIOunUl-Y_Mr": "2026-11-28T14:22+03:00",
-  "17NLbxH1YE108G2mpAfNTBgSW-BK157qB": "2026-11-28T14:22+03:00",
+  "1Yy3dDwE5eHIzFq4INlVOtIOunUl-Y_Mr": "2026-12-09T14:22+03:00",
+  "17NLbxH1YE108G2mpAfNTBgSW-BK157qB": "2026-12-09T14:23+03:00",
   "1JdNZ1_m7HAT-UsnYmmJwKBdTsVC_f4Ml": "2026-12-08T22:53+03:00",
   "1CkIDqkGc9W8k3aSOu8AyQbYlw32Qn8yc": "2026-12-06T08:53+03:00",
   "1eK3PtbuoL0e93x7mvCSaawdpmP_0T_If": "2026-12-05T11:01+03:00",
@@ -961,7 +961,6 @@
    "کارت تخفیف وان گشت؛ ۱۰٪ تخفیف با اسکن QR"
   ],
   "s5": [
-   "کافهٔ فضای باز، ساز و شادی زیر سایبان‌ها",
    "گیتار و کلارینت در پارک سرسبز، حال‌وهوای",
    "گشت شبانهٔ کشتی تفریحی روی دریاچهٔ وان",
    "تور کشتی‌های بزرگ تفریحی؛ برنامهٔ یک‌روز",
@@ -980,7 +979,8 @@
    "تور آبشار مرادیه؛ چای کنار آبشار",
    "تور فستیوال رنگ؛ دنیا رنگی می‌شه",
    "تور کشتی‌های بزرگ؛ مسیر یک روز کامل از گ",
-   "کف‌بازی و رقص روی عرشه، آبی دریاچه"
+   "کف‌بازی و رقص روی عرشه، آبی دریاچه",
+   "تور آبشار مرادیه؛ از آبشار تا ساحل و روس"
   ],
   "s6": [
    "سؤال از شما: پاییز وان چه رنگیه؟",
@@ -1059,7 +1059,7 @@
   ]
  },
  "s4_i": 3,
- "s5_i": 2,
+ "s5_i": 3,
  "s8_i": 11,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
@@ -4140,8 +4140,8 @@
  "s1_g": 32,
  "s10_g": 31,
  "reply_error": {
-  "at": "2026-12-09T12:56+03:00",
-  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGZiMB7nPWedw1u2c_0KUer\"}}"
+  "at": "2026-12-09T14:26+03:00",
+  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8tDPXHUUWYggW0vR12K_UX\"}}"
  },
  "smart_times": {
   "at": "2026-12-04T08:56+03:00",
