@@ -1,8 +1,10 @@
 {
- "slot": "s2",
- "file": "2026-12-10-s2.jpg",
+ "slot": "s3",
+ "file": null,
  "caption": null,
  "advance": null,
- "item": "ai:تاریخ اورارتویی قلعهٔ وان و توشپا، پایتخ",
- "done": true
+ "item": "vlog",
+ "video": "dl/2026-12-10-s3-ig.mp4",
+ "reel": false,
+ "done": null
 }
