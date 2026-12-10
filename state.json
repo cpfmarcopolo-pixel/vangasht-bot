@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-05T17:27+03:00",
-   "slot": "s7",
-   "item": "vlog",
-   "media": "18002840577105474"
-  },
-  {
    "at": "2026-12-05T18:58+03:00",
    "slot": "s8",
    "item": "s8:کلیسایی میان شکوفه و آب 🌸",
@@ -361,6 +355,12 @@
    "slot": "s6",
    "item": "s6:پنج‌شنبه‌شب، بوی بقلوا",
    "media": "17920885431480795"
+  },
+  {
+   "at": "2026-12-10T17:25+03:00",
+   "slot": "s7",
+   "item": "vlog",
+   "media": "18122809286046590"
   }
  ],
  "media_done": [
@@ -734,10 +734,10 @@
   "d:1buAwYyN1F4AzK4muqRxPIMuTE8Z7Z5nu": 5,
   "d:1zP_WaSVbyfnwkc0DEA6dHOIRT1BS6Anh": 5,
   "d:1_zSmMoyMGFlQBGMALSCYipZEVVU3_fM7": 5,
-  "d:1dJNml14ZPtp6CRymng7ztfWT_OB0ReuO": 4,
-  "d:1mm9NaaqAu3Mb-ZI9vCf7cncO-2IUjYp9": 4,
-  "d:1pZShAFG5TewYd_zEjIM_oC-DRbr557z3": 4,
-  "d:1RRRSI3VhtoC6qUIQ8jJ5ClHvF0XWybi9": 4,
+  "d:1dJNml14ZPtp6CRymng7ztfWT_OB0ReuO": 5,
+  "d:1mm9NaaqAu3Mb-ZI9vCf7cncO-2IUjYp9": 5,
+  "d:1pZShAFG5TewYd_zEjIM_oC-DRbr557z3": 5,
+  "d:1RRRSI3VhtoC6qUIQ8jJ5ClHvF0XWybi9": 5,
   "d:1pmrroHbK07iOqDXqVY-2qOyIhQJt62C_": 3,
   "d:1LyOsA_-v6si4Gk7w0QdpWhmHodt3oaJ8": 3,
   "d:15HYZbAJINWRhZVtKk-1dXM3oLDqY3Ujs": 3,
@@ -746,10 +746,10 @@
   "d:111Oc5TIdiXCIo49Ogo3HJmp-KWHi9h01": 3,
   "d:1AYuyHl9vicHg84Jx1VuvlXs8eJD2gtVP": 3,
   "d:1QSbvETkTHk0SwjLBZgH1uzy5q3jMl4Pm": 3,
-  "d:1kKLqjKHcVxZlmWoMS1NXs42bqXMSo9u3": 4,
-  "d:1E0MGaPnMeV0TWbQYcfTA2ooOI4cXaMzO": 4,
-  "d:1Xyu2gMwNrtsblYdDUD3EtWxWC-blBSpp": 4,
-  "d:1t68rAzmW6BBebqhGBaFEBmeIcWHhs3kd": 4,
+  "d:1kKLqjKHcVxZlmWoMS1NXs42bqXMSo9u3": 5,
+  "d:1E0MGaPnMeV0TWbQYcfTA2ooOI4cXaMzO": 5,
+  "d:1Xyu2gMwNrtsblYdDUD3EtWxWC-blBSpp": 5,
+  "d:1t68rAzmW6BBebqhGBaFEBmeIcWHhs3kd": 5,
   "d:1sOYeGk8T7gPqV2Bmk3KmjNHHB9ngY92K": 4,
   "d:1Lj01z_9LlQ6Es-tWqTdO7PHUwIEdPL95": 4,
   "d:13Yxm1I_TVcK0HUNVpQ89oOJlZS6bFFLN": 3,
@@ -771,36 +771,36 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 3
  },
  "pexels_used": [
-  "x222349",
-  "x273476",
-  "x67201",
-  "x371424",
-  "x4730",
-  "x50622",
-  "x267036",
-  "x25",
+  "x173358",
   "x149938",
-  "x34971",
   "x236256",
-  "x11284",
+  "x381054",
+  "x222349",
   "x2576",
+  "x84906",
   "x140186",
-  "x119190",
-  "x170912",
+  "x67201",
   "x156103",
   "x118768",
-  "x79899",
-  "x31550",
-  "x84906",
-  "x173358",
-  "x381054",
+  "x371424",
+  "x7262",
+  "x11284",
+  "x273476",
   "x71747",
-  "x7262"
+  "x50622",
+  "x31550",
+  "x119190",
+  "x25",
+  "x79899",
+  "x4730",
+  "x267036",
+  "x34971",
+  "x170912"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-09T20:54+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-10T12:53+03:00",
-  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-09T17:23+03:00",
+  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-10T17:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-10T11:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
@@ -933,7 +933,7 @@
   "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00",
   "1oq7_5_ZXAzlgqHUBg3SovfXqiVqMHwop": "2026-12-06T22:53+03:00"
  },
- "vlog_i": 10,
+ "vlog_i": 3,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4116,6 +4116,20 @@
    "text_pos": "",
    "dur": 25.05,
    "v": 4
+  },
+  "1kKLqjKHcVxZlmWoMS1NXs42bqXMSo9u3": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": false,
+   "own_boxes": [],
+   "ar": 0.75,
+   "scene": "هواپیمای ای‌جت روی باند فرودگاه در روزی آفتابی با آسمان آبی، از پشت شیشهٔ پنجره دیده می‌شود.",
+   "place": "",
+   "text_pos": "",
+   "dur": 0,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -4145,8 +4159,8 @@
  "s1_g": 33,
  "s10_g": 32,
  "reply_error": {
-  "at": "2026-12-10T15:56+03:00",
-  "error": "Instagram API error 400 on 17949271758379406/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Au91r4fe4RQzBMp0D5aC8Ns\"}}"
+  "at": "2026-12-10T17:25+03:00",
+  "error": "Instagram API error 400 on 17949271758379406/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Al110IsESIcpJ8d6AYH5ToC\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
