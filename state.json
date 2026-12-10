@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-05T20:54+03:00",
-   "slot": "s9",
-   "item": "todayposts",
-   "media": "17889960588502870"
-  },
-  {
    "at": "2026-12-05T22:55+03:00",
    "slot": "s10",
    "item": "s10:شبتون بخیر",
@@ -361,6 +355,12 @@
    "slot": "p2",
    "item": "tour:van_omrumun_milad_65_a48f05c5415c4cb8b31",
    "media": "18152855035492516"
+  },
+  {
+   "at": "2026-12-10T20:54+03:00",
+   "slot": "s9",
+   "item": "todayposts",
+   "media": "18090633638306741"
   }
  ],
  "media_done": [
@@ -798,7 +798,7 @@
   "x170912"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-09T20:54+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-10T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-10T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-10T17:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-10T11:53+03:00",
@@ -4159,8 +4159,8 @@
  "s1_g": 33,
  "s10_g": 32,
  "reply_error": {
-  "at": "2026-12-10T19:49+03:00",
-  "error": "Instagram API error 400 on 17949271758379406/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYSEelxsPsfBmkJqBV9zakt\"}}"
+  "at": "2026-12-10T20:55+03:00",
+  "error": "Instagram API error 400 on 17949271758379406/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcoST1e6pGxA7xOb_kQBVfL\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
