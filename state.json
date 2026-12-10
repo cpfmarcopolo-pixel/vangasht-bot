@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-05T11:05+03:00",
-   "slot": "s2",
-   "item": "rates",
-   "media": "17933031876430309"
-  },
-  {
    "at": "2026-12-05T11:55+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبحتون قشنگ",
    "media": "17964196095016145"
+  },
+  {
+   "at": "2026-12-10T11:04+03:00",
+   "slot": "s2",
+   "item": "ai:تاریخ اورارتویی قلعهٔ وان و توشپا، پایتخ",
+   "media": "17984937917928965"
   }
  ],
  "media_done": [
@@ -447,6 +447,10 @@
   {
    "day": "2026-11-28",
    "topic": "سه سؤال مهم قبل از رزرو سوئیت مبله در وا"
+  },
+  {
+   "day": "2026-12-10",
+   "topic": "تاریخ اورارتویی قلعهٔ وان و توشپا، پایتخ"
   }
  ],
  "inspo": {
@@ -609,7 +613,8 @@
   "File:050413-VanLake-Turkey-IMG 2736-2.jpg",
   "File:Lake Between Silhouettes.jpg",
   "File:Oxynoemacheilus ercisianus (10.3897-zse.97.62120) Figure 3.jpg",
-  "File:Lake Van and cathedral of the Holy Cross.jpg"
+  "File:Lake Van and cathedral of the Holy Cross.jpg",
+  "File:Ancient citadel of Van - panoramio.jpg"
  ],
  "last_error": {
   "at": "2026-11-04T17:03+03:00",
@@ -4140,8 +4145,8 @@
  "s1_g": 33,
  "s10_g": 32,
  "reply_error": {
-  "at": "2026-12-10T08:56+03:00",
-  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQWcgiCj46o1zQpg_Osd80G\"}}"
+  "at": "2026-12-10T11:04+03:00",
+  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqvlpClatz2S0fcP8q0xCu1\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
