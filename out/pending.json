@@ -1,9 +1,10 @@
 {
- "slot": "s6",
+ "slot": "s7",
  "file": null,
  "caption": null,
  "advance": null,
- "item": "s6:آب دریاچهٔ وان، شوره یا شیرین؟",
- "video": "dl/2026-12-11-s6-ig.mp4",
- "done": true
+ "item": "vlog",
+ "video": "dl/2026-12-11-s7-ig.mp4",
+ "reel": false,
+ "done": null
 }
