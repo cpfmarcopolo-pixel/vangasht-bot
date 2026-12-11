@@ -451,6 +451,10 @@
   {
    "day": "2026-12-10",
    "topic": "تاریخ اورارتویی قلعهٔ وان و توشپا، پایتخ"
+  },
+  {
+   "day": "2026-12-11",
+   "topic": "جمعهٔ زمستانی وان؛ قاب برفی کوه و دریاچه"
   }
  ],
  "inspo": {
@@ -617,10 +621,10 @@
   "File:Ancient citadel of Van - panoramio.jpg"
  ],
  "last_error": {
-  "at": "2026-11-04T17:03+03:00",
-  "slot": "story2",
-  "item": "vangasht-suite-horizontal-1.mp4",
-  "error": "Video upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "at": "2026-12-11T11:03+03:00",
+  "slot": "s2",
+  "item": "ai:جمعهٔ زمستانی وان؛ قاب برفی کوه و دریاچه",
+  "error": "Instagram API error 400 on 17841403083824538/media_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with ID 18,511,733,281,102,795 cannot be found.\",\"error_user_title\":\"Media not found\",\"fbtrace_id\":\"AChiNQ8O-eFX38gFYJjnWGW\"}}"
  },
  "media_fail_count": {
   "gdrive:1uUiPQIh_fONP7XWF-S1htwR98tawnTjz": 1,
@@ -4279,5 +4283,13 @@
    "vangasht-xerxes-film-voice.mp4"
   ],
   "chosen": "van_omrumun_milad_65_a48f05c5415c4cb8b31f1c6cc75f2f61.mp4"
- }
+ },
+ "error_history": [
+  {
+   "at": "2026-12-11T11:03+03:00",
+   "slot": "s2",
+   "item": "ai:جمعهٔ زمستانی وان؛ قاب برفی کوه و دریاچه",
+   "error": "Instagram API error 400 on 17841403083824538/media_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with ID 18,511,733,281,102,795 cannot be found.\",\"error_user_title\":\"Media not found\",\"fbtrace_id\":\"AChiNQ8O-eFX38gFYJjnWGW\"}}"
+  }
+ ]
 }
