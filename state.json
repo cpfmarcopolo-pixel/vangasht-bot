@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-06T11:06+03:00",
-   "slot": "s2",
-   "item": "rates",
-   "media": "17887617507528387"
-  },
-  {
    "at": "2026-12-06T11:57+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبحتون بخیر",
    "media": "18175494220481832"
+  },
+  {
+   "at": "2026-12-11T11:55+03:00",
+   "slot": "s3",
+   "item": "vlog",
+   "media": "18076379054784699"
   }
  ],
  "media_done": [
@@ -707,9 +707,9 @@
   "d:1fPQDdnZmAhjxnuGi3I21o39SpxUWQcGN": 4,
   "d:1mV-FEisDWbkINdz9bofjedu9vKSMfPA0": 4,
   "d:1wP1pr56azhgnIvF4jfF5MzkYd91TtJ9u": 4,
-  "d:1DAAcFJVHLQFHH5APTiJ96P-597lNsoxQ": 3,
-  "d:1TFYfcJIDKHiX3llbL7TQchhErtKTraNn": 3,
-  "d:1Et1GhmpPzilx9shDBvGfjvEkY1IpPTpT": 3,
+  "d:1DAAcFJVHLQFHH5APTiJ96P-597lNsoxQ": 4,
+  "d:1TFYfcJIDKHiX3llbL7TQchhErtKTraNn": 4,
+  "d:1Et1GhmpPzilx9shDBvGfjvEkY1IpPTpT": 4,
   "d:1TPtbt_nYLIfLHMmfkvcMvcpHSI00JmcS": 5,
   "d:1OoRbxYjyTC6WVxfGC8P4Nha-NCz5KKuM": 5,
   "d:1LUS2KGebMWKSX95u4c84jngFqn5RI6aS": 5,
@@ -718,10 +718,10 @@
   "d:1SMQd59gCOURJXYVPEph8elgWzMnk3kcl": 5,
   "d:1-tKUE4bwpjwueAMqH2CuNgqXKuK-SoFq": 5,
   "d:1RV-O6fck5bEk50XFGQqi_LZBMXDkftZJ": 5,
-  "d:1WMJt9ZsyomotgQrBPBDMhXwFJHFdVRp_": 3,
-  "d:1nm2pR6sVRiTTyWBoYwnvtN_APOpt_9jx": 3,
-  "d:1Z52qgrjrHI1dTms25GxptH7UzkPhlO3Q": 3,
-  "d:1EPN55-G4G9t78ziYe773YyjcDpH8A7wH": 3,
+  "d:1WMJt9ZsyomotgQrBPBDMhXwFJHFdVRp_": 4,
+  "d:1nm2pR6sVRiTTyWBoYwnvtN_APOpt_9jx": 4,
+  "d:1Z52qgrjrHI1dTms25GxptH7UzkPhlO3Q": 4,
+  "d:1EPN55-G4G9t78ziYe773YyjcDpH8A7wH": 4,
   "d:1mePUmImfWrgYTX5cnwr63_mL6onmnUbt": 5,
   "d:1pKEXyl32R0XgNeOVH_CIhojAv0c8g2CR": 5,
   "d:1y6K-Z3UuGYVaJ3Kdt2v5aak02JA5FeoU": 5,
@@ -742,7 +742,7 @@
   "d:1mm9NaaqAu3Mb-ZI9vCf7cncO-2IUjYp9": 5,
   "d:1pZShAFG5TewYd_zEjIM_oC-DRbr557z3": 5,
   "d:1RRRSI3VhtoC6qUIQ8jJ5ClHvF0XWybi9": 5,
-  "d:1pmrroHbK07iOqDXqVY-2qOyIhQJt62C_": 3,
+  "d:1pmrroHbK07iOqDXqVY-2qOyIhQJt62C_": 4,
   "d:1LyOsA_-v6si4Gk7w0QdpWhmHodt3oaJ8": 3,
   "d:15HYZbAJINWRhZVtKk-1dXM3oLDqY3Ujs": 3,
   "d:1KfHinz5_yEE54GAKX_3Ye6XR7jMtUl4O": 3,
@@ -775,37 +775,37 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 3
  },
  "pexels_used": [
-  "x173358",
   "x149938",
-  "x236256",
-  "x381054",
-  "x222349",
-  "x2576",
-  "x84906",
-  "x140186",
-  "x67201",
-  "x156103",
-  "x118768",
-  "x371424",
-  "x7262",
-  "x11284",
-  "x273476",
-  "x71747",
   "x50622",
-  "x31550",
-  "x119190",
+  "x7262",
   "x25",
-  "x79899",
-  "x4730",
-  "x267036",
+  "x173358",
+  "x381054",
+  "x119190",
+  "x156103",
+  "x371424",
+  "x273476",
+  "x11284",
+  "x222349",
+  "x118768",
   "x34971",
-  "x170912"
+  "x140186",
+  "x236256",
+  "x67201",
+  "x31550",
+  "x84906",
+  "x79899",
+  "x2576",
+  "x170912",
+  "x71747",
+  "x4730",
+  "x267036"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-10T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-10T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-10T17:23+03:00",
-  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-10T11:53+03:00",
+  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-11T11:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
  },
@@ -937,7 +937,7 @@
   "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00",
   "1oq7_5_ZXAzlgqHUBg3SovfXqiVqMHwop": "2026-12-06T22:53+03:00"
  },
- "vlog_i": 3,
+ "vlog_i": 6,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4166,8 +4166,8 @@
  "s1_g": 34,
  "s10_g": 33,
  "reply_error": {
-  "at": "2026-12-11T08:58+03:00",
-  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALLM2we4rO64pMV_8FizvTs\"}}"
+  "at": "2026-12-11T11:55+03:00",
+  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKrMLreaLU2DEZxXqrZGyWI\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
