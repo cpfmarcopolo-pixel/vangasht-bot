@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-06T14:30+03:00",
-   "slot": "s5",
-   "item": "s5:دنیا رنگی می‌شه 🎨",
-   "media": "17946036603387961"
-  },
-  {
    "at": "2026-12-06T14:45+03:00",
    "slot": "p1",
    "item": "tour:kapadokya_rehber_ferhat_b16b2af19fc34ef3",
@@ -361,6 +355,12 @@
    "slot": "p1",
    "item": "tour:van_omrumun_milad_65_e9a0bd10e833496eb9d",
    "media": "18192263554416311"
+  },
+  {
+   "at": "2026-12-11T14:26+03:00",
+   "slot": "s5",
+   "item": "s5:یه ساز، یه سایه، یه شادی",
+   "media": "18204912709337943"
   }
  ],
  "media_done": [
@@ -850,7 +850,7 @@
   "1CkIDqkGc9W8k3aSOu8AyQbYlw32Qn8yc": "2026-12-06T08:53+03:00",
   "1eK3PtbuoL0e93x7mvCSaawdpmP_0T_If": "2026-12-05T11:01+03:00",
   "19pQrJrvnsddjJXra_8iZYUDx2XuVgm74": "2026-12-10T14:23+03:00",
-  "15enA_QM7wwUuYBTWBcUgI3-tcjgY8mG1": "2026-11-30T14:23+03:00",
+  "15enA_QM7wwUuYBTWBcUgI3-tcjgY8mG1": "2026-12-11T14:24+03:00",
   "11v-zlnAP32dT7cZe8Ix3quLeWsaKyA7Z": "2026-12-02T15:53+03:00",
   "1xIAb8pNzW6LDi0fNgkvPBjS5_LSvVWtp": "2026-12-08T18:54+03:00",
   "1fc_rRqd1re4CGcq8e-gN3p60wmYgdqsT": "2026-12-01T14:23+03:00",
@@ -970,7 +970,6 @@
    "معرفی جاذبه‌ها و تورهای گردشگری وان در س"
   ],
   "s5": [
-   "گشت شبانهٔ کشتی تفریحی روی دریاچهٔ وان",
    "تور کشتی‌های بزرگ تفریحی؛ برنامهٔ یک‌روز",
    "تور کشتی‌های بزرگ؛ رقص روی عرشهٔ زرد در ",
    "تور پارک آبی ساحل ادرمیت؛ ویژهٔ فصل گرم",
@@ -989,7 +988,8 @@
    "تور کشتی‌های بزرگ؛ مسیر یک روز کامل از گ",
    "کف‌بازی و رقص روی عرشه، آبی دریاچه",
    "تور آبشار مرادیه؛ از آبشار تا ساحل و روس",
-   "تور آبشار مرادیه؛ پهنای آبشار روی رود بن"
+   "تور آبشار مرادیه؛ پهنای آبشار روی رود بن",
+   "حال‌وهوای شاد کافه‌ای آفتابی زیر درخت‌ها"
   ],
   "s6": [
    "حدس بزن: چرا لالهٔ واژگون سر به زیره (قا",
@@ -1068,7 +1068,7 @@
   ]
  },
  "s4_i": 5,
- "s5_i": 4,
+ "s5_i": 5,
  "s8_i": 1,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
@@ -4166,8 +4166,8 @@
  "s1_g": 34,
  "s10_g": 33,
  "reply_error": {
-  "at": "2026-12-11T13:42+03:00",
-  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_-_vi-WA1hT-dJTRZDq4gY\"}}"
+  "at": "2026-12-11T14:26+03:00",
+  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"APKMjKANRHOBjYJSoE5Fo-O\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
