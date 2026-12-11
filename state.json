@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-06T18:56+03:00",
-   "slot": "s8",
-   "item": "s8:ارچک؛ دریاچهٔ فلامینگوها 🦩",
-   "media": "18049349948832041"
-  },
-  {
    "at": "2026-12-06T19:42+03:00",
    "slot": "p2",
    "item": "tour:van.gasht.turkiye_5f536099e6ac4d069b15fe",
@@ -361,6 +355,12 @@
    "slot": "s8",
    "item": "s8:قلعهٔ وان، صخرهٔ سه‌هزارساله 🏰",
    "media": "18143793052615939"
+  },
+  {
+   "at": "2026-12-11T19:44+03:00",
+   "slot": "p2",
+   "item": "tour:van_omrumun_milad_65_361b9c7e83d84f38a89",
+   "media": "18171775168488148"
   }
  ],
  "media_done": [
@@ -1045,7 +1045,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "ویدیوی کامل تور پارک آبی وان؛ یک روز پره",
    "ویدیوی گشت وان گشت؛ سه‌شنبه‌ای با حال‌وه",
    "ویدیوی رانندگی کنار ساحل در یک روز آفتاب",
    "ویدیوی نمای هوایی جزیرهٔ چارپاناک در دری",
@@ -1064,7 +1063,8 @@
    "معرفی گشت وان گشت؛ سفر بی‌دغدغه با هماهن",
    "میز ناهار ماهی در کافه‌رستوران، یک روز آ",
    "ساحل سنگریزه‌ای اینکوی در گواش و تور کشت",
-   "تور آبشار مرادیه: آبشار پهن روی رود بندی"
+   "تور آبشار مرادیه: آبشار پهن روی رود بندی",
+   "جزیرهٔ چارپاناک (Çarpanak Adası) در دریا"
   ]
  },
  "s4_i": 5,
@@ -4226,7 +4226,7 @@
   "1bnWEwNsgqDRScVa984f2R3Ay9pnl34zm": "2026-12-10T13:38+03:00",
   "1Dfm61YPfa0oTuK9aPzWxaM8zQuia2SeN": "2026-12-10T19:45+03:00",
   "1K0ww_AS88b6f0G_2c0RRdETHx7pmn_dT": "2026-12-11T13:38+03:00",
-  "1UN6Ow1TsbZhvqltFGDKkeHNbAcd2hpHO": "2026-11-24T12:37+03:00",
+  "1UN6Ow1TsbZhvqltFGDKkeHNbAcd2hpHO": "2026-12-11T19:38+03:00",
   "1DI7jPZdXOQGrlleaMk_BVolOUXuTglSE": "2026-11-24T18:37+03:00",
   "1soe592POsPjSE537yXJDoqtfePwePvnE": "2026-11-25T12:38+03:00",
   "1pMbsfI5K8ykPObWc6mMTzmdGUBVJlD6x": "2026-11-25T18:38+03:00",
@@ -4243,7 +4243,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-01T12:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-11T13:37+03:00",
+  "at": "2026-12-11T19:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4282,7 +4282,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "van_omrumun_milad_65_e9a0bd10e833496eb9d022d3d0c9bd81.mp4"
+  "chosen": "van_omrumun_milad_65_361b9c7e83d84f38a899c2325e294481.mp4"
  },
  "error_history": [
   {
