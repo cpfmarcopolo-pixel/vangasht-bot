@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-07T19:42+03:00",
-   "slot": "p2",
-   "item": "tour:van.gasht.turkiye_b206d3e9339e4c8abaa9b0",
-   "media": "18134296948841389"
-  },
-  {
    "at": "2026-12-07T20:57+03:00",
    "slot": "s9",
    "item": "todayposts",
@@ -361,6 +355,12 @@
    "slot": "p2",
    "item": "tour:celikogluelif_e0dc59e4e99c44df84d452fa43",
    "media": "18122358217811312"
+  },
+  {
+   "at": "2026-12-12T20:54+03:00",
+   "slot": "s9",
+   "item": "todayposts",
+   "media": "18131193229920098"
   }
  ],
  "media_done": [
@@ -807,7 +807,7 @@
   "x11284"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-11T20:54+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-12T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-12T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-12T17:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-12T11:53+03:00",
@@ -4171,8 +4171,8 @@
  "s1_g": 35,
  "s10_g": 34,
  "reply_error": {
-  "at": "2026-12-12T19:46+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AuIKTfo_lp2UyB758CeDmWG\"}}"
+  "at": "2026-12-12T20:54+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AE68aVU0C0zELLTwC8XV2k5\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
