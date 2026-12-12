@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-07T08:58+03:00",
-   "slot": "s1",
-   "item": "s1:صبحتون قشنگ",
-   "media": "18096476222199155"
-  },
-  {
    "at": "2026-12-07T11:06+03:00",
    "slot": "s2",
    "item": "rates",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبح بخیر",
    "media": "18123109361123225"
+  },
+  {
+   "at": "2026-12-12T11:03+03:00",
+   "slot": "s2",
+   "item": "ai:صبحانهٔ وانی؛ سه چیزی که سر سفره نباید ج",
+   "media": "18058365311596384"
   }
  ],
  "media_done": [
@@ -455,6 +455,10 @@
   {
    "day": "2026-12-11",
    "topic": "جمعهٔ زمستانی وان؛ قاب برفی کوه و دریاچه"
+  },
+  {
+   "day": "2026-12-12",
+   "topic": "صبحانهٔ وانی؛ سه چیزی که سر سفره نباید ج"
   }
  ],
  "inspo": {
@@ -4166,8 +4170,8 @@
  "s1_g": 35,
  "s10_g": 34,
  "reply_error": {
-  "at": "2026-12-11T18:58+03:00",
-  "error": "Instagram API error 400 on 17951590725361622/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ay2WIAeBEv_C6-8uRv0ZTGk\"}}"
+  "at": "2026-12-12T11:03+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A14u4ssgACaUAdSbMh_wsgp\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
