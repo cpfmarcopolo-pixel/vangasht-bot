@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-07T11:06+03:00",
-   "slot": "s2",
-   "item": "rates",
-   "media": "18162546760516853"
-  },
-  {
    "at": "2026-12-07T11:56+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s2",
    "item": "ai:صبحانهٔ وانی؛ سه چیزی که سر سفره نباید ج",
    "media": "18058365311596384"
+  },
+  {
+   "at": "2026-12-12T11:55+03:00",
+   "slot": "s3",
+   "item": "vlog",
+   "media": "18121526698822047"
   }
  ],
  "media_done": [
@@ -747,20 +747,20 @@
   "d:1pZShAFG5TewYd_zEjIM_oC-DRbr557z3": 5,
   "d:1RRRSI3VhtoC6qUIQ8jJ5ClHvF0XWybi9": 5,
   "d:1pmrroHbK07iOqDXqVY-2qOyIhQJt62C_": 4,
-  "d:1LyOsA_-v6si4Gk7w0QdpWhmHodt3oaJ8": 3,
-  "d:15HYZbAJINWRhZVtKk-1dXM3oLDqY3Ujs": 3,
-  "d:1KfHinz5_yEE54GAKX_3Ye6XR7jMtUl4O": 3,
-  "d:1FJIhuShpzHZTP2Hu79-fuGDmgHuC9JFL": 3,
-  "d:111Oc5TIdiXCIo49Ogo3HJmp-KWHi9h01": 3,
-  "d:1AYuyHl9vicHg84Jx1VuvlXs8eJD2gtVP": 3,
-  "d:1QSbvETkTHk0SwjLBZgH1uzy5q3jMl4Pm": 3,
+  "d:1LyOsA_-v6si4Gk7w0QdpWhmHodt3oaJ8": 4,
+  "d:15HYZbAJINWRhZVtKk-1dXM3oLDqY3Ujs": 4,
+  "d:1KfHinz5_yEE54GAKX_3Ye6XR7jMtUl4O": 4,
+  "d:1FJIhuShpzHZTP2Hu79-fuGDmgHuC9JFL": 4,
+  "d:111Oc5TIdiXCIo49Ogo3HJmp-KWHi9h01": 4,
+  "d:1AYuyHl9vicHg84Jx1VuvlXs8eJD2gtVP": 4,
+  "d:1QSbvETkTHk0SwjLBZgH1uzy5q3jMl4Pm": 4,
   "d:1kKLqjKHcVxZlmWoMS1NXs42bqXMSo9u3": 5,
   "d:1E0MGaPnMeV0TWbQYcfTA2ooOI4cXaMzO": 5,
   "d:1Xyu2gMwNrtsblYdDUD3EtWxWC-blBSpp": 5,
   "d:1t68rAzmW6BBebqhGBaFEBmeIcWHhs3kd": 5,
   "d:1sOYeGk8T7gPqV2Bmk3KmjNHHB9ngY92K": 5,
   "d:1Lj01z_9LlQ6Es-tWqTdO7PHUwIEdPL95": 5,
-  "d:13Yxm1I_TVcK0HUNVpQ89oOJlZS6bFFLN": 3,
+  "d:13Yxm1I_TVcK0HUNVpQ89oOJlZS6bFFLN": 4,
   "d:1Wpt_lkK8n8_iIvCvEbH5cTEoBg3xXzI5": 3,
   "d:1ehQKeKZsg_P2mUxPw8qp2g4FXrvnN5dX": 3,
   "d:1NES8mP4efVywj2Krz7WjAbGBzrXuzNyj": 3,
@@ -779,37 +779,37 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 3
  },
  "pexels_used": [
+  "x119190",
+  "x34971",
+  "x140186",
   "x25",
-  "x371424",
-  "x267036",
-  "x149938",
-  "x7262",
-  "x67201",
-  "x4730",
-  "x273476",
-  "x31550",
-  "x11284",
+  "x170912",
   "x2576",
+  "x84906",
+  "x31550",
+  "x156103",
+  "x371424",
+  "x118768",
+  "x149938",
+  "x11284",
+  "x273476",
+  "x222349",
+  "x267036",
+  "x50622",
+  "x71747",
+  "x4730",
+  "x67201",
+  "x7262",
+  "x381054",
   "x173358",
   "x79899",
-  "x222349",
-  "x156103",
-  "x140186",
-  "x50622",
-  "x236256",
-  "x119190",
-  "x381054",
-  "x170912",
-  "x118768",
-  "x84906",
-  "x34971",
-  "x71747"
+  "x236256"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-11T20:54+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-11T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-11T17:23+03:00",
-  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-11T11:53+03:00",
+  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-12T11:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
  },
@@ -941,7 +941,7 @@
   "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00",
   "1oq7_5_ZXAzlgqHUBg3SovfXqiVqMHwop": "2026-12-06T22:53+03:00"
  },
- "vlog_i": 9,
+ "vlog_i": 12,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4170,8 +4170,8 @@
  "s1_g": 35,
  "s10_g": 34,
  "reply_error": {
-  "at": "2026-12-12T11:03+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A14u4ssgACaUAdSbMh_wsgp\"}}"
+  "at": "2026-12-12T11:56+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AU3iqa_ngmZnhWG1L_580H5\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
