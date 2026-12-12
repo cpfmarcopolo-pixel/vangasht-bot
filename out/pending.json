@@ -1,8 +1,10 @@
 {
- "slot": "s2",
- "file": "2026-12-12-s2.jpg",
+ "slot": "s3",
+ "file": null,
  "caption": null,
  "advance": null,
- "item": "ai:صبحانهٔ وانی؛ سه چیزی که سر سفره نباید ج",
- "done": true
+ "item": "vlog",
+ "video": "dl/2026-12-12-s3-ig.mp4",
+ "reel": false,
+ "done": null
 }
