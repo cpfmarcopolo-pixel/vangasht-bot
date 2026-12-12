@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-07T11:56+03:00",
-   "slot": "s3",
-   "item": "vlog",
-   "media": "18142176058645610"
-  },
-  {
    "at": "2026-12-07T12:58+03:00",
    "slot": "s4",
    "item": "s4:لیر می‌خوای؟ کارتتو بزن 💳",
@@ -361,6 +355,12 @@
    "slot": "s3",
    "item": "vlog",
    "media": "18121526698822047"
+  },
+  {
+   "at": "2026-12-12T12:55+03:00",
+   "slot": "s4",
+   "item": "s4:سفر به وان، قدم‌به‌قدم 🧭",
+   "media": "18112644737248431"
   }
  ],
  "media_done": [
@@ -622,7 +622,8 @@
   "File:Lake Between Silhouettes.jpg",
   "File:Oxynoemacheilus ercisianus (10.3897-zse.97.62120) Figure 3.jpg",
   "File:Lake Van and cathedral of the Holy Cross.jpg",
-  "File:Ancient citadel of Van - panoramio.jpg"
+  "File:Ancient citadel of Van - panoramio.jpg",
+  "File:050413-VanLake-Turkey-IMG 2751-2.jpg"
  ],
  "last_error": {
   "at": "2026-12-11T11:03+03:00",
@@ -807,7 +808,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-11T20:54+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-11T12:53+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-12T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-11T17:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-12T11:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
@@ -952,7 +953,6 @@
    "شروع هفته؛ پیشنهاد دیدن شهر از بالای قلع"
   ],
   "s4": [
-   "اقامت در وان: هتل بگیریم یا سوئیت؟",
    "راهنمای جزیرهٔ آکدامار: اسکلهٔ گواش، قای",
    "صرافی وان گشت؛ ارز با کارتخوان ایرانی، ب",
    "سوئیت‌های مبلهٔ وان؛ سوئیتی به اندازهٔ ج",
@@ -971,7 +971,8 @@
    "سوئیت‌های مبلهٔ وان",
    "کارت تخفیف وان گشت؛ ۱۰٪ تخفیف با اسکن QR",
    "راهنمای جیبی سفر به وان؛ دیدنی، خرید، غذ",
-   "معرفی جاذبه‌ها و تورهای گردشگری وان در س"
+   "معرفی جاذبه‌ها و تورهای گردشگری وان در س",
+   "راهنمای کامل سفر به وان ترکیه برای ایران"
   ],
   "s5": [
    "تور کشتی‌های بزرگ تفریحی؛ برنامهٔ یک‌روز",
@@ -1071,7 +1072,7 @@
    "جزیرهٔ چارپاناک (Çarpanak Adası) در دریا"
   ]
  },
- "s4_i": 5,
+ "s4_i": 6,
  "s5_i": 5,
  "s8_i": 2,
  "clip_info": {
@@ -4170,8 +4171,8 @@
  "s1_g": 35,
  "s10_g": 34,
  "reply_error": {
-  "at": "2026-12-12T11:56+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AU3iqa_ngmZnhWG1L_580H5\"}}"
+  "at": "2026-12-12T12:55+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"At4mJvkMQ_PS1UmIN8XebFU\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
