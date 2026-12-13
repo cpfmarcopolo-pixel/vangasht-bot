@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-08T11:57+03:00",
-   "slot": "s3",
-   "item": "vlog",
-   "media": "18151253551585419"
-  },
-  {
    "at": "2026-12-08T12:56+03:00",
    "slot": "s4",
    "item": "s4:یه خونهٔ گرم تو وان 🏡",
@@ -361,6 +355,12 @@
    "slot": "s3",
    "item": "vlog",
    "media": "18137168726488783"
+  },
+  {
+   "at": "2026-12-13T12:56+03:00",
+   "slot": "s4",
+   "item": "s4:کجای وان خرید کنیم؟",
+   "media": "18082147259777751"
   }
  ],
  "media_done": [
@@ -623,7 +623,8 @@
   "File:Oxynoemacheilus ercisianus (10.3897-zse.97.62120) Figure 3.jpg",
   "File:Lake Van and cathedral of the Holy Cross.jpg",
   "File:Ancient citadel of Van - panoramio.jpg",
-  "File:050413-VanLake-Turkey-IMG 2751-2.jpg"
+  "File:050413-VanLake-Turkey-IMG 2751-2.jpg",
+  "File:050413-VanLake-Turkey-IMG 2749-2.jpg"
  ],
  "last_error": {
   "at": "2026-12-11T11:03+03:00",
@@ -808,7 +809,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-12T20:53+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-12T12:53+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-13T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-12T17:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-13T11:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
@@ -953,7 +954,6 @@
    "شروع هفته؛ پیشنهاد دیدن شهر از بالای قلع"
   ],
   "s4": [
-   "راهنمای جزیرهٔ آکدامار: اسکلهٔ گواش، قای",
    "صرافی وان گشت؛ ارز با کارتخوان ایرانی، ب",
    "سوئیت‌های مبلهٔ وان؛ سوئیتی به اندازهٔ ج",
    "کارت تخفیف وان گشت؛ خرید شیرین‌تر با QR ",
@@ -972,7 +972,8 @@
    "کارت تخفیف وان گشت؛ ۱۰٪ تخفیف با اسکن QR",
    "راهنمای جیبی سفر به وان؛ دیدنی، خرید، غذ",
    "معرفی جاذبه‌ها و تورهای گردشگری وان در س",
-   "راهنمای کامل سفر به وان ترکیه برای ایران"
+   "راهنمای کامل سفر به وان ترکیه برای ایران",
+   "خرید در وان: خیابان‌ها و مراکز خرید"
   ],
   "s5": [
    "تور کشتی‌های بزرگ؛ رقص روی عرشهٔ زرد در ",
@@ -1072,7 +1073,7 @@
    "بازار روس‌ها (Rus Pazari) در یک روز ابری"
   ]
  },
- "s4_i": 6,
+ "s4_i": 7,
  "s5_i": 1,
  "s8_i": 3,
  "clip_info": {
@@ -4171,8 +4172,8 @@
  "s1_g": 36,
  "s10_g": 35,
  "reply_error": {
-  "at": "2026-12-13T11:57+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AL6aiseeb88bVezo4azqKqL\"}}"
+  "at": "2026-12-13T12:56+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYnv7ys2E8terzDbhOmOoJ0\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
