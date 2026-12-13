@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-08T14:29+03:00",
-   "slot": "s5",
-   "item": "s5:عرشه، آفتاب، کف و خنده 🫧",
-   "media": "18477892960143417"
-  },
-  {
    "at": "2026-12-08T14:40+03:00",
    "slot": "p1",
    "item": "tour:van_omrumun_milad_65_f4d6e4c8f6124b57a8e",
@@ -361,6 +355,12 @@
    "slot": "p1",
    "item": "tour:vanguzellleri_787787d7a81940eda1683ea6e2",
    "media": "18124583138050760"
+  },
+  {
+   "at": "2026-12-13T14:27+03:00",
+   "slot": "s5",
+   "item": "s5:غروب تا شب، روی آب",
+   "media": "18067482332559051"
   }
  ],
  "media_done": [
@@ -808,7 +808,7 @@
   "x67201"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-12T20:53+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-13T14:23+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-13T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-13T13:38+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-13T11:53+03:00",
@@ -822,7 +822,7 @@
   "1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00",
   "1spub-PVCRgyWNIOKtUQKy8ekCyu8BTpp": "2026-12-03T22:53+03:00",
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": "2026-12-01T08:53+03:00",
-  "1i-gDjubpjs_pZodC-V1PWWBqmgaAqgf4": "2026-12-02T14:23+03:00",
+  "1i-gDjubpjs_pZodC-V1PWWBqmgaAqgf4": "2026-12-13T14:23+03:00",
   "1vb6bRaRQ2BChS41iAPHAhyaRWtEfP-kA": "2026-12-09T15:53+03:00",
   "1U1ZO1_RPVlMbxTxTT4UgwViB9lg5-YvT": "2026-12-04T18:53+03:00",
   "1T7kkhCbRPAkU3hkd4BZcudSUVKQgF9Ei": "2026-12-03T22:53+03:00",
@@ -976,7 +976,6 @@
    "خرید در وان: خیابان‌ها و مراکز خرید"
   ],
   "s5": [
-   "تور کشتی‌های بزرگ؛ رقص روی عرشهٔ زرد در ",
    "تور پارک آبی ساحل ادرمیت؛ ویژهٔ فصل گرم",
    "تور آبشار مرادیه؛ پل معلق روبه‌روی آبشار",
    "تور فستیوال رنگ؛ موسیقی و پودرهای رنگی",
@@ -995,7 +994,8 @@
    "تور آبشار مرادیه؛ از آبشار تا ساحل و روس",
    "تور آبشار مرادیه؛ پهنای آبشار روی رود بن",
    "حال‌وهوای شاد کافه‌ای آفتابی زیر درخت‌ها",
-   "ساز و آفتاب زیر چتر قرمز؛ دعوت کلی به تو"
+   "ساز و آفتاب زیر چتر قرمز؛ دعوت کلی به تو",
+   "تور کشتی‌های بزرگ تفریحی؛ غروب تا شب روی"
   ],
   "s6": [
    "این یا اون؟ دو قاب غروب ساحل: فرود هواپی",
@@ -1074,7 +1074,7 @@
   ]
  },
  "s4_i": 7,
- "s5_i": 1,
+ "s5_i": 2,
  "s8_i": 3,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
@@ -4172,8 +4172,8 @@
  "s1_g": 36,
  "s10_g": 35,
  "reply_error": {
-  "at": "2026-12-13T13:42+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApdHwE-7jzjsttrauI2Tuyh\"}}"
+  "at": "2026-12-13T14:27+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjnRJo1f59VxRKEb7TJJvRa\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
