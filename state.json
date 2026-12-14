@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-09T14:41+03:00",
-   "slot": "p1",
-   "item": "tour:van_omrumun_milad_65_86795e134d214f88aaf",
-   "media": "18129617554931076"
-  },
-  {
    "at": "2026-12-09T15:56+03:00",
    "slot": "s6",
    "item": "s6:شب سرد وان، کجا بریم؟",
@@ -361,6 +355,12 @@
    "slot": "s6",
    "item": "s6:صبحانهٔ وان یه فرهنگه",
    "media": "17928344844266032"
+  },
+  {
+   "at": "2026-12-14T17:25+03:00",
+   "slot": "s7",
+   "item": "vlog",
+   "media": "18115874414189770"
   }
  ],
  "media_done": [
@@ -738,14 +738,14 @@
   "d:14Vf6BA1cScJINaXlmdilwB6K0WQefZ_U": 6,
   "d:1VbyElVmizVxZOSyXL2bgr4pmS8pGrcfE": 6,
   "d:1mGU7tqOZF_vmenTXYjpy8hpBFkl4yPjx": 6,
-  "d:1zGXY4mK98Gy8LIq2KSkeJvBTKGhiJ3YH": 5,
-  "d:1dbyKP3Vs56MgEPZBVkdJykLuzuQLPLe8": 5,
-  "d:1BewiyAb9nj6Y_x6wX9k9XwEpnK8Xc3HU": 5,
-  "d:1hvd7HShvrdRqQnL2EO4SVFgkhQDXE6d9": 5,
-  "d:1ug2ydOE4K09vhRFmKzuUNcNDRiKxmLFn": 5,
-  "d:1GliFPQPzZTJ_aEFuuQnXmW5UsER_GuxE": 5,
-  "d:1E5iF2nr3lDK5DT-8RWEirvilnwgGulAx": 5,
-  "d:1buAwYyN1F4AzK4muqRxPIMuTE8Z7Z5nu": 5,
+  "d:1zGXY4mK98Gy8LIq2KSkeJvBTKGhiJ3YH": 6,
+  "d:1dbyKP3Vs56MgEPZBVkdJykLuzuQLPLe8": 6,
+  "d:1BewiyAb9nj6Y_x6wX9k9XwEpnK8Xc3HU": 6,
+  "d:1hvd7HShvrdRqQnL2EO4SVFgkhQDXE6d9": 6,
+  "d:1ug2ydOE4K09vhRFmKzuUNcNDRiKxmLFn": 6,
+  "d:1GliFPQPzZTJ_aEFuuQnXmW5UsER_GuxE": 6,
+  "d:1E5iF2nr3lDK5DT-8RWEirvilnwgGulAx": 6,
+  "d:1buAwYyN1F4AzK4muqRxPIMuTE8Z7Z5nu": 6,
   "d:1zP_WaSVbyfnwkc0DEA6dHOIRT1BS6Anh": 5,
   "d:1_zSmMoyMGFlQBGMALSCYipZEVVU3_fM7": 5,
   "d:1dJNml14ZPtp6CRymng7ztfWT_OB0ReuO": 5,
@@ -785,37 +785,37 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 4
  },
  "pexels_used": [
+  "x84906",
+  "x118768",
+  "x71747",
+  "x222349",
+  "x273476",
+  "x156103",
+  "x170912",
+  "x2576",
+  "x11284",
+  "x50622",
+  "x34971",
+  "x381054",
+  "x79899",
+  "x267036",
+  "x7262",
+  "x31550",
+  "x25",
+  "x119190",
+  "x4730",
+  "x371424",
+  "x67201",
+  "x149938",
   "x236256",
   "x140186",
-  "x7262",
-  "x381054",
-  "x2576",
-  "x67201",
-  "x84906",
-  "x170912",
-  "x34971",
-  "x156103",
-  "x31550",
-  "x273476",
-  "x222349",
-  "x173358",
-  "x4730",
-  "x71747",
-  "x119190",
-  "x149938",
-  "x371424",
-  "x11284",
-  "x79899",
-  "x118768",
-  "x25",
-  "x267036",
-  "x50622"
+  "x173358"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-14T12:54+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-13T20:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-14T11:54+03:00",
-  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-13T17:23+03:00",
+  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-14T17:23+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
  },
@@ -948,7 +948,7 @@
   "1oq7_5_ZXAzlgqHUBg3SovfXqiVqMHwop": "2026-12-06T22:53+03:00",
   "1FKSGblmWZjkBWOWcShlOOZMr51eeWqlf": "2026-12-14T12:53+03:00"
  },
- "vlog_i": 4,
+ "vlog_i": 7,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4206,8 +4206,8 @@
  "s1_g": 37,
  "s10_g": 36,
  "reply_error": {
-  "at": "2026-12-14T15:57+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHCQLZhs34LhYX_6hSRdtM1\"}}"
+  "at": "2026-12-14T17:25+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"As80ia7tFktIX_-aBZYwhvM\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
