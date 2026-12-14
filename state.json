@@ -627,10 +627,10 @@
   "File:050413-VanLake-Turkey-IMG 2749-2.jpg"
  ],
  "last_error": {
-  "at": "2026-12-11T11:03+03:00",
-  "slot": "s2",
-  "item": "ai:جمعهٔ زمستانی وان؛ قاب برفی کوه و دریاچه",
-  "error": "Instagram API error 400 on 17841403083824538/media_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with ID 18,511,733,281,102,795 cannot be found.\",\"error_user_title\":\"Media not found\",\"fbtrace_id\":\"AChiNQ8O-eFX38gFYJjnWGW\"}}"
+  "at": "2026-12-14T08:55+03:00",
+  "slot": "s1",
+  "item": "s1:صبحتون بخیر",
+  "error": "Instagram API error 500 on 17841403083824538/media: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"ADZFKbBqWef9f7YV95AL86t\"}}"
  },
  "media_fail_count": {
   "gdrive:1uUiPQIh_fONP7XWF-S1htwR98tawnTjz": 1,
@@ -897,7 +897,7 @@
   "1JsfkqlOpP95SN4VUxZfddkFKwVMr3vU-": "2026-12-13T08:53+03:00",
   "1LiL1RqaKZoeXCNKziKD_rCL8HtMBLzUx": "2026-12-13T18:53+03:00",
   "16SlfxTBhKLCGqUZyd8Fsumws8T6KWE1H": "2026-11-15T22:52+03:00",
-  "1Uc4gZeDAwjlpo60wbGChq7yATmcr7yy8": "2026-11-16T08:52+03:00",
+  "1Uc4gZeDAwjlpo60wbGChq7yATmcr7yy8": "2026-12-14T08:53+03:00",
   "1Hp5fkRsPQEIf5iNaAN1UKRxpF75wZ6_M": "2026-11-30T18:52+03:00",
   "12wUQh9nq-J-wPii4WcBFc4KJJ-2Z9dtp": "2026-11-30T18:52+03:00",
   "1wGPK2SQaZC6E91lBzWTOn4SPH6mdPQg_": "2026-11-30T18:52+03:00",
@@ -4169,7 +4169,7 @@
   "17949271758379406",
   "18121675532004567"
  ],
- "s1_g": 36,
+ "s1_g": 37,
  "s10_g": 36,
  "reply_error": {
   "at": "2026-12-13T22:55+03:00",
@@ -4296,6 +4296,12 @@
    "slot": "s2",
    "item": "ai:جمعهٔ زمستانی وان؛ قاب برفی کوه و دریاچه",
    "error": "Instagram API error 400 on 17841403083824538/media_publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"The media with ID 18,511,733,281,102,795 cannot be found.\",\"error_user_title\":\"Media not found\",\"fbtrace_id\":\"AChiNQ8O-eFX38gFYJjnWGW\"}}"
+  },
+  {
+   "at": "2026-12-14T08:55+03:00",
+   "slot": "s1",
+   "item": "s1:صبحتون بخیر",
+   "error": "Instagram API error 500 on 17841403083824538/media: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"ADZFKbBqWef9f7YV95AL86t\"}}"
   }
  ]
 }
