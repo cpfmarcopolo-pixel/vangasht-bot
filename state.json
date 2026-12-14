@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-09T11:04+03:00",
-   "slot": "s2",
-   "item": "rates",
-   "media": "18132618272313110"
-  },
-  {
    "at": "2026-12-09T11:55+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s3",
    "item": "vlog",
    "media": "18423909622083572"
+  },
+  {
+   "at": "2026-12-14T12:58+03:00",
+   "slot": "s4",
+   "item": "s4:تومانت را راحت لیر کن 💱",
+   "media": "18655255432003421"
   }
  ],
  "media_done": [
@@ -812,7 +812,7 @@
   "x50622"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-13T14:23+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-14T12:54+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-13T20:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-14T11:54+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-13T17:23+03:00",
@@ -945,7 +945,8 @@
   "1XlBt5DiSvTEjV01-5MGJ3C9jG_DXWRev": "2026-12-01T08:53+03:00",
   "1tu8_n5I3tFS_ilARHZu8ElJb8W3C1Sai": "2026-12-01T22:53+03:00",
   "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00",
-  "1oq7_5_ZXAzlgqHUBg3SovfXqiVqMHwop": "2026-12-06T22:53+03:00"
+  "1oq7_5_ZXAzlgqHUBg3SovfXqiVqMHwop": "2026-12-06T22:53+03:00",
+  "1FKSGblmWZjkBWOWcShlOOZMr51eeWqlf": "2026-12-14T12:53+03:00"
  },
  "vlog_i": 4,
  "card_log": {
@@ -958,7 +959,6 @@
    "شروع هفته؛ پیشنهاد دیدن شهر از بالای قلع"
   ],
   "s4": [
-   "صرافی وان گشت؛ ارز با کارتخوان ایرانی، ب",
    "سوئیت‌های مبلهٔ وان؛ سوئیتی به اندازهٔ ج",
    "کارت تخفیف وان گشت؛ خرید شیرین‌تر با QR ",
    "راهنمای سفر به وان؛ دیدنی، خرید، غذا و ر",
@@ -977,7 +977,8 @@
    "راهنمای جیبی سفر به وان؛ دیدنی، خرید، غذ",
    "معرفی جاذبه‌ها و تورهای گردشگری وان در س",
    "راهنمای کامل سفر به وان ترکیه برای ایران",
-   "خرید در وان: خیابان‌ها و مراکز خرید"
+   "خرید در وان: خیابان‌ها و مراکز خرید",
+   "تبدیل تومان به لیر در وان: صرافی با کارت"
   ],
   "s5": [
    "تور پارک آبی ساحل ادرمیت؛ ویژهٔ فصل گرم",
@@ -1077,7 +1078,7 @@
    "پیاده‌روی کنار ساحل ادرمیت وان"
   ]
  },
- "s4_i": 7,
+ "s4_i": 8,
  "s5_i": 2,
  "s8_i": 4,
  "clip_info": {
@@ -4158,6 +4159,20 @@
    "text_pos": "",
    "dur": 0,
    "v": 4
+  },
+  "1FKSGblmWZjkBWOWcShlOOZMr51eeWqlf": {
+   "text": "",
+   "greeting": "",
+   "other_page": true,
+   "page": "@vanbuyuksehir65",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "مجسمهٔ زوج عاشق زیر چتر، پوشیده از برف سنگین در روز برفی و مه‌آلود، با درختان کاج برف‌گرفته و ساختمان‌ها در پس‌زمینه",
+   "place": "",
+   "text_pos": "",
+   "dur": 19.95,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -4181,7 +4196,8 @@
   "vangezi3.mp4": "@vanbuyuksehir65",
   "aysegulceblog65_6d4b500f83084a6a9df3557706e73c60.mp4": "@aysegulceblog65",
   "mazestaparvaz_56db2037df974e68a59969074fc5e965.mp4": "YASAMANNASRI",
-  "877c08f489604214b495a2ab6444c9a5.mp4": "@masoud.music.ai"
+  "877c08f489604214b495a2ab6444c9a5.mp4": "@masoud.music.ai",
+  "vanbuyuksehir65_f541634a5cfe4ea8ac98054825b85148.mp4": "@vanbuyuksehir65"
  },
  "replied_comments": [
   "17949271758379406",
@@ -4190,8 +4206,8 @@
  "s1_g": 37,
  "s10_g": 36,
  "reply_error": {
-  "at": "2026-12-14T11:57+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkogygtI5efRVu1NdflC5IH\"}}"
+  "at": "2026-12-14T12:58+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASBYnvrCH5w3ACJKBLQzOaV\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
