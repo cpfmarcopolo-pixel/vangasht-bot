@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-09T08:57+03:00",
-   "slot": "s1",
-   "item": "s1:صبح بخیر",
-   "media": "17952425187071968"
-  },
-  {
    "at": "2026-12-09T11:04+03:00",
    "slot": "s2",
    "item": "rates",
@@ -361,6 +355,12 @@
    "slot": "s2",
    "item": "ai:برنامهٔ شب‌گردی دوشنبه‌شب زمستانی در مرک",
    "media": "18109815217998770"
+  },
+  {
+   "at": "2026-12-14T11:57+03:00",
+   "slot": "s3",
+   "item": "vlog",
+   "media": "18423909622083572"
   }
  ],
  "media_done": [
@@ -775,46 +775,46 @@
   "d:1ul0stXnBRbSHKGHzYOFYimd9YBL9c7o5": 4,
   "d:1bdATfAhtezFfEnbN9_IHYkDkJzMNyyW3": 4,
   "d:11rYofy3Hn6bGJayVnM1OWvPD9X_BMMtt": 4,
-  "d:1OOKw1juD4Wa3BOuzaQNR_g0BsNy9DA__": 3,
-  "d:1mJFOFbp7C1OBtZEN3cnh5IXtEmUYApf_": 3,
-  "d:1buQJbsbw7Ko30Pv7DK0BBrZg1u1Kkc5l": 3,
-  "d:19TuV3WdOCHBjtLjNRKXCytB2qCW4VgIv": 3,
-  "d:1i9Rteo9zXyb233NEitRsjgGX4wc8Uf90": 3,
-  "d:12nfdRkyFmdYDjGYiIu6r42LJ_TrRaUlF": 3,
-  "d:13FftpewPYrWjBexJcy9KbmPGR4l38tip": 3,
-  "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 3
+  "d:1OOKw1juD4Wa3BOuzaQNR_g0BsNy9DA__": 4,
+  "d:1mJFOFbp7C1OBtZEN3cnh5IXtEmUYApf_": 4,
+  "d:1buQJbsbw7Ko30Pv7DK0BBrZg1u1Kkc5l": 4,
+  "d:19TuV3WdOCHBjtLjNRKXCytB2qCW4VgIv": 4,
+  "d:1i9Rteo9zXyb233NEitRsjgGX4wc8Uf90": 4,
+  "d:12nfdRkyFmdYDjGYiIu6r42LJ_TrRaUlF": 4,
+  "d:13FftpewPYrWjBexJcy9KbmPGR4l38tip": 4,
+  "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 4
  },
  "pexels_used": [
+  "x236256",
+  "x140186",
+  "x7262",
+  "x381054",
+  "x2576",
+  "x67201",
+  "x84906",
   "x170912",
   "x34971",
-  "x381054",
-  "x79899",
-  "x173358",
-  "x273476",
-  "x236256",
-  "x11284",
-  "x371424",
   "x156103",
-  "x267036",
-  "x222349",
-  "x118768",
-  "x149938",
-  "x119190",
-  "x140186",
   "x31550",
-  "x25",
+  "x273476",
+  "x222349",
+  "x173358",
   "x4730",
-  "x67201",
-  "x7262",
   "x71747",
-  "x50622",
-  "x2576",
-  "x84906"
+  "x119190",
+  "x149938",
+  "x371424",
+  "x11284",
+  "x79899",
+  "x118768",
+  "x25",
+  "x267036",
+  "x50622"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-13T14:23+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-13T20:53+03:00",
-  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-13T13:38+03:00",
+  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-14T11:54+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-13T17:23+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
@@ -947,7 +947,7 @@
   "1q0npSNghyvp4AEAa6WAMpxbKMJVbY4Uh": "2026-12-02T22:53+03:00",
   "1oq7_5_ZXAzlgqHUBg3SovfXqiVqMHwop": "2026-12-06T22:53+03:00"
  },
- "vlog_i": 11,
+ "vlog_i": 4,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4144,6 +4144,20 @@
    "text_pos": "",
    "dur": 0,
    "v": 4
+  },
+  "19TuV3WdOCHBjtLjNRKXCytB2qCW4VgIv": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": false,
+   "own_boxes": [],
+   "ar": 0.75,
+   "scene": "اسبی قهوه‌ای در چمنزار سبز می‌چرد؛ پشت آن صخره‌ای با بقایای قلعه، درختان و کوه‌ها در روزی آفتابی و آرام.",
+   "place": "قلعهٔ وان",
+   "text_pos": "",
+   "dur": 0,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -4176,8 +4190,8 @@
  "s1_g": 37,
  "s10_g": 36,
  "reply_error": {
-  "at": "2026-12-14T11:03+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AAsn_LCBBiMsD3da2Ka3unQ\"}}"
+  "at": "2026-12-14T11:57+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkogygtI5efRVu1NdflC5IH\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
