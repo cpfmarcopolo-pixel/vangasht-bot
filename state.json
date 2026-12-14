@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-09T11:55+03:00",
-   "slot": "s3",
-   "item": "vlog",
-   "media": "18389314456235785"
-  },
-  {
    "at": "2026-12-09T12:56+03:00",
    "slot": "s4",
    "item": "s4:خریدت رو با تخفیف کن 🏷",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:تومانت را راحت لیر کن 💱",
    "media": "18655255432003421"
+  },
+  {
+   "at": "2026-12-14T13:41+03:00",
+   "slot": "p1",
+   "item": "tour:seyriadem_0b3959f23d634f2ebeb407f1cd4ca7",
+   "media": "17919002910280832"
   }
  ],
  "media_done": [
@@ -1056,7 +1056,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "ویدیوی کامل تور فستیوال رنگ وان؛ موسیقی ",
    "آبشار مرادیه در یک روز مه‌آلود و برفیِ آ",
    "ویدیوی مجموعه‌ای از لحظه‌های سفر در وان:",
    "ویدیوی گشت وان گشت؛ تجربهٔ سفر در وان با",
@@ -1075,7 +1074,8 @@
    "ویدیوی گشت وان گشت؛ تجربه‌ای که باید دید",
    "بازار روس‌ها (Rus Pazari) در یک روز ابری",
    "مجسمهٔ ماهی اینجی کفالی در ساحل دریاچهٔ ",
-   "پیاده‌روی کنار ساحل ادرمیت وان"
+   "پیاده‌روی کنار ساحل ادرمیت وان",
+   "فلامینگوهای دریاچهٔ ارچک وان"
   ]
  },
  "s4_i": 8,
@@ -4206,8 +4206,8 @@
  "s1_g": 37,
  "s10_g": 36,
  "reply_error": {
-  "at": "2026-12-14T12:58+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASBYnvrCH5w3ACJKBLQzOaV\"}}"
+  "at": "2026-12-14T13:41+03:00",
+  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUbWCmWMOrov0kdVNW4lWbb\"}}"
  },
  "smart_times": {
   "at": "2026-12-10T08:56+03:00",
@@ -4271,7 +4271,7 @@
   "1soe592POsPjSE537yXJDoqtfePwePvnE": "2026-12-12T19:38+03:00",
   "1pMbsfI5K8ykPObWc6mMTzmdGUBVJlD6x": "2026-12-13T13:38+03:00",
   "1F0unFx3_PHsit-8VqvB7XL0wufhQRnm4": "2026-12-13T19:38+03:00",
-  "1_4HkGc9K_zNiBqCg1QmzAUFtsy9sMPgw": "2026-11-26T18:38+03:00",
+  "1_4HkGc9K_zNiBqCg1QmzAUFtsy9sMPgw": "2026-12-14T13:38+03:00",
   "1_7vOZUqThy84BPeLJQrp8l-741pQ7EJL": "2026-11-27T12:38+03:00",
   "1Xy8SbkHxKMDj0fee7t1r4hjFnq0YVVD_": "2026-11-27T19:38+03:00",
   "1PSQD1At-fbQ-7AYSjlZ31YXjLnhJsdqY": "2026-11-28T12:38+03:00",
@@ -4283,7 +4283,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-01T12:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-13T19:38+03:00",
+  "at": "2026-12-14T13:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4322,7 +4322,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "miro_fly__eb84261705c64ead891a66979c27fd88.mp4"
+  "chosen": "seyriadem_0b3959f23d634f2ebeb407f1cd4ca79a.mp4"
  },
  "error_history": [
   {
