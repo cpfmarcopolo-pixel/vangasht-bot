@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-12T19:46+03:00",
-   "slot": "p2",
-   "item": "tour:celikogluelif_e0dc59e4e99c44df84d452fa43",
-   "media": "18122358217811312"
-  },
-  {
    "at": "2026-12-12T20:54+03:00",
    "slot": "s9",
    "item": "todayposts",
@@ -361,6 +355,12 @@
    "slot": "p2",
    "item": "tour:akdamaradasi5.mp4",
    "media": "18124968881326673"
+  },
+  {
+   "at": "2026-12-17T20:56+03:00",
+   "slot": "s9",
+   "item": "todayposts",
+   "media": "18126404759104666"
   }
  ],
  "media_done": [
@@ -818,7 +818,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-17T12:54+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-16T20:54+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-17T20:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-17T11:53+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-17T17:23+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
