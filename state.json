@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-13T20:57+03:00",
-   "slot": "s9",
-   "item": "todayposts",
-   "media": "18450102871181239"
-  },
-  {
    "at": "2026-12-13T22:55+03:00",
    "slot": "s10",
    "item": "s10:شبتون آروم",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "18089619842742219"
+  },
+  {
+   "at": "2026-12-18T22:57+03:00",
+   "slot": "s10",
+   "item": "s10:شب بخیر",
+   "media": "18126248308948318"
   }
  ],
  "media_done": [
@@ -918,11 +918,11 @@
   "13DGcegtTOuxdtC2xl8gDjSBci5ZpwMN-": "2026-12-17T22:53+03:00",
   "19-EJR4ui_EoCcnscScTSpwZNU9xqshzc": "2026-12-15T08:53+03:00",
   "1eyfS_uYEJXqjH70ntQDZpcSjqXpK18Qx": "2026-12-15T18:53+03:00",
-  "1yT1fPUG-P7dPl8slZHLKMAUEGqX3_m-e": "2026-11-17T22:53+03:00",
+  "1yT1fPUG-P7dPl8slZHLKMAUEGqX3_m-e": "2026-12-18T22:53+03:00",
   "1BwIXCTLQP9BVbHvW1o6Ajw30jaTHz3UK": "2026-12-16T08:53+03:00",
   "1kO5xNn3ByJTVmsO-5e1UQCQc2UfAKUdZ": "2026-12-16T18:53+03:00",
-  "1X2ZSiF1qFkRykwkkT2XGjOAwC4ZB-ZY7": "2026-11-18T22:52+03:00",
-  "1_B8WogBjKsHa_a9G_eTuT9CN-kLJAvfd": "2026-11-18T22:53+03:00",
+  "1X2ZSiF1qFkRykwkkT2XGjOAwC4ZB-ZY7": "2026-12-18T22:53+03:00",
+  "1_B8WogBjKsHa_a9G_eTuT9CN-kLJAvfd": "2026-12-18T22:53+03:00",
   "1_k37EJfm8n8bIBr_m8X20Iv87XbiRpWy": "2026-12-17T08:53+03:00",
   "1_tJmlHtsBCVEk7aE1wISAFsyoMubFEXA": "2026-11-22T12:52+03:00",
   "1XeSaSq1TP4XMwZGFozQWilX4LIlAeWK8": "2026-12-17T18:53+03:00",
@@ -4225,6 +4225,20 @@
    "text_pos": "",
    "dur": 0,
    "v": 4
+  },
+  "1yT1fPUG-P7dPl8slZHLKMAUEGqX3_m-e": {
+   "text": "یه چیزی رو توو زندگی خوب فهمیدم!!\nاینکه هر قلبی که پاک باشه\nبیشتر اعتماد میکنه، بیشتر محبت میکنه\nبیشتر میبخشه ...\nودر نه",
+   "greeting": "",
+   "other_page": true,
+   "page": "yarmuzic and shadmehrrmusic (شادمهر موزی",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "مردی با هدفون و عینک آفتابی و کت قهوه‌ای در یک استودیوی ضبط داخلی، روی چهارپایه نشسته و ویولن می‌نوازد؛ حال و هوایی غمگین و احساسی.",
+   "place": "",
+   "text_pos": "middle",
+   "dur": 13.19,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -4249,17 +4263,18 @@
   "aysegulceblog65_6d4b500f83084a6a9df3557706e73c60.mp4": "@aysegulceblog65",
   "mazestaparvaz_56db2037df974e68a59969074fc5e965.mp4": "YASAMANNASRI",
   "877c08f489604214b495a2ab6444c9a5.mp4": "@masoud.music.ai",
-  "vanbuyuksehir65_f541634a5cfe4ea8ac98054825b85148.mp4": "@vanbuyuksehir65"
+  "vanbuyuksehir65_f541634a5cfe4ea8ac98054825b85148.mp4": "@vanbuyuksehir65",
+  "Ins2916310794_eb6f00fffda64a9e8ab870a1dfa7671e.mp4": "yarmuzic and shadmehrrmusic (شادمهر موزی"
  },
  "replied_comments": [
   "17949271758379406",
   "18121675532004567"
  ],
  "s1_g": 41,
- "s10_g": 40,
+ "s10_g": 41,
  "reply_error": {
-  "at": "2026-12-18T20:56+03:00",
-  "error": "Instagram API error 400 on 17970504764983512/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8M_f9mSIFeM1aE_3EwmG_g\"}}"
+  "at": "2026-12-18T22:57+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvQguMRMnhc4AyIDEcAUXf-\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
