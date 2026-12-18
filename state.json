@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-13T19:44+03:00",
-   "slot": "p2",
-   "item": "tour:miro_fly__eb84261705c64ead891a66979c27fd",
-   "media": "18100731407668481"
-  },
-  {
    "at": "2026-12-13T20:57+03:00",
    "slot": "s9",
    "item": "todayposts",
@@ -361,6 +355,12 @@
    "slot": "p2",
    "item": "tour:tersev.mp4",
    "media": "18025096637733524"
+  },
+  {
+   "at": "2026-12-18T20:56+03:00",
+   "slot": "s9",
+   "item": "todayposts",
+   "media": "18089619842742219"
   }
  ],
  "media_done": [
@@ -823,7 +823,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-18T12:53+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-17T20:53+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-18T20:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-18T11:54+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-18T17:24+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
@@ -4258,8 +4258,8 @@
  "s1_g": 41,
  "s10_g": 40,
  "reply_error": {
-  "at": "2026-12-15T13:41+03:00",
-  "error": "Instagram API error 400 on 18123464032785891/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKBCeojImAVoMEPtoGSZ0pR\"}}"
+  "at": "2026-12-18T20:56+03:00",
+  "error": "Instagram API error 400 on 17970504764983512/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8M_f9mSIFeM1aE_3EwmG_g\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
