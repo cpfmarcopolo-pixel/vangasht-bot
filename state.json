@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-14T11:02+03:00",
-   "slot": "s2",
-   "item": "ai:برنامهٔ شب‌گردی دوشنبه‌شب زمستانی در مرک",
-   "media": "18109815217998770"
-  },
-  {
    "at": "2026-12-14T11:57+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبحتون قشنگ",
    "media": "17895850638620656"
+  },
+  {
+   "at": "2026-12-19T11:03+03:00",
+   "slot": "s2",
+   "item": "ai:قلعهٔ هوشاب؛ قلعهٔ سنگی روی صخره در مسیر",
+   "media": "17996521620094537"
   }
  ],
  "media_done": [
@@ -471,6 +471,10 @@
   {
    "day": "2026-12-18",
    "topic": "آکدامار؛ کلیسای هزارسالهٔ وسط دریاچه و ن"
+  },
+  {
+   "day": "2026-12-19",
+   "topic": "قلعهٔ هوشاب؛ قلعهٔ سنگی روی صخره در مسیر"
   }
  ],
  "inspo": {
@@ -4273,8 +4277,8 @@
  "s1_g": 42,
  "s10_g": 41,
  "reply_error": {
-  "at": "2026-12-19T08:59+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfAE0_I1BjcnMDb4ocZCPxt\"}}"
+  "at": "2026-12-19T11:03+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbT63BC310jDySOlHQz-U-b\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
