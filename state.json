@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-14T18:58+03:00",
-   "slot": "s8",
-   "item": "s8:خانهٔ دوست‌داشتنی گربه‌های وان 🐾",
-   "media": "17946156237401636"
-  },
-  {
    "at": "2026-12-14T19:43+03:00",
    "slot": "p2",
    "item": "tour:bfe3629a7f5144acb2d5d74f3e213c6e.mp4",
@@ -361,6 +355,12 @@
    "slot": "s7",
    "item": "vlog",
    "media": "18356628067287146"
+  },
+  {
+   "at": "2026-12-19T18:54+03:00",
+   "slot": "s8",
+   "item": "s8:آکدامار، جزیره‌ای رؤیایی",
+   "media": "18088207535582999"
   }
  ],
  "media_done": [
@@ -848,7 +848,7 @@
   "1nbObj54zW3Uk_pyTcAD8fzF6VmoXf9PK": "2026-12-02T08:55+03:00",
   "1xxSw_v73UWHsKmVlYum4Uynd34GsMyQO": "2026-12-14T14:23+03:00",
   "1iwmldzc5FeV2O901Psyy0ec-ToCbJhT2": "2026-12-10T15:53+03:00",
-  "1o8hbi7E2vAtMtsMU6a7GeQQhmSEYCClV": "2026-12-05T18:53+03:00",
+  "1o8hbi7E2vAtMtsMU6a7GeQQhmSEYCClV": "2026-12-19T18:53+03:00",
   "1gwYcT8y4c6oNyO7zRqCKWKLkrKa0fDP8": "2026-12-04T22:52+03:00",
   "1G9DLnYaWoH8yTpJJvcwFRvTOhC9FFrK7": "2026-12-03T08:53+03:00",
   "1lpZ82SZHRhiU7wmo0kGWV9O587NMeLRz": "2026-12-13T11:02+03:00",
@@ -1040,7 +1040,6 @@
    "حدس بزن: قدمت قلعهٔ وان و پادشاهی اورارت"
   ],
   "s8": [
-   "جاذبهٔ امروز: قلعهٔ وان (توشپا)",
    "جاذبهٔ امروز: آبشار مرادیه",
    "جاذبهٔ امروز: قلعهٔ هوشاپ",
    "ساحل ادرمیت",
@@ -1059,7 +1058,8 @@
    "جاذبهٔ امروز: خیابان شمسیه (چترهای رنگی)",
    "ساحل ادرمیت",
    "جاذبهٔ امروز: حمام ترکی بانوان",
-   "جاذبهٔ امروز: دریاچهٔ ارچک (فلامینگوها)"
+   "جاذبهٔ امروز: دریاچهٔ ارچک (فلامینگوها)",
+   "جزیره آکدامار (کلیسای تاریخی، شکوفه‌های "
   ],
   "s10": [
    "استوری شب بخیر چهارشنبه ۱۳ آبان",
@@ -1095,7 +1095,7 @@
  },
  "s4_i": 13,
  "s5_i": 3,
- "s8_i": 9,
+ "s8_i": 10,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
    "text": "",
@@ -4278,8 +4278,8 @@
  "s1_g": 42,
  "s10_g": 41,
  "reply_error": {
-  "at": "2026-12-19T17:25+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWyHjj4smLrArpNlTq3exxn\"}}"
+  "at": "2026-12-19T18:54+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnIoBstsZZgxq3Z9Rvk_A8h\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
