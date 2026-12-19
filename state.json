@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-14T19:43+03:00",
-   "slot": "p2",
-   "item": "tour:bfe3629a7f5144acb2d5d74f3e213c6e.mp4",
-   "media": "18648993049020359"
-  },
-  {
    "at": "2026-12-14T20:54+03:00",
    "slot": "s9",
    "item": "todayposts",
@@ -361,6 +355,12 @@
    "slot": "s8",
    "item": "s8:آکدامار، جزیره‌ای رؤیایی",
    "media": "18088207535582999"
+  },
+  {
+   "at": "2026-12-19T19:43+03:00",
+   "slot": "p2",
+   "item": "tour:van_omrumun_milad_65_548698e8fe6d48bab0e",
+   "media": "18110344597998414"
   }
  ],
  "media_done": [
@@ -828,7 +828,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-19T12:53+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-18T20:53+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-19T19:38+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-19T11:54+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-19T17:23+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
@@ -1071,7 +1071,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "معرفی گشت وان گشت؛ سفر بی‌دغدغه با هماهن",
    "میز ناهار ماهی در کافه‌رستوران، یک روز آ",
    "ساحل سنگریزه‌ای اینکوی در گواش و تور کشت",
    "تور آبشار مرادیه: آبشار پهن روی رود بندی",
@@ -1090,7 +1089,8 @@
    "ویدیوی تور کشتی جزیرهٔ آکدامار: کلیسای ص",
    "ویدیوی تور کشتی‌های بزرگ تفریحی روی دریا",
    "گشت وان گشت؛ سفر بدون دغدغه و با هماهنگی",
-   "ویدیوی یک گشت وان گشت؛ هماهنگی کامل به ف"
+   "ویدیوی یک گشت وان گشت؛ هماهنگی کامل به ف",
+   "رانندگی کنار ساحل زیر آسمان نیمه‌ابری، ا"
   ]
  },
  "s4_i": 13,
@@ -4278,8 +4278,8 @@
  "s1_g": 42,
  "s10_g": 41,
  "reply_error": {
-  "at": "2026-12-19T18:54+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnIoBstsZZgxq3Z9Rvk_A8h\"}}"
+  "at": "2026-12-19T19:43+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVKxMbAKGTiYEDLz4cMfKXI\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
@@ -4319,7 +4319,7 @@
   "1xz05S9ZfHs3KdyXpfrrMX0EpRh1w43CH"
  ],
  "p_last": {
-  "1K2TYZ5nPFIOpNiuLTrUgj8WA-DwLbtcw": "2026-12-02T12:38+03:00",
+  "1K2TYZ5nPFIOpNiuLTrUgj8WA-DwLbtcw": "2026-12-19T19:38+03:00",
   "1xz05S9ZfHs3KdyXpfrrMX0EpRh1w43CH": "2026-12-19T13:38+03:00",
   "19SQ-cP9HvIyx-tbss5pUxCALpRIQFVtf": "2026-12-03T12:38+03:00",
   "1tf-XmRtcFdYa3FhzJI2xYgtmhBjtrhQp": "2026-12-03T19:39+03:00",
@@ -4355,7 +4355,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-19T13:38+03:00",
+  "at": "2026-12-19T19:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4394,7 +4394,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4"
+  "chosen": "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4"
  },
  "error_history": [
   {
