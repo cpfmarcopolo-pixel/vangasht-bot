@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-14T12:58+03:00",
-   "slot": "s4",
-   "item": "s4:تومانت را راحت لیر کن 💱",
-   "media": "18655255432003421"
-  },
-  {
    "at": "2026-12-14T13:41+03:00",
    "slot": "p1",
    "item": "tour:seyriadem_0b3959f23d634f2ebeb407f1cd4ca7",
@@ -361,6 +355,12 @@
    "slot": "s3",
    "item": "vlog",
    "media": "17943294753124804"
+  },
+  {
+   "at": "2026-12-19T12:55+03:00",
+   "slot": "s4",
+   "item": "s4:شب وان رنگ دیگه‌ای داره 🌙",
+   "media": "18020692547974339"
   }
  ],
  "media_done": [
@@ -642,7 +642,8 @@
   "File:050413-VanLake-Turkey-IMG 2751-2.jpg",
   "File:050413-VanLake-Turkey-IMG 2749-2.jpg",
   "File:Turkish Van Cat 2.jpg",
-  "File:Old City Van 2009.JPG"
+  "File:Old City Van 2009.JPG",
+  "File:Akdamar Island Snowshoe Hare.jpg"
  ],
  "last_error": {
   "at": "2026-12-14T08:55+03:00",
@@ -826,7 +827,7 @@
   "x371424"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-18T12:53+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-19T12:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-18T20:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-19T11:54+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-18T17:24+03:00",
@@ -973,7 +974,6 @@
    "شروع هفته؛ پیشنهاد دیدن شهر از بالای قلع"
   ],
   "s4": [
-   "راهنمای قدم‌به‌قدم سفر به وان، از مرز تا",
    "خرید در وان: مراکز خرید و خیابان‌های اصل",
    "تبدیل تومان به لیر در وان: صرافی با کارت",
    "بهترین زمان سفر به وان و جاهای دیدنی",
@@ -992,7 +992,8 @@
    "بهترین زمان سفر به وان و جاهای دیدنی",
    "اقامت در وان: هتل بگیریم یا سوئیت؟",
    "راهنمای جزیرهٔ آکدامار: کشتی، بلیت و بهت",
-   "غذا در وان: صبحانهٔ وانی، غذاهای محلی و "
+   "غذا در وان: صبحانهٔ وانی، غذاهای محلی و ",
+   "دیسکوهای وان: قوانین، قیمت ورودی و آدرس"
   ],
   "s5": [
    "تور پارک آبی ساحل ادرمیت؛ ویژهٔ فصل گرم",
@@ -1092,7 +1093,7 @@
    "گشت وان گشت؛ سفر بدون دغدغه و با هماهنگی"
   ]
  },
- "s4_i": 12,
+ "s4_i": 13,
  "s5_i": 2,
  "s8_i": 9,
  "clip_info": {
@@ -4277,8 +4278,8 @@
  "s1_g": 42,
  "s10_g": 41,
  "reply_error": {
-  "at": "2026-12-19T11:56+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApzFY5_zm7s5ZW9dA32NZBL\"}}"
+  "at": "2026-12-19T12:55+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmpAe-et_q69j0fAo6B6t1s\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
