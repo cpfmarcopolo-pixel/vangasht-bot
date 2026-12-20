@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-15T22:57+03:00",
-   "slot": "s10",
-   "item": "s10:شب بخیر",
-   "media": "18122716975998671"
-  },
-  {
    "at": "2026-12-16T08:57+03:00",
    "slot": "s1",
    "item": "s1:صبحتون قشنگ",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "17919787305559785"
+  },
+  {
+   "at": "2026-12-20T22:56+03:00",
+   "slot": "s10",
+   "item": "s10:شبتون بخیر",
+   "media": "18122173037017652"
   }
  ],
  "media_done": [
@@ -934,7 +934,7 @@
   "1XeSaSq1TP4XMwZGFozQWilX4LIlAeWK8": "2026-12-17T18:53+03:00",
   "1xc74OJNApbE5fqZrkfiw3OHdshVlePei": "2026-12-19T22:53+03:00",
   "1XBt5JsIzL4E_KDoqqa3KTmkjlJA84OQ7": "2026-12-18T08:53+03:00",
-  "1divJRPmZlrXkIgT9njRHgbkuoUcRaBcr": "2026-11-20T22:52+03:00",
+  "1divJRPmZlrXkIgT9njRHgbkuoUcRaBcr": "2026-12-20T22:53+03:00",
   "1oa2JVUBclcdnUep7lpXZtB9Lx-GrOwQz": "2026-12-19T08:53+03:00",
   "1R_9KOxhGqaqOx0xiozuOssY9KRuaRjda": "2026-11-21T22:52+03:00",
   "1rdaqYajmUFC4HVReppZtat5eAQkES0M4": "2026-11-22T08:52+03:00",
@@ -4246,6 +4246,20 @@
    "text_pos": "middle",
    "dur": 13.19,
    "v": 4
+  },
+  "1divJRPmZlrXkIgT9njRHgbkuoUcRaBcr": {
+   "text": "Van Kalesi",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "نمای پهپادی شبانه از دیوارهای نورانی قلعهٔ وان با پرچم ترکیه روی صخره و چراغ‌های شهر در پایین",
+   "place": "قلعهٔ وان",
+   "text_pos": "top",
+   "dur": 29.07,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -4278,10 +4292,10 @@
   "18121675532004567"
  ],
  "s1_g": 43,
- "s10_g": 42,
+ "s10_g": 43,
  "reply_error": {
-  "at": "2026-12-20T20:57+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A786Xq3BDHZFtNAAtTeC7vW\"}}"
+  "at": "2026-12-20T22:56+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxiZFeXUTk-_VEFCyxNVgLd\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
