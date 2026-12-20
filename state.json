@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-15T15:55+03:00",
-   "slot": "s6",
-   "item": "s6:اسم این گل چیه؟",
-   "media": "18136296538751164"
-  },
-  {
    "at": "2026-12-15T17:27+03:00",
    "slot": "s7",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s5",
    "item": "s5:وان را از بالا ببین",
    "media": "18116102000245647"
+  },
+  {
+   "at": "2026-12-20T15:58+03:00",
+   "slot": "s6",
+   "item": "s6:اسم بچه‌گربه‌ها چی باشه؟ 🐾",
+   "media": "18460723120123198"
   }
  ],
  "media_done": [
@@ -910,8 +910,8 @@
   "1IM8F1t-HPmG9v8vpGsYXxWAScZ_Fggr9": "2026-12-14T22:53+03:00",
   "1QzZho0lf0FzeZNSJRP8O692VbUzZ1dGY": "2026-12-12T08:53+03:00",
   "1ijx7vQykVkWaSYbzq7KCoWQ-U-YCPINQ": "2026-12-12T08:53+03:00",
-  "1SBvTS4RHQzAIe0Zh4IMvKtd6om5uc3G0": "2026-12-08T15:53+03:00",
-  "1GXYJQrZXpv1yodSQBkhv7by5x0peCRNu": "2026-12-08T15:53+03:00",
+  "1SBvTS4RHQzAIe0Zh4IMvKtd6om5uc3G0": "2026-12-20T15:55+03:00",
+  "1GXYJQrZXpv1yodSQBkhv7by5x0peCRNu": "2026-12-20T15:55+03:00",
   "1FXt9lbzHEVYfudpg0QOjwZ7_MLakUklM": "2026-12-12T18:53+03:00",
   "1YO4NDbC8pHROirCjXj-gmXGHze_lafqC": "2026-12-15T22:53+03:00",
   "1JsfkqlOpP95SN4VUxZfddkFKwVMr3vU-": "2026-12-13T08:53+03:00",
@@ -1020,7 +1020,6 @@
    "وان از نگاه پهپاد؛ آبشار مرادیه و قاب‌ها"
   ],
   "s6": [
-   "این یا اون؟ خروش آبشار یا عطر یاس بنفش د",
    "آیا می‌دانید؟ شهرت صبحانهٔ وان",
    "حدس بزن: قدمت قلعهٔ وان و اورارتوها",
    "سؤال از شما: وسط لاله‌های تپه چی‌کار می‌",
@@ -1039,7 +1038,8 @@
    "آکدامار فقط با قایق؛ دانستنی جزیره و پرس",
    "غروب دریاچه، فرود هواپیما و گلدان‌های قر",
    "سؤال از شما: اولین سوغاتی از وان",
-   "حدس بزن: قدمت قلعهٔ وان و پادشاهی اورارت"
+   "حدس بزن: قدمت قلعهٔ وان و پادشاهی اورارت",
+   "سؤال از شما: اسم‌گذاری بچه‌گربه‌های سفید"
   ],
   "s8": [
    "جاذبهٔ امروز: آبشار مرادیه",
@@ -4280,8 +4280,8 @@
  "s1_g": 43,
  "s10_g": 42,
  "reply_error": {
-  "at": "2026-12-20T14:27+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2C8HHZVzYyQquZ8LcF82EK\"}}"
+  "at": "2026-12-20T15:59+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzRLev2y-8QdeIPKZskauiU\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
