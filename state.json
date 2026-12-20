@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-15T13:41+03:00",
-   "slot": "p1",
-   "item": "tour:cpfmarco_75707eefbe2446449b6961cc921a80e",
-   "media": "18027839081954400"
-  },
-  {
    "at": "2026-12-15T14:28+03:00",
    "slot": "s5",
    "item": "s5:آفتاب و موسیقی و موج 🌊",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:کارتت رو بزن، لیر بگیر",
    "media": "17868642087696561"
+  },
+  {
+   "at": "2026-12-20T13:39+03:00",
+   "slot": "p1",
+   "item": "tour:Untitled",
+   "media": "18098301665358962"
   }
  ],
  "media_done": [
@@ -1073,7 +1073,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "میز ناهار ماهی در کافه‌رستوران، یک روز آ",
    "ساحل سنگریزه‌ای اینکوی در گواش و تور کشت",
    "تور آبشار مرادیه: آبشار پهن روی رود بندی",
    "جزیرهٔ چارپاناک (Çarpanak Adası) در دریا",
@@ -1092,7 +1091,8 @@
    "ویدیوی تور کشتی‌های بزرگ تفریحی روی دریا",
    "گشت وان گشت؛ سفر بدون دغدغه و با هماهنگی",
    "ویدیوی یک گشت وان گشت؛ هماهنگی کامل به ف",
-   "رانندگی کنار ساحل زیر آسمان نیمه‌ابری، ا"
+   "رانندگی کنار ساحل زیر آسمان نیمه‌ابری، ا",
+   "ویدیوی نمای هوایی جزیرهٔ چارپاناک در دری"
   ]
  },
  "s4_i": 1,
@@ -4280,8 +4280,8 @@
  "s1_g": 43,
  "s10_g": 42,
  "reply_error": {
-  "at": "2026-12-20T12:58+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AVThy2l83E7yd1oDFP5DN2j\"}}"
+  "at": "2026-12-20T13:39+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIMzblFbOe_yzsnaQSG6vXN\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
@@ -4323,7 +4323,7 @@
  "p_last": {
   "1K2TYZ5nPFIOpNiuLTrUgj8WA-DwLbtcw": "2026-12-19T19:38+03:00",
   "1xz05S9ZfHs3KdyXpfrrMX0EpRh1w43CH": "2026-12-19T13:38+03:00",
-  "19SQ-cP9HvIyx-tbss5pUxCALpRIQFVtf": "2026-12-03T12:38+03:00",
+  "19SQ-cP9HvIyx-tbss5pUxCALpRIQFVtf": "2026-12-20T13:38+03:00",
   "1tf-XmRtcFdYa3FhzJI2xYgtmhBjtrhQp": "2026-12-03T19:39+03:00",
   "1eEtnpWQFNRPgr-F1tBgKlqKnK_vwbZvi": "2026-12-04T14:38+03:00",
   "1Mi67dJ_4cM5Wmxc1GuAWykKXi5CLHS1L": "2026-12-04T19:38+03:00",
@@ -4357,7 +4357,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-19T19:38+03:00",
+  "at": "2026-12-20T13:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4396,7 +4396,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4"
+  "chosen": "Untitled"
  },
  "error_history": [
   {
