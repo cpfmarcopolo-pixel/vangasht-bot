@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-16T14:28+03:00",
-   "slot": "s5",
-   "item": "s5:یه روز غرق رنگ 🎨",
-   "media": "17895270921619926"
-  },
-  {
    "at": "2026-12-16T15:58+03:00",
    "slot": "s6",
    "item": "s6:آکدامار فقط با قایقه ⛵",
@@ -361,6 +355,12 @@
    "slot": "p1",
    "item": "tour:vangasht-xerxes-film-voice.mp4",
    "media": "17879240988637593"
+  },
+  {
+   "at": "2026-12-21T14:27+03:00",
+   "slot": "s5",
+   "item": "s5:دنیا رنگی‌تره با ما 🎨",
+   "media": "18363175867169745"
   }
  ],
  "media_done": [
@@ -875,7 +875,7 @@
   "1JdNZ1_m7HAT-UsnYmmJwKBdTsVC_f4Ml": "2026-12-08T22:53+03:00",
   "1CkIDqkGc9W8k3aSOu8AyQbYlw32Qn8yc": "2026-12-06T08:53+03:00",
   "1eK3PtbuoL0e93x7mvCSaawdpmP_0T_If": "2026-12-16T11:01+03:00",
-  "19pQrJrvnsddjJXra_8iZYUDx2XuVgm74": "2026-12-10T14:23+03:00",
+  "19pQrJrvnsddjJXra_8iZYUDx2XuVgm74": "2026-12-21T14:23+03:00",
   "15enA_QM7wwUuYBTWBcUgI3-tcjgY8mG1": "2026-12-11T14:24+03:00",
   "11v-zlnAP32dT7cZe8Ix3quLeWsaKyA7Z": "2026-12-14T15:53+03:00",
   "1xIAb8pNzW6LDi0fNgkvPBjS5_LSvVWtp": "2026-12-08T18:54+03:00",
@@ -998,7 +998,6 @@
    "سوئیت‌های مبلهٔ وان"
   ],
   "s5": [
-   "حال‌وهوای آفتابی پارک و ساز زیر چتر قرمز",
    "تور کشتی‌های بزرگ تفریحی؛ قایق دوطبقه با",
    "رقص و دی‌جی روی عرشهٔ کشتی در روز آفتابی",
    "تور کشتی‌های بزرگ؛ رقص روی عرشهٔ زرد در ",
@@ -1017,7 +1016,8 @@
    "تور کشتی‌های بزرگ تفریحی؛ رفت‌وبرگشت از ",
    "تور کشتی جزیرهٔ آکدامار",
    "مهمانی کف و رقص روی عرشهٔ کشتی تفریحی در",
-   "وان از نگاه پهپاد؛ آبشار مرادیه و قاب‌ها"
+   "وان از نگاه پهپاد؛ آبشار مرادیه و قاب‌ها",
+   "تور فستیوال رنگ؛ دعوت به پودرهای رنگی و "
   ],
   "s6": [
    "آیا می‌دانید؟ شهرت صبحانهٔ وان",
@@ -1096,7 +1096,7 @@
   ]
  },
  "s4_i": 2,
- "s5_i": 4,
+ "s5_i": 5,
  "s8_i": 11,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
@@ -4294,8 +4294,8 @@
  "s1_g": 44,
  "s10_g": 43,
  "reply_error": {
-  "at": "2026-12-21T13:43+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEgVr2Aihx8LbUapLiVcAGf\"}}"
+  "at": "2026-12-21T14:27+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AV49v26BHiISg0UNxAQqP4r\"}}"
  },
  "smart_times": {
   "at": "2026-12-16T08:57+03:00",
