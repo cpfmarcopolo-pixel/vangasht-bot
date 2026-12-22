@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-17T23:00+03:00",
-   "slot": "s10",
-   "item": "s10:شبتون بخیر",
-   "media": "18129201512292764"
-  },
-  {
    "at": "2026-12-18T08:55+03:00",
    "slot": "s1",
    "item": "s1:صبح بخیر",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "18178435819505074"
+  },
+  {
+   "at": "2026-12-22T22:55+03:00",
+   "slot": "s10",
+   "item": "s10:شبتون آروم",
+   "media": "18143729578637645"
   }
  ],
  "media_done": [
@@ -942,8 +942,8 @@
   "1oa2JVUBclcdnUep7lpXZtB9Lx-GrOwQz": "2026-12-19T08:53+03:00",
   "1R_9KOxhGqaqOx0xiozuOssY9KRuaRjda": "2026-12-21T22:53+03:00",
   "1rdaqYajmUFC4HVReppZtat5eAQkES0M4": "2026-12-21T08:53+03:00",
-  "1n-GtBl_AyPPQOynQdOGtDDEtKMCMrik8": "2026-11-22T22:52+03:00",
-  "166E3DvVaZ7xpzrv5MfNGwR3naC-LM6et": "2026-11-22T22:52+03:00",
+  "1n-GtBl_AyPPQOynQdOGtDDEtKMCMrik8": "2026-12-22T22:53+03:00",
+  "166E3DvVaZ7xpzrv5MfNGwR3naC-LM6et": "2026-12-22T22:53+03:00",
   "1V8E99LjFFQ9_MGTbDNYtFVRm5U6n2gQ-": "2026-12-22T08:53+03:00",
   "11XwSNUmkRuo1Cj_QWTyiizmXw6QZG_QX": "2026-11-23T22:52+03:00",
   "1UOSn_f1qW5oiwYfYhB6WqQqr1DPwsFOe": "2026-11-24T08:52+03:00",
@@ -4296,7 +4296,7 @@
   "18121675532004567"
  ],
  "s1_g": 45,
- "s10_g": 44,
+ "s10_g": 45,
  "reply_error": {
   "at": "2026-12-22T12:57+03:00",
   "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXz-zx0aZm8iqZLx_gXo47G\"}}"
