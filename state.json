@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-17T11:03+03:00",
-   "slot": "s2",
-   "item": "ai:گربهٔ وانی و چشم‌های دورنگش",
-   "media": "18119563511031808"
-  },
-  {
    "at": "2026-12-17T11:55+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبحتون قشنگ",
    "media": "18404865157200677"
+  },
+  {
+   "at": "2026-12-22T11:05+03:00",
+   "slot": "s2",
+   "item": "ai:چک‌لیست چمدان زمستانی برای سفر به وان",
+   "media": "18661985545039465"
   }
  ],
  "media_done": [
@@ -475,6 +475,10 @@
   {
    "day": "2026-12-19",
    "topic": "قلعهٔ هوشاب؛ قلعهٔ سنگی روی صخره در مسیر"
+  },
+  {
+   "day": "2026-12-22",
+   "topic": "چک‌لیست چمدان زمستانی برای سفر به وان"
   }
  ],
  "inspo": {
@@ -4294,8 +4298,8 @@
  "s1_g": 45,
  "s10_g": 44,
  "reply_error": {
-  "at": "2026-12-22T08:57+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"ACF7DXb6c0j04lRyqDWZnHG\"}}"
+  "at": "2026-12-22T11:05+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhHP3ymjBFDQeqZHuRa6BXu\"}}"
  },
  "smart_times": {
   "at": "2026-12-22T08:57+03:00",
