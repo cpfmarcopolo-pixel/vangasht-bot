@@ -1,8 +1,10 @@
 {
- "slot": "s2",
- "file": "2026-12-22-s2.jpg",
+ "slot": "s3",
+ "file": null,
  "caption": null,
  "advance": null,
- "item": "ai:چک‌لیست چمدان زمستانی برای سفر به وان",
- "done": true
+ "item": "vlog",
+ "video": "dl/2026-12-22-s3-ig.mp4",
+ "reel": false,
+ "done": null
 }
