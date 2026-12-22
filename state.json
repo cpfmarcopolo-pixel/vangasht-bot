@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-17T11:55+03:00",
-   "slot": "s3",
-   "item": "vlog",
-   "media": "17999356272099992"
-  },
-  {
    "at": "2026-12-17T12:55+03:00",
    "slot": "s4",
    "item": "s4:آکدامار، جزیره‌ای با قصه",
@@ -361,6 +355,12 @@
    "slot": "s2",
    "item": "ai:چک‌لیست چمدان زمستانی برای سفر به وان",
    "media": "18661985545039465"
+  },
+  {
+   "at": "2026-12-22T11:58+03:00",
+   "slot": "s3",
+   "item": "vlog",
+   "media": "18118334030336937"
   }
  ],
  "media_done": [
@@ -773,20 +773,20 @@
   "d:1pZShAFG5TewYd_zEjIM_oC-DRbr557z3": 7,
   "d:1RRRSI3VhtoC6qUIQ8jJ5ClHvF0XWybi9": 7,
   "d:1pmrroHbK07iOqDXqVY-2qOyIhQJt62C_": 5,
-  "d:1LyOsA_-v6si4Gk7w0QdpWhmHodt3oaJ8": 4,
-  "d:15HYZbAJINWRhZVtKk-1dXM3oLDqY3Ujs": 4,
-  "d:1KfHinz5_yEE54GAKX_3Ye6XR7jMtUl4O": 4,
-  "d:1FJIhuShpzHZTP2Hu79-fuGDmgHuC9JFL": 4,
-  "d:111Oc5TIdiXCIo49Ogo3HJmp-KWHi9h01": 4,
-  "d:1AYuyHl9vicHg84Jx1VuvlXs8eJD2gtVP": 4,
-  "d:1QSbvETkTHk0SwjLBZgH1uzy5q3jMl4Pm": 4,
+  "d:1LyOsA_-v6si4Gk7w0QdpWhmHodt3oaJ8": 5,
+  "d:15HYZbAJINWRhZVtKk-1dXM3oLDqY3Ujs": 5,
+  "d:1KfHinz5_yEE54GAKX_3Ye6XR7jMtUl4O": 5,
+  "d:1FJIhuShpzHZTP2Hu79-fuGDmgHuC9JFL": 5,
+  "d:111Oc5TIdiXCIo49Ogo3HJmp-KWHi9h01": 5,
+  "d:1AYuyHl9vicHg84Jx1VuvlXs8eJD2gtVP": 5,
+  "d:1QSbvETkTHk0SwjLBZgH1uzy5q3jMl4Pm": 5,
   "d:1kKLqjKHcVxZlmWoMS1NXs42bqXMSo9u3": 7,
   "d:1E0MGaPnMeV0TWbQYcfTA2ooOI4cXaMzO": 7,
   "d:1Xyu2gMwNrtsblYdDUD3EtWxWC-blBSpp": 7,
   "d:1t68rAzmW6BBebqhGBaFEBmeIcWHhs3kd": 7,
   "d:1sOYeGk8T7gPqV2Bmk3KmjNHHB9ngY92K": 7,
   "d:1Lj01z_9LlQ6Es-tWqTdO7PHUwIEdPL95": 7,
-  "d:13Yxm1I_TVcK0HUNVpQ89oOJlZS6bFFLN": 4,
+  "d:13Yxm1I_TVcK0HUNVpQ89oOJlZS6bFFLN": 5,
   "d:1Wpt_lkK8n8_iIvCvEbH5cTEoBg3xXzI5": 4,
   "d:1ehQKeKZsg_P2mUxPw8qp2g4FXrvnN5dX": 4,
   "d:1NES8mP4efVywj2Krz7WjAbGBzrXuzNyj": 4,
@@ -805,34 +805,34 @@
   "d:10tYCgXlRWHkI-kP56iRKDUqTqg95wp4T": 4
  },
  "pexels_used": [
-  "x170912",
-  "x119190",
-  "x140186",
-  "x381054",
-  "x50622",
-  "x273476",
-  "x371424",
-  "x236256",
-  "x2576",
-  "x25",
-  "x84906",
-  "x11284",
-  "x31550",
-  "x7262",
-  "x156103",
-  "x71747",
-  "x79899",
-  "x267036",
   "x34971",
+  "x79899",
+  "x84906",
+  "x31550",
+  "x140186",
+  "x273476",
+  "x67201",
+  "x50622",
   "x4730",
-  "x149938",
-  "x173358",
-  "x222349",
+  "x381054",
+  "x236256",
   "x118768",
-  "x67201"
+  "x222349",
+  "x173358",
+  "x149938",
+  "x71747",
+  "x11284",
+  "x25",
+  "x156103",
+  "x7262",
+  "x119190",
+  "x2576",
+  "x170912",
+  "x267036",
+  "x371424"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-21T11:54+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-22T11:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-21T17:23+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-21T20:53+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-21T12:53+03:00",
@@ -969,7 +969,7 @@
   "1FKSGblmWZjkBWOWcShlOOZMr51eeWqlf": "2026-12-14T12:53+03:00",
   "1D-bcmr0SiU0bRPVPBIoJnJe3MZiToN2Q": "2026-12-20T08:53+03:00"
  },
- "vlog_i": 9,
+ "vlog_i": 12,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4298,8 +4298,8 @@
  "s1_g": 45,
  "s10_g": 44,
  "reply_error": {
-  "at": "2026-12-22T11:05+03:00",
-  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhHP3ymjBFDQeqZHuRa6BXu\"}}"
+  "at": "2026-12-22T11:58+03:00",
+  "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1xfY3ieI0Z0PqGmNUdbJ8T\"}}"
  },
  "smart_times": {
   "at": "2026-12-22T08:57+03:00",
