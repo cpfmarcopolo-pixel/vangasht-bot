@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-17T13:42+03:00",
-   "slot": "p1",
-   "item": "tour:vangezi3.mp4",
-   "media": "17936444481429430"
-  },
-  {
    "at": "2026-12-17T14:28+03:00",
    "slot": "s5",
    "item": "s5:دم هتل میایم دنبالت 🚢",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:قدم بزن، تخفیف بگیر 🏷",
    "media": "17986613607127263"
+  },
+  {
+   "at": "2026-12-22T13:42+03:00",
+   "slot": "p1",
+   "item": "tour:havinsblog_9dc34c007d4443f59fa9673160cf6",
+   "media": "18120561995522457"
   }
  ],
  "media_done": [
@@ -1077,7 +1077,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "ویدیوی گشت وان گشت؛ تجربه‌ای که باید دید",
    "بازار روس‌ها (Rus Pazari) در یک روز ابری",
    "مجسمهٔ ماهی اینجی کفالی در ساحل دریاچهٔ ",
    "پیاده‌روی کنار ساحل ادرمیت وان",
@@ -1096,7 +1095,8 @@
    "ویدیوی نمای هوایی جزیرهٔ چارپاناک در دری",
    "ویدیوی تور آبشار مرادیه وان؛ آبشار پرآب ",
    "ویدیوی یک گشت وان‌گشت؛ دعوت به رزرو و هم",
-   "آبشار مرادیه در مه و برف زمستانی"
+   "آبشار مرادیه در مه و برف زمستانی",
+   "مجموعه لحظه‌های سفر در وان: غروب کنار تا"
   ]
  },
  "s4_i": 3,
@@ -4345,7 +4345,7 @@
   "1tf-XmRtcFdYa3FhzJI2xYgtmhBjtrhQp": "2026-12-20T19:38+03:00",
   "1eEtnpWQFNRPgr-F1tBgKlqKnK_vwbZvi": "2026-12-21T13:38+03:00",
   "1Mi67dJ_4cM5Wmxc1GuAWykKXi5CLHS1L": "2026-12-21T19:38+03:00",
-  "1Mz_3iOaCWJZseYFNo_zSEuPx6dIqhMRo": "2026-12-05T14:38+03:00",
+  "1Mz_3iOaCWJZseYFNo_zSEuPx6dIqhMRo": "2026-12-22T13:38+03:00",
   "1F9WMAxKDp7721_ejeIc8OLPbTlzbL-Nx": "2026-12-05T19:38+03:00",
   "15A5VAMH4wsnmWNIRgO5Tlhk1froHBgfp": "2026-12-06T14:38+03:00",
   "19GWAFKtZ5KEsjuu5XNgDgTfRzAp1Xnlc": "2026-12-06T19:38+03:00",
@@ -4375,7 +4375,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-21T19:38+03:00",
+  "at": "2026-12-22T13:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4414,7 +4414,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4"
+  "chosen": "havinsblog_9dc34c007d4443f59fa9673160cf6617.mp4"
  },
  "error_history": [
   {
