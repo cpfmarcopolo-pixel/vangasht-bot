@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-18T13:42+03:00",
-   "slot": "p1",
-   "item": "tour:edremit1.mp4",
-   "media": "18151061422576025"
-  },
-  {
    "at": "2026-12-18T14:26+03:00",
    "slot": "s5",
    "item": "s5:یک روز تا جزیرهٔ آکدامار ⛴",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:وان را آسان بگرد 🧭",
    "media": "18092771720304372"
+  },
+  {
+   "at": "2026-12-23T13:41+03:00",
+   "slot": "p1",
+   "item": "tour:van.gasht.turkiye_5f536099e6ac4d069b15fe",
+   "media": "18354299080253288"
   }
  ],
  "media_done": [
@@ -1078,7 +1078,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "مجسمهٔ ماهی اینجی کفالی در ساحل دریاچهٔ ",
    "پیاده‌روی کنار ساحل ادرمیت وان",
    "فلامینگوهای دریاچهٔ ارچک وان",
    "ویدیوی کامل یک گشت با وان گشت؛ هماهنگی ف",
@@ -1097,7 +1096,8 @@
    "ویدیوی یک گشت وان‌گشت؛ دعوت به رزرو و هم",
    "آبشار مرادیه در مه و برف زمستانی",
    "مجموعه لحظه‌های سفر در وان: غروب کنار تا",
-   "ویدیوی یک گشت وان‌گشت؛ دعوت به برنامه‌ری"
+   "ویدیوی یک گشت وان‌گشت؛ دعوت به برنامه‌ری",
+   "ویدیوی کامل یک گشت وان‌گشت؛ دعوت به همرا"
   ]
  },
  "s4_i": 4,
@@ -4349,7 +4349,7 @@
   "1Mz_3iOaCWJZseYFNo_zSEuPx6dIqhMRo": "2026-12-22T13:38+03:00",
   "1F9WMAxKDp7721_ejeIc8OLPbTlzbL-Nx": "2026-12-22T19:39+03:00",
   "15A5VAMH4wsnmWNIRgO5Tlhk1froHBgfp": "2026-12-06T14:38+03:00",
-  "19GWAFKtZ5KEsjuu5XNgDgTfRzAp1Xnlc": "2026-12-06T19:38+03:00",
+  "19GWAFKtZ5KEsjuu5XNgDgTfRzAp1Xnlc": "2026-12-23T13:38+03:00",
   "1Fjawf5vAszK-VDEr_TYFhqHUP1joaOYo": "2026-12-07T14:38+03:00",
   "1Im8uZq8LUL6NLd3GYqh3j7uBKwhNIQci": "2026-12-07T19:38+03:00",
   "1W_dvyI4Fd2U6nZSkR-nbG24pzYdtPoqw": "2026-12-08T14:38+03:00",
@@ -4376,7 +4376,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-22T19:39+03:00",
+  "at": "2026-12-23T13:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4415,7 +4415,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "Video from markopoloturizm"
+  "chosen": "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4"
  },
  "error_history": [
   {
