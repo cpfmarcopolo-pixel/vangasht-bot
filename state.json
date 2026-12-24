@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-19T08:58+03:00",
-   "slot": "s1",
-   "item": "s1:صبحتون قشنگ",
-   "media": "17895850638620656"
-  },
-  {
    "at": "2026-12-19T11:03+03:00",
    "slot": "s2",
    "item": "ai:قلعهٔ هوشاب؛ قلعهٔ سنگی روی صخره در مسیر",
@@ -361,6 +355,12 @@
    "slot": "s10",
    "item": "s10:شبتون بخیر",
    "media": "17949897960087561"
+  },
+  {
+   "at": "2026-12-24T08:57+03:00",
+   "slot": "s1",
+   "item": "s1:صبح بخیر",
+   "media": "18380557129246300"
   }
  ],
  "media_done": [
@@ -482,13 +482,20 @@
   }
  ],
  "inspo": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "own": [
    {
     "user": null,
-    "likes": 40,
+    "likes": 41,
     "comments": 2,
     "caption": "یه روز کامل روی آب‌های فیروزه‌ای دریاچهٔ وان، با یه برنامهٔ جمع‌وجور 🌊 /  / 🚐 ساعت ۱۰:۳۰ از هتل محل اقامتت راه می‌افتیم / 🐱 اول سراغ خانهٔ گربه‌های چشم‌رنگی وان / 🏰 بعد قلعهٔ وان و بام وان با اون منظرهٔ باز / 🌉 بعدش پل شیشه‌ای ساحل ادرمیت / 🚢 آخرش سوار کشتی‌های بزرگ فستا، لیمان و ساسا می‌شی، با دیجی‌پارتی و کف‌پارتی / 🏨 ساعت ۱۶ هم برمی‌گردیم هتل /  / هماهنگی‌ها همه به فارسیه، فقط بیا و لذت ببر 😊 /  / برای رزرو به دایرکت یا واتس‌اپ پیام بدید 📲 / جزئیات بیشتر: vangasht.com/tour /  / تو کدوم قسمتش بیشتر ذوق می‌کنی؟ گربه‌ها، قلعه یا کشتی؟ 👇 /  / 📲 جهت رزرو تور: دکمهٔ واتس‌اپ در پروفایل @vangasht.van / 🌐 vangasht.com/tour/cruise / WhatsApp: +989141472696 /  / #وان #وان_ترکیه #سفر_به_وان #تور_وان #تورهای_وان #گردشگری_وان #ترکیه #VanTurkey #Van #VanGölü #وان_گشت",
+    "type": "ریلز"
+   },
+   {
+    "user": null,
+    "likes": 36,
+    "comments": 0,
+    "caption": "شب توی وان خواب نداره، فقط شیرینی داره 🌙🍯 /  / 🍯 ویترین بقلوا که از جلوش بی‌خیال رد شدن نداره / 🌃 خیابونی که شب هم شلوغ و زنده‌ست / ✨ طلافروشی‌هایی که نورشون چشم رو می‌گیره / 🍽 رستوران بوفه، برای وقتی که می‌خوای همه‌چیز رو یه‌جا ببینی و انتخاب کنی / ☂️ کوچهٔ چترهای رنگی، مخصوص یه قاب خوشگل و یه قدم آروم /  / 💳 یه نکتهٔ کوچیک: با کارت تخفیف وان گشت، تو مغازه‌های طرف قرارداد با اسکن QR می‌تونی ۱۰٪ تخفیف بگیری. /  / برای هماهنگی و اطلاعات بیشتر به دایرکت یا واتس‌اپ پیام بدید 📩 /  / تو اولین چیزی که توی این ویدیو سراغش می‌ری کدومه؟ شیرینی، خرید یا قدم‌زدن؟ 👇 /  / 🔗 vangasht.com/shahr-van /  / #وان #وان_ترکیه #سفر_به_وان #وان_گشت #گردشگری_وان #خرید_در_وان /  / 📲 جهت رزرو تور: دکمهٔ واتس‌اپ در پروفایل @vangasht.van / 🌐 vangasht.com/tour / WhatsApp: +989141472696 /  / #وان #وان_ترکیه #سفر_به_وان #تور_وان #تورهای_وان #گردشگری_وان #ترکیه #VanTurkey #Van #VanGölü #وان_گشت",
     "type": "ریلز"
    },
    {
@@ -504,20 +511,13 @@
     "comments": 0,
     "caption": "جمعه‌ست و دلت سفر می‌خواد؟ 🧳✨ /  / این ویدیو یه گوشه از یه گشت با وان گشته 🎥 /  / 🗣 همه‌چیز به فارسی؛ نگران زبان نباش / 🗺 برنامه از قبل چیده شده، تو فقط همراه شو / 📸 قاب‌هایی که وان رو خاص می‌کنه / 🤝 از هماهنگی تا برگشت، کنارتیم /  / برای رزرو به دایرکت یا واتس‌اپ پیام بدید 💬 / تورها رو ببین: vangasht.com/tour /  / تو اگه همین هفته می‌اومدی وان، اول کجا می‌رفتی؟ 👇 /  / 📲 جهت رزرو تور: دکمهٔ واتس‌اپ در پروفایل @vangasht.van / 🌐 vangasht.com/tour / WhatsApp: +989141472696 /  / #وان #وان_ترکیه #سفر_به_وان #تور_وان #تورهای_وان #گردشگری_وان #ترکیه #VanTurkey #Van #VanGölü #وان_گشت",
     "type": "ریلز"
-   },
-   {
-    "user": null,
-    "likes": 13,
-    "comments": 0,
-    "caption": "آبشار مرادیه توی مه و برف، یه قاب کاملاً متفاوته ❄️🌫 /  / رودخانه می‌خروشه، درخت‌ها بی‌برگن و همه‌جا سفیده 🤍 /  / 🌊 آبشار پهن مرادیه روی رود بندیماهی / 🌉 پل معلق درست روبه‌روی آبشار، یکی از قاب‌های اصلی عکس / ☕ چایخانه‌های کنار آب برای یه استراحت دلچسب / 📍 حدود ۸۰ کیلومتر با وان فاصله داره / 🌿 اواخر بهار که برف‌ها آب می‌شن، آبشار پرآب‌تر و دیدنی‌تره /  / این تور با درخواست حداقل ۱۵ نفر برگزار می‌شه. با دوستات و همسفرات گروه بسازید 👫 /  / برای رزرو به دایرکت یا واتس‌اپ پیام بدید 📲 /  / شما آبشار رو بیشتر توی کدوم فصل دوست دارید؟ زمستونی یا بهاری؟ 👇 /  / #وان #وان_ترکیه #آبشار_مرادیه #وان_گشت /  / 📲 جهت رزرو تور: دکمهٔ واتس‌اپ در پروفایل @vangasht.van / 🌐 vangasht.com/tour/muradiye / WhatsApp: +989141472696 /  / #وان #وان_ترکیه #سفر_به_وان #تور_وان #تورهای_وان #گردشگری_وان #ترکیه #VanTurkey #Van #VanGölü #وان_گشت",
-    "type": "ریلز"
    }
   ],
   "others": [
    {
     "user": "delfan_turizm",
-    "likes": 94194,
-    "comments": 3282,
+    "likes": 94170,
+    "comments": 3283,
     "caption": "#دلفان_توریزم #وان_ترکیه #توروان #فستیوال_رنگ #توربام",
     "type": "ریلز"
    },
@@ -530,49 +530,49 @@
    },
    {
     "user": "setare_van65",
-    "likes": 6278,
+    "likes": 6277,
     "comments": 1320,
     "caption": "سوئیت سه خواب مناسب تعداد بالا قیمت مناسب  / امکانات: مرکز شهر وای فای و آسانسور ✅  / حوله و شامپو ،ماشین لباس شویی،احاق گاز ،تلویزیون ،سرویس بهداشتی ایرانی .فرنگی سیار.✅ پنکه دارد ✅ صبحانه ندارد ❌  /  / آدرس سمت بشیول.. با جمهوریت مرکز خرید هفت دقیقه پیاده روی /  / #سوئیت_مبله #ارزان_قیمت #ترکیه #قیمت_مناسب #هتل_آپارتمان",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 5216,
-    "comments": 924,
+    "likes": 5275,
+    "comments": 931,
     "caption": "از فرهنگ بختیاری و طلاسازی تا پل تاریخیِ صفویه. شما از کدوم بخشش بیشتر خوشتون اومد؟ / . / . / . / #روستای_تشنیز#تشنیز#کیار#سَلم#دستنا",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 4183,
-    "comments": 1070,
+    "likes": 4253,
+    "comments": 1097,
     "caption": "آیا میدونستین؟ / . / . / #فارسان_گردی #فارسان #فارسانیها#بختیاری_ام #اصالتِ",
     "type": "ریلز"
    },
    {
     "user": "istanbull.city",
-    "likes": 2935,
-    "comments": 463,
+    "likes": 3096,
+    "comments": 504,
     "caption": "🚑 سیستم درمان ایران و ترکیه بهتره یا اروپا؟ /  / به نظر من، یکی از برتری‌های ایران و ترکیه نسبت به اروپا، دسترسی سریع‌تر به خدمات درمانیه! 🇮🇷🇹🇷 /  / توی بعضی کشورهای اروپایی، تا وضعیتت اورژانسی تشخیص داده نشه، آمبولانس اعزام نمی‌کنن و برای ویزیت پزشک هم ممکنه مدت زیادی منتظر بمونی. / من شخصاً سیستم درمان ایران و ترکیه رو بیشتر می‌پسندم. 👏 / 💬 شما چه تجربه‌ای دارید؟ موافقید یا مخالف؟ /  / Healthcare in Europe has been a huge disappointment for me! / As a tourist in Europe, I experienced how difficult it can be to get medical help when you’re sick. / I’ve lived in Iran and Türkiye, where getting medical attention has been much easier and faster in my experience. / When someone is sick, they need care, attention, and support — not endless waiting or being told to manage on their own. / Healthcare should be there for people when they need it, not only when their condition becomes critical! / This is my personal experience, and I believe the system needs to do better. /  / #سیستم_درمان #زندگی_در_اروپا #زندگی_در_ترکیه #بیمارستان #اورژانس",
     "type": "ریلز"
    },
    {
-    "user": "the_puneh",
-    "likes": 2509,
-    "comments": 369,
-    "caption": "از قلعه بالا و قلعه پایین تا چشمه و هنر گچ‌کاری🤌🏻 / آشنایی با روستای سَلم☝🏼 / . / . / #سَلم#روستای_سَلم#شهرستان_کیار#کیار#چهارمحال_و_بختیاری",
+    "user": "van.gasht.turkiye",
+    "likes": 3315,
+    "comments": 151,
+    "caption": "VAN❣️🇹🇷 / . / #van #وان #وان_ترکیه #سوییت_وان #تور_وان",
     "type": "ریلز"
    },
    {
-    "user": "vanbuyuksehir65",
-    "likes": 2571,
-    "comments": 197,
-    "caption": "Van’ın Şamranaltı Mahallesi’nde okul servisinde yorgun merminin isabet etmesi sonucu yaşamını yitiren ilkokul üçüncü sınıf öğrencisi kız çocuğunun Sümeyye Sancar olduğu öğrenildi.",
-    "type": "عکس"
+    "user": "the_puneh",
+    "likes": 2528,
+    "comments": 370,
+    "caption": "از قلعه بالا و قلعه پایین تا چشمه و هنر گچ‌کاری🤌🏻 / آشنایی با روستای سَلم☝🏼 / . / . / #سَلم#روستای_سَلم#شهرستان_کیار#کیار#چهارمحال_و_بختیاری",
+    "type": "ریلز"
    }
   ],
   "errors": {
-   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AaRmIgL8m"
+   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AxWu8KfwC"
   }
  },
  "photos_used": [
@@ -949,7 +949,7 @@
   "11XwSNUmkRuo1Cj_QWTyiizmXw6QZG_QX": "2026-12-23T22:53+03:00",
   "1UOSn_f1qW5oiwYfYhB6WqQqr1DPwsFOe": "2026-12-23T08:53+03:00",
   "1UcvoU-HPJIeKEm8FuH8GU8fO1QtU1dqP": "2026-11-24T22:53+03:00",
-  "1vK3HupbmWI6rdApRXzvhJPCaCAFFPTQ-": "2026-11-25T08:52+03:00",
+  "1vK3HupbmWI6rdApRXzvhJPCaCAFFPTQ-": "2026-12-24T08:53+03:00",
   "1H8JwfcX5slcSjnpB4SAse3viF49JA7rW": "2026-11-25T22:52+03:00",
   "1Wy37K7y1htOeCYxLvQ5tIyhLSmeBiD1y": "2026-11-26T08:52+03:00",
   "1MaeJUPFLjS7dTteFX0KI_kIEz94_hKQy": "2026-11-26T22:53+03:00",
@@ -4310,7 +4310,7 @@
   "17949271758379406",
   "18121675532004567"
  ],
- "s1_g": 46,
+ "s1_g": 47,
  "s10_g": 46,
  "reply_error": {
   "at": "2026-12-22T12:57+03:00",
