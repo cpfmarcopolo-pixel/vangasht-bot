@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-20T20:57+03:00",
-   "slot": "s9",
-   "item": "todayposts",
-   "media": "17919787305559785"
-  },
-  {
    "at": "2026-12-20T22:56+03:00",
    "slot": "s10",
    "item": "s10:شبتون بخیر",
@@ -361,6 +355,12 @@
    "slot": "p2",
    "item": "tour:van_omrumun_milad_65_86795e134d214f88aaf",
    "media": "18152127448730343"
+  },
+  {
+   "at": "2026-12-25T20:56+03:00",
+   "slot": "s9",
+   "item": "todayposts",
+   "media": "18124293557321095"
   }
  ],
  "media_done": [
@@ -845,7 +845,7 @@
   "x381054"
  ],
  "music_last": {
-  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-24T20:53+03:00",
+  "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-25T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-25T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-25T17:24+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-25T11:54+03:00",
