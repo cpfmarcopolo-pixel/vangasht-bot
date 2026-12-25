@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-20T22:56+03:00",
-   "slot": "s10",
-   "item": "s10:شبتون بخیر",
-   "media": "18122173037017652"
-  },
-  {
    "at": "2026-12-21T08:58+03:00",
    "slot": "s1",
    "item": "s1:صبح بخیر",
@@ -361,6 +355,12 @@
    "slot": "s9",
    "item": "todayposts",
    "media": "18124293557321095"
+  },
+  {
+   "at": "2026-12-25T22:56+03:00",
+   "slot": "s10",
+   "item": "s10:شبتون آروم",
+   "media": "18393596065236868"
   }
  ],
  "media_done": [
@@ -962,9 +962,9 @@
   "1UOSn_f1qW5oiwYfYhB6WqQqr1DPwsFOe": "2026-12-23T08:53+03:00",
   "1UcvoU-HPJIeKEm8FuH8GU8fO1QtU1dqP": "2026-12-24T22:53+03:00",
   "1vK3HupbmWI6rdApRXzvhJPCaCAFFPTQ-": "2026-12-24T08:53+03:00",
-  "1H8JwfcX5slcSjnpB4SAse3viF49JA7rW": "2026-11-25T22:52+03:00",
+  "1H8JwfcX5slcSjnpB4SAse3viF49JA7rW": "2026-12-25T22:53+03:00",
   "1Wy37K7y1htOeCYxLvQ5tIyhLSmeBiD1y": "2026-12-25T08:53+03:00",
-  "1MaeJUPFLjS7dTteFX0KI_kIEz94_hKQy": "2026-11-26T22:53+03:00",
+  "1MaeJUPFLjS7dTteFX0KI_kIEz94_hKQy": "2026-12-25T22:53+03:00",
   "1PYFYrwUtX26kTesTdFbf4lsKfAR98xv-": "2026-11-27T08:52+03:00",
   "1oNszGMSMWbyw_bBoDC0-FBSzIuiIK6MR": "2026-11-27T22:52+03:00",
   "1Pwd6CkDPCaknVySWk0nwWBqbYNudHxsV": "2026-11-28T08:53+03:00",
@@ -4417,6 +4417,20 @@
    "text_pos": "",
    "dur": 30.86,
    "v": 4
+  },
+  "1H8JwfcX5slcSjnpB4SAse3viF49JA7rW": {
+   "text": "EDREMİT SAHİL",
+   "greeting": "",
+   "other_page": true,
+   "page": "@_ibrahimsaglam07",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "غروب آفتاب نارنجی در ساحل ادرمیت وان؛ درخت‌ها، مسیر دوچرخه، مردم در حال قدم‌زدن و دریاچه",
+   "place": "ساحل ادرمیت",
+   "text_pos": "top",
+   "dur": 23.54,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -4442,14 +4456,15 @@
   "mazestaparvaz_56db2037df974e68a59969074fc5e965.mp4": "YASAMANNASRI",
   "877c08f489604214b495a2ab6444c9a5.mp4": "@masoud.music.ai",
   "vanbuyuksehir65_f541634a5cfe4ea8ac98054825b85148.mp4": "@vanbuyuksehir65",
-  "Ins2916310794_eb6f00fffda64a9e8ab870a1dfa7671e.mp4": "yarmuzic and shadmehrrmusic (شادمهر موزی"
+  "Ins2916310794_eb6f00fffda64a9e8ab870a1dfa7671e.mp4": "yarmuzic and shadmehrrmusic (شادمهر موزی",
+  "edremit.mp4": "@_ibrahimsaglam07"
  },
  "replied_comments": [
   "17949271758379406",
   "18121675532004567"
  ],
  "s1_g": 48,
- "s10_g": 47,
+ "s10_g": 48,
  "reply_error": {
   "at": "2026-12-22T12:57+03:00",
   "error": "Instagram API error 400 on 18130694767908776/replies: {\"error\":{\"message\":\"(#100) Missing Permission\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXz-zx0aZm8iqZLx_gXo47G\"}}"
