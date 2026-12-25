@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-20T19:41+03:00",
-   "slot": "p2",
-   "item": "tour:moradiyeselale.mp4",
-   "media": "18176730298509648"
-  },
-  {
    "at": "2026-12-20T20:57+03:00",
    "slot": "s9",
    "item": "todayposts",
@@ -361,6 +355,12 @@
    "slot": "s8",
    "item": "s8:قلعهٔ هوشاپ، بر فراز صخره 🏰",
    "media": "18096576284216682"
+  },
+  {
+   "at": "2026-12-25T19:43+03:00",
+   "slot": "p2",
+   "item": "tour:van_omrumun_milad_65_86795e134d214f88aaf",
+   "media": "18152127448730343"
   }
  ],
  "media_done": [
@@ -1090,7 +1090,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "تور روزانهٔ کشتی جزیرهٔ آکدامار؛ از گربه",
    "ساحل ادرمیت و اسکلهٔ شیشه‌ای در یک روز ا",
    "ویدیوی گشت وان گشت؛ وان را از نزدیک ببین",
    "گشت کامل وان گشت؛ سفر بدون دغدغه با هماه",
@@ -1109,7 +1108,8 @@
    "ویدیوی گشت شبانه و خرید در شهر وان: بقلو",
    "ویدیوی کامل یک گشت یک‌روزهٔ وان‌گشت؛ از ",
    "ویدیوی گورپینار: شهرکی آرام با رودخانهٔ ",
-   "ویدیوی شب وان: نمای شهر و خلیج با چراغ‌ه"
+   "ویدیوی شب وان: نمای شهر و خلیج با چراغ‌ه",
+   "ویدیوی باغچه‌سرای (Bahçesaray): تابلوی ق"
   ]
  },
  "s4_i": 6,
@@ -4403,6 +4403,20 @@
    "text_pos": "top",
    "dur": 0,
    "v": 4
+  },
+  "1ieYEPKO4U9qiaZc_ukDEDV0e6QFKkuBD": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": true,
+   "own_boxes": [],
+   "ar": 0.5625,
+   "scene": "تابلوی بزرگ «BAHCESARAY» با قلب لانه‌زنبوری روی سنگفرش، و آبشار خروشان کنار غار در روز آفتابی و آسمان صاف",
+   "place": "Bahçesaray",
+   "text_pos": "",
+   "dur": 30.86,
+   "v": 4
   }
  },
  "skipped_files": {
@@ -4492,7 +4506,7 @@
   "1Im8uZq8LUL6NLd3GYqh3j7uBKwhNIQci": "2026-12-24T13:38+03:00",
   "1W_dvyI4Fd2U6nZSkR-nbG24pzYdtPoqw": "2026-12-24T19:38+03:00",
   "11_cZJiWStGYmOVRr4Sp0EzDLshE1PyNm": "2026-12-25T13:38+03:00",
-  "1ieYEPKO4U9qiaZc_ukDEDV0e6QFKkuBD": "2026-12-09T14:38+03:00",
+  "1ieYEPKO4U9qiaZc_ukDEDV0e6QFKkuBD": "2026-12-25T19:38+03:00",
   "11VyEXSBvYsG17wWzYOFwF1UbcI9gMymC": "2026-12-09T19:38+03:00",
   "1bnWEwNsgqDRScVa984f2R3Ay9pnl34zm": "2026-12-10T13:38+03:00",
   "1Dfm61YPfa0oTuK9aPzWxaM8zQuia2SeN": "2026-12-10T19:45+03:00",
@@ -4514,7 +4528,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-25T13:38+03:00",
+  "at": "2026-12-25T19:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4553,7 +4567,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "van_omrumun_milad_65_ecb42788e3e44067a564ef05161de47a.mp4"
+  "chosen": "van_omrumun_milad_65_86795e134d214f88aaf6fcaeb64f4bcf.mp4"
  },
  "error_history": [
   {
