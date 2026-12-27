@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-22T11:05+03:00",
-   "slot": "s2",
-   "item": "ai:چک‌لیست چمدان زمستانی برای سفر به وان",
-   "media": "18661985545039465"
-  },
-  {
    "at": "2026-12-22T11:58+03:00",
    "slot": "s3",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبح بخیر",
    "media": "18049311710837286"
+  },
+  {
+   "at": "2026-12-27T11:05+03:00",
+   "slot": "s2",
+   "item": "rates",
+   "media": "18111659186366185"
   }
  ],
  "media_done": [
@@ -888,7 +888,7 @@
   "11YaI4p2ZI-qjNXQ4bXRuejBf-UFAXDKR": "2026-12-23T15:53+03:00",
   "1BTYvwOgAh6duGg1HaS0o2OwIN5pQA7PF": "2026-12-05T22:53+03:00",
   "1k-KyiRf0yyVTGLj6UMbJZJWLchhJ6vcS": "2026-12-04T08:52+03:00",
-  "1ngL9kAa5rvCydUIuQHjnvQOwNC1_dmiz": "2026-12-15T11:01+03:00",
+  "1ngL9kAa5rvCydUIuQHjnvQOwNC1_dmiz": "2026-12-27T11:01+03:00",
   "1jaaCnvkMJZiQRnYkl5VMOJwE-V_lUjin": "2026-12-16T14:23+03:00",
   "1sjAcrPqOpPKqux_uRgpKOTk65efReAqB": "2026-12-24T15:53+03:00",
   "1lzWgWguX7p5t4WvRNOTNCtqSLY7PoZem": "2026-12-20T18:53+03:00",
