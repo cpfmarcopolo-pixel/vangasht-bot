@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-22T08:57+03:00",
-   "slot": "s1",
-   "item": "s1:صبحتون قشنگ",
-   "media": "18404865157200677"
-  },
-  {
    "at": "2026-12-22T11:05+03:00",
    "slot": "s2",
    "item": "ai:چک‌لیست چمدان زمستانی برای سفر به وان",
@@ -361,6 +355,12 @@
    "slot": "s10",
    "item": "s10:شبتون بخیر",
    "media": "18136289059869086"
+  },
+  {
+   "at": "2026-12-27T08:55+03:00",
+   "slot": "s1",
+   "item": "s1:صبح بخیر",
+   "media": "18049311710837286"
   }
  ],
  "media_done": [
@@ -486,7 +486,7 @@
   }
  ],
  "inspo": {
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "own": [
    {
     "user": null,
@@ -511,8 +511,8 @@
    },
    {
     "user": null,
-    "likes": 15,
-    "comments": 0,
+    "likes": 16,
+    "comments": 1,
     "caption": "آبشار مرادیه توی مه و برف، یه قاب کاملاً متفاوته ❄️🌫 /  / رودخانه می‌خروشه، درخت‌ها بی‌برگن و همه‌جا سفیده 🤍 /  / 🌊 آبشار پهن مرادیه روی رود بندیماهی / 🌉 پل معلق درست روبه‌روی آبشار، یکی از قاب‌های اصلی عکس / ☕ چایخانه‌های کنار آب برای یه استراحت دلچسب / 📍 حدود ۸۰ کیلومتر با وان فاصله داره / 🌿 اواخر بهار که برف‌ها آب می‌شن، آبشار پرآب‌تر و دیدنی‌تره /  / این تور با درخواست حداقل ۱۵ نفر برگزار می‌شه. با دوستات و همسفرات گروه بسازید 👫 /  / برای رزرو به دایرکت یا واتس‌اپ پیام بدید 📲 /  / شما آبشار رو بیشتر توی کدوم فصل دوست دارید؟ زمستونی یا بهاری؟ 👇 /  / #وان #وان_ترکیه #آبشار_مرادیه #وان_گشت /  / 📲 جهت رزرو تور: دکمهٔ واتس‌اپ در پروفایل @vangasht.van / 🌐 vangasht.com/tour/muradiye / WhatsApp: +989141472696 /  / #وان #وان_ترکیه #سفر_به_وان #تور_وان #تورهای_وان #گردشگری_وان #ترکیه #VanTurkey #Van #VanGölü #وان_گشت",
     "type": "ریلز"
    }
@@ -520,8 +520,8 @@
   "others": [
    {
     "user": "delfan_turizm",
-    "likes": 94173,
-    "comments": 3279,
+    "likes": 94167,
+    "comments": 3281,
     "caption": "#دلفان_توریزم #وان_ترکیه #توروان #فستیوال_رنگ #توربام",
     "type": "ریلز"
    },
@@ -535,48 +535,48 @@
    {
     "user": "setare_van65",
     "likes": 6272,
-    "comments": 1321,
+    "comments": 1322,
     "caption": "سوئیت سه خواب مناسب تعداد بالا قیمت مناسب  / امکانات: مرکز شهر وای فای و آسانسور ✅  / حوله و شامپو ،ماشین لباس شویی،احاق گاز ،تلویزیون ،سرویس بهداشتی ایرانی .فرنگی سیار.✅ پنکه دارد ✅ صبحانه ندارد ❌  /  / آدرس سمت بشیول.. با جمهوریت مرکز خرید هفت دقیقه پیاده روی /  / #سوئیت_مبله #ارزان_قیمت #ترکیه #قیمت_مناسب #هتل_آپارتمان",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 5390,
-    "comments": 940,
+    "likes": 5424,
+    "comments": 942,
     "caption": "از فرهنگ بختیاری و طلاسازی تا پل تاریخیِ صفویه. شما از کدوم بخشش بیشتر خوشتون اومد؟ / . / . / . / #روستای_تشنیز#تشنیز#کیار#سَلم#دستنا",
     "type": "ریلز"
    },
    {
     "user": "istanbull.city",
-    "likes": 3351,
-    "comments": 544,
+    "likes": 3428,
+    "comments": 559,
     "caption": "🚑 سیستم درمان ایران و ترکیه بهتره یا اروپا؟ /  / به نظر من، یکی از برتری‌های ایران و ترکیه نسبت به اروپا، دسترسی سریع‌تر به خدمات درمانیه! 🇮🇷🇹🇷 /  / توی بعضی کشورهای اروپایی، تا وضعیتت اورژانسی تشخیص داده نشه، آمبولانس اعزام نمی‌کنن و برای ویزیت پزشک هم ممکنه مدت زیادی منتظر بمونی. / من شخصاً سیستم درمان ایران و ترکیه رو بیشتر می‌پسندم. 👏 / 💬 شما چه تجربه‌ای دارید؟ موافقید یا مخالف؟ /  / Healthcare in Europe has been a huge disappointment for me! / As a tourist in Europe, I experienced how difficult it can be to get medical help when you’re sick. / I’ve lived in Iran and Türkiye, where getting medical attention has been much easier and faster in my experience. / When someone is sick, they need care, attention, and support — not endless waiting or being told to manage on their own. / Healthcare should be there for people when they need it, not only when their condition becomes critical! / This is my personal experience, and I believe the system needs to do better. /  / #سیستم_درمان #زندگی_در_اروپا #زندگی_در_ترکیه #بیمارستان #اورژانس",
     "type": "ریلز"
    },
    {
     "user": "van.gasht.turkiye",
-    "likes": 3318,
+    "likes": 3314,
     "comments": 151,
     "caption": "VAN❣️🇹🇷 / . / #van #وان #وان_ترکیه #سوییت_وان #تور_وان",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 2558,
-    "comments": 375,
+    "likes": 2570,
+    "comments": 370,
     "caption": "از قلعه بالا و قلعه پایین تا چشمه و هنر گچ‌کاری🤌🏻 / آشنایی با روستای سَلم☝🏼 / . / . / #سَلم#روستای_سَلم#شهرستان_کیار#کیار#چهارمحال_و_بختیاری",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 2553,
-    "comments": 253,
+    "likes": 2585,
+    "comments": 259,
     "caption": "بازم شوهره ناامیدش کرد🥲😂 / . / . / #طنزتلخ#شوچله#شب_یلدا#یلدا#بختیاری",
     "type": "ریلز"
    }
   ],
   "errors": {
-   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AdGay6hhd"
+   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AlrJ2sOfr"
   }
  },
  "photos_used": [
@@ -862,7 +862,7 @@
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-26T20:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-26T12:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-26T17:24+03:00",
-  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-26T11:54+03:00",
+  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-27T08:53+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
  },
@@ -981,7 +981,7 @@
   "1MaeJUPFLjS7dTteFX0KI_kIEz94_hKQy": "2026-12-25T22:53+03:00",
   "1PYFYrwUtX26kTesTdFbf4lsKfAR98xv-": "2026-12-26T08:55+03:00",
   "1oNszGMSMWbyw_bBoDC0-FBSzIuiIK6MR": "2026-11-27T22:52+03:00",
-  "1Pwd6CkDPCaknVySWk0nwWBqbYNudHxsV": "2026-11-28T08:53+03:00",
+  "1Pwd6CkDPCaknVySWk0nwWBqbYNudHxsV": "2026-12-27T08:53+03:00",
   "1sHvqfM5_y_JTU8lZhV7GVEOoTL4PuJfb": "2026-11-28T22:53+03:00",
   "1iHN-Fol0bJGydhniqGZj6HA274e52CF2": "2026-11-29T08:53+03:00",
   "1VgUzUv6mCax8aqOjN4ufCUPvGP1GfgZO": "2026-12-03T12:53+03:00",
@@ -4660,7 +4660,7 @@
   "17949271758379406",
   "18121675532004567"
  ],
- "s1_g": 49,
+ "s1_g": 50,
  "s10_g": 49,
  "reply_error": {
   "at": "2026-12-22T12:57+03:00",
