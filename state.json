@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-22T13:42+03:00",
-   "slot": "p1",
-   "item": "tour:havinsblog_9dc34c007d4443f59fa9673160cf6",
-   "media": "18120561995522457"
-  },
-  {
    "at": "2026-12-22T14:26+03:00",
    "slot": "s5",
    "item": "s5:زیر سایبان قرمز، دل‌خوش 🎶",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:لیرتو با خیال راحت بگیر",
    "media": "18131150731934850"
+  },
+  {
+   "at": "2026-12-27T13:42+03:00",
+   "slot": "p1",
+   "item": "tour:van_omrumun_milad_65_a48f05c5415c4cb8b31",
+   "media": "17931314169200171"
   }
  ],
  "media_done": [
@@ -1106,7 +1106,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "گشت کامل وان گشت؛ سفر بدون دغدغه با هماه",
    "ویدیوی تور کشتی جزیرهٔ آکدامار: کلیسای ص",
    "ویدیوی تور کشتی‌های بزرگ تفریحی روی دریا",
    "گشت وان گشت؛ سفر بدون دغدغه و با هماهنگی",
@@ -1125,7 +1124,8 @@
    "ویدیوی شب وان: نمای شهر و خلیج با چراغ‌ه",
    "ویدیوی باغچه‌سرای (Bahçesaray): تابلوی ق",
    "ویدیوی Müküs Su Başı در باغچه‌سرای (Bahç",
-   "ویدیوی سفرهٔ ماهی و سوپ ماست در کافه‌رست"
+   "ویدیوی سفرهٔ ماهی و سوپ ماست در کافه‌رست",
+   "ساحل سنگریزه‌ای اینکوی در گواش، آب فیروز"
   ]
  },
  "s4_i": 8,
@@ -4722,7 +4722,7 @@
   "1ieYEPKO4U9qiaZc_ukDEDV0e6QFKkuBD": "2026-12-25T19:38+03:00",
   "11VyEXSBvYsG17wWzYOFwF1UbcI9gMymC": "2026-12-26T13:39+03:00",
   "1bnWEwNsgqDRScVa984f2R3Ay9pnl34zm": "2026-12-26T19:38+03:00",
-  "1Dfm61YPfa0oTuK9aPzWxaM8zQuia2SeN": "2026-12-10T19:45+03:00",
+  "1Dfm61YPfa0oTuK9aPzWxaM8zQuia2SeN": "2026-12-27T13:38+03:00",
   "1K0ww_AS88b6f0G_2c0RRdETHx7pmn_dT": "2026-12-11T13:38+03:00",
   "1UN6Ow1TsbZhvqltFGDKkeHNbAcd2hpHO": "2026-12-11T19:38+03:00",
   "1DI7jPZdXOQGrlleaMk_BVolOUXuTglSE": "2026-12-12T13:38+03:00",
@@ -4741,7 +4741,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-26T19:38+03:00",
+  "at": "2026-12-27T13:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4780,7 +4780,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "van_omrumun_milad_65_276d2d8b066f4a71a2ff36219ff7f5a1.mp4"
+  "chosen": "van_omrumun_milad_65_a48f05c5415c4cb8b31f1c6cc75f2f61.mp4"
  },
  "error_history": [
   {
