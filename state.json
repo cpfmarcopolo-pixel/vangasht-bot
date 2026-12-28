@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-23T20:56+03:00",
-   "slot": "s9",
-   "item": "todayposts",
-   "media": "18215634826368169"
-  },
-  {
    "at": "2026-12-23T22:57+03:00",
    "slot": "s10",
    "item": "s10:شبتون بخیر",
@@ -361,6 +355,12 @@
    "slot": "p2",
    "item": "tour:vandan.kareler_6139b8441f8b4f62a02b3faaa",
    "media": "18138140626689161"
+  },
+  {
+   "at": "2026-12-28T20:57+03:00",
+   "slot": "s9",
+   "item": "todayposts",
+   "media": "18145545331620968"
   }
  ],
  "media_done": [
@@ -861,7 +861,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-28T12:53+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-28T08:54+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-28T20:53+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-28T11:53+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-28T17:23+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
