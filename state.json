@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-23T17:27+03:00",
-   "slot": "s7",
-   "item": "vlog",
-   "media": "17973000075241735"
-  },
-  {
    "at": "2026-12-23T18:55+03:00",
    "slot": "s8",
    "item": "s8:مرادیه، خروشان و پرآب 🌊",
@@ -361,6 +355,12 @@
    "slot": "s6",
    "item": "s6:اولین قابت تو آکدامار؟",
    "media": "18173776900488544"
+  },
+  {
+   "at": "2026-12-28T17:26+03:00",
+   "slot": "s7",
+   "item": "vlog",
+   "media": "18032947577952042"
   }
  ],
  "media_done": [
@@ -823,47 +823,47 @@
   "d:1ChOqaQQm9aye-XQXpWj6sjIPTt2eOQCf": 2,
   "d:1PwyGW0A9pHZqxBj5bcp-317FHYj6Zj2m": 2,
   "d:1RjBdtgcKLJWFG5aPgucx8rs-7s2O2VIM": 2,
-  "d:1Pxhw96lYrCoHCg7BJ1NVgULEwf_9pKpz": 2,
-  "d:1EOTgLRm4q0ZKamqOP30yiMbMOy4Dhuoh": 2,
-  "d:15j8f8amnY6JBCIhjr9njc2Go5vmxF8Ge": 2,
-  "d:1G3obhxSwt3RvQ0IUbCaIQlUmvz9KR-fK": 2,
-  "d:14yG4ggOUbXRCFA3xIuQpP3Ogy1rEf93q": 2,
-  "d:1wqdHeCYlVLVNznss3wMW0ykIdC-h2vdV": 2,
-  "d:1OAygTKtho1IYd-pUh4XP1J1a6MPFc8ns": 2,
-  "d:12q0IYx3-bVXxJX5aa15Cx6RuISRTepIG": 2
+  "d:1Pxhw96lYrCoHCg7BJ1NVgULEwf_9pKpz": 3,
+  "d:1EOTgLRm4q0ZKamqOP30yiMbMOy4Dhuoh": 3,
+  "d:15j8f8amnY6JBCIhjr9njc2Go5vmxF8Ge": 3,
+  "d:1G3obhxSwt3RvQ0IUbCaIQlUmvz9KR-fK": 3,
+  "d:14yG4ggOUbXRCFA3xIuQpP3Ogy1rEf93q": 3,
+  "d:1wqdHeCYlVLVNznss3wMW0ykIdC-h2vdV": 3,
+  "d:1OAygTKtho1IYd-pUh4XP1J1a6MPFc8ns": 3,
+  "d:12q0IYx3-bVXxJX5aa15Cx6RuISRTepIG": 3
  },
  "pexels_used": [
+  "x267036",
+  "x4730",
   "x84906",
-  "x2576",
-  "x149938",
-  "x119190",
+  "x79899",
   "x381054",
+  "x25",
   "x140186",
-  "x236256",
-  "x11284",
   "x67201",
+  "x11284",
+  "x71747",
+  "x156103",
+  "x50622",
+  "x149938",
+  "x222349",
+  "x173358",
+  "x236256",
   "x31550",
+  "x118768",
+  "x170912",
   "x371424",
+  "x119190",
+  "x7262",
   "x273476",
   "x34971",
-  "x170912",
-  "x173358",
-  "x79899",
-  "x7262",
-  "x25",
-  "x50622",
-  "x267036",
-  "x118768",
-  "x4730",
-  "x222349",
-  "x156103",
-  "x71747"
+  "x2576"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-28T12:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-28T08:54+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-28T11:53+03:00",
-  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-27T20:53+03:00",
+  "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-28T17:23+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
  },
@@ -998,7 +998,7 @@
   "1D-bcmr0SiU0bRPVPBIoJnJe3MZiToN2Q": "2026-12-20T08:53+03:00",
   "1oK9PPUvJsLySVuI1oz7dVi5vLULVYxmO": "2026-12-26T22:53+03:00"
  },
- "vlog_i": 8,
+ "vlog_i": 11,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
@@ -4625,6 +4625,20 @@
    "own_boxes": [],
    "ar": 1.1428571428571428,
    "scene": "گربهٔ سفید غول‌پیکر با چشمان دو رنگ (آبی و زرد) روی آبشاری پهن در روز آفتابی؛ تصویری خیالی و ساخته‌شده با ویرایش",
+   "place": "",
+   "text_pos": "",
+   "dur": 0,
+   "v": 4
+  },
+  "1OAygTKtho1IYd-pUh4XP1J1a6MPFc8ns": {
+   "text": "",
+   "greeting": "",
+   "other_page": false,
+   "page": "",
+   "music": false,
+   "own_boxes": [],
+   "ar": 1.1464968152866242,
+   "scene": "گربهٔ غول‌پیکر سفید با چشمان دو رنگ روی قلعه‌ای بالای تپه، کنار دریاچه و کوه، با پرچم ترکیه در روز آفتابی",
    "place": "",
    "text_pos": "",
    "dur": 0,
