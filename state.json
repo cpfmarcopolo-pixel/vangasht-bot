@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-24T08:57+03:00",
-   "slot": "s1",
-   "item": "s1:صبح بخیر",
-   "media": "18380557129246300"
-  },
-  {
    "at": "2026-12-24T11:04+03:00",
    "slot": "s2",
    "item": "rates",
@@ -361,6 +355,12 @@
    "slot": "s10",
    "item": "s10:شبتون آروم",
    "media": "18104951327417028"
+  },
+  {
+   "at": "2026-12-29T08:56+03:00",
+   "slot": "s1",
+   "item": "s1:صبحتون بخیر",
+   "media": "18130143083318587"
   }
  ],
  "media_done": [
@@ -486,7 +486,7 @@
   }
  ],
  "inspo": {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "own": [
    {
     "user": null,
@@ -520,36 +520,29 @@
   "others": [
    {
     "user": "delfan_turizm",
-    "likes": 94158,
-    "comments": 3279,
+    "likes": 94150,
+    "comments": 3276,
     "caption": "#دلفان_توریزم #وان_ترکیه #توروان #فستیوال_رنگ #توربام",
     "type": "ریلز"
    },
    {
     "user": "setare_van65",
-    "likes": 3861,
-    "comments": 2466,
-    "caption": "سوئیت شیک و نوساز در وان ترکیه  / ۱۲ واحد در یک ساختمان ...سیستم سرمایشی پنکه دارد ✅ / ظرفیت هر واحد نهایت چهار نفر  / امکانات :  وای فای و آسانسور ✅  / زیر ساختمان کافه هست میتونید صبحانه و قلیان و پایین تشریف ببرید ✅ پارکینگ روبروی ساختمان ✅ نگهبانی ۲۴ ساعته ✅ / اتو و لباسشویی و سشوار ✅ / حوله و ملافه نو ✅ / امکانات آشپزی کامل ✅ / چای ساز ✅ / یخچال تلویزیون ✅ / سرویس بهداشتی تمیز و فرنگی✅ / خیابان ماراش محله حافظیه  / #وان_ترکیه #آپارتمان_شیک 🇹🇷 #van #vantürkiye #سوئیت",
-    "type": "ریلز"
-   },
-   {
-    "user": "setare_van65",
-    "likes": 6272,
+    "likes": 6273,
     "comments": 1322,
     "caption": "سوئیت سه خواب مناسب تعداد بالا قیمت مناسب  / امکانات: مرکز شهر وای فای و آسانسور ✅  / حوله و شامپو ،ماشین لباس شویی،احاق گاز ،تلویزیون ،سرویس بهداشتی ایرانی .فرنگی سیار.✅ پنکه دارد ✅ صبحانه ندارد ❌  /  / آدرس سمت بشیول.. با جمهوریت مرکز خرید هفت دقیقه پیاده روی /  / #سوئیت_مبله #ارزان_قیمت #ترکیه #قیمت_مناسب #هتل_آپارتمان",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 5440,
-    "comments": 945,
+    "likes": 5455,
+    "comments": 948,
     "caption": "از فرهنگ بختیاری و طلاسازی تا پل تاریخیِ صفویه. شما از کدوم بخشش بیشتر خوشتون اومد؟ / . / . / . / #روستای_تشنیز#تشنیز#کیار#سَلم#دستنا",
     "type": "ریلز"
    },
    {
     "user": "istanbull.city",
-    "likes": 3501,
-    "comments": 577,
+    "likes": 3551,
+    "comments": 581,
     "caption": "🚑 سیستم درمان ایران و ترکیه بهتره یا اروپا؟ /  / به نظر من، یکی از برتری‌های ایران و ترکیه نسبت به اروپا، دسترسی سریع‌تر به خدمات درمانیه! 🇮🇷🇹🇷 /  / توی بعضی کشورهای اروپایی، تا وضعیتت اورژانسی تشخیص داده نشه، آمبولانس اعزام نمی‌کنن و برای ویزیت پزشک هم ممکنه مدت زیادی منتظر بمونی. / من شخصاً سیستم درمان ایران و ترکیه رو بیشتر می‌پسندم. 👏 / 💬 شما چه تجربه‌ای دارید؟ موافقید یا مخالف؟ /  / Healthcare in Europe has been a huge disappointment for me! / As a tourist in Europe, I experienced how difficult it can be to get medical help when you’re sick. / I’ve lived in Iran and Türkiye, where getting medical attention has been much easier and faster in my experience. / When someone is sick, they need care, attention, and support — not endless waiting or being told to manage on their own. / Healthcare should be there for people when they need it, not only when their condition becomes critical! / This is my personal experience, and I believe the system needs to do better. /  / #سیستم_درمان #زندگی_در_اروپا #زندگی_در_ترکیه #بیمارستان #اورژانس",
     "type": "ریلز"
    },
@@ -562,21 +555,28 @@
    },
    {
     "user": "the_puneh",
-    "likes": 2616,
-    "comments": 265,
+    "likes": 2644,
+    "comments": 268,
     "caption": "بازم شوهره ناامیدش کرد🥲😂 / . / . / #طنزتلخ#شوچله#شب_یلدا#یلدا#بختیاری",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 2000,
-    "comments": 375,
-    "caption": "شما تابحال به این روستای زیبا سفر کردین؟؟ / . / . / #قلعه_تک#روستای_قلعه_تک#استان_چهارمحال_و_بختیاری #شهرستان_کیار",
+    "likes": 2223,
+    "comments": 305,
+    "caption": "کی بلده؟😆 / . / . / #اصطلاح_فارسونی#بختیاری#لر#بختیاریها#اصالت",
+    "type": "ریلز"
+   },
+   {
+    "user": "istanbull.city",
+    "likes": 1532,
+    "comments": 318,
+    "caption": "⁨\tآرامگاهش تو ترکیه‌ست، زادگاهش تو افغانستان، ولی همه‌ی شعرهاش فارسیه. پس مولانا مال کیه؟ 👇 /  / مولانا سال ۱۲۰۷ در بلخ به دنیا اومد، خانواده‌ش از ترس حمله‌ی مغول کوچ کردن و آخر سر به قونیه رسیدن. اون زمان زبان ادبیات اون منطقه فارسی بود و مثنوی با بیش از ۲۵ هزار بیت به فارسی نوشته شد. کسی که زندگی مولانا رو زیر و رو کرد، شمس تبریزی بود. /  / سال ۲۰۱۶ ایران و ترکیه با هم از یونسکو خواستن مثنوی میراث مشترک دو کشور ثبت بشه و افغانستان اعتراض کرد. /  / به نظر تو مولانا مال کدوم کشوره؟ کامنت کن. /  / برای سفر به قونیه و استانبول، به بخش پاسخگویی استانبول سیتی پیام بدید؛ لینکش تو بیو پیجه. /  / استانبول سیتی | از ۲۰۱۷ کنار ایرانی‌های ترکیه، همه‌ی اطلاعات مفید شهر استانبول. /  / #مولانا #مثنوی #شمس_تبریزی #قونیه #استانبول⁩",
     "type": "ریلز"
    }
   ],
   "errors": {
-   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AMWBRYVVT"
+   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AN-shhIqh"
   }
  },
  "photos_used": [
@@ -987,7 +987,7 @@
   "1iHN-Fol0bJGydhniqGZj6HA274e52CF2": "2026-12-28T08:54+03:00",
   "1VgUzUv6mCax8aqOjN4ufCUPvGP1GfgZO": "2026-12-03T12:53+03:00",
   "1HPQ3lMMMDD0D8S8j378M49ti6LQyoIL9": "2026-11-29T22:53+03:00",
-  "15HXBt6oj1huF1f-M3RRD5dXBpvhi_PUd": "2026-11-30T08:52+03:00",
+  "15HXBt6oj1huF1f-M3RRD5dXBpvhi_PUd": "2026-12-29T08:53+03:00",
   "1nPlCidBdtOolOGUweX_xoB7LmgvL9H96": "2026-11-30T22:53+03:00",
   "1b-xLoFWWqZoCno5J3cET1QA1yMgkf8j3": "2026-12-01T08:53+03:00",
   "1XlBt5DiSvTEjV01-5MGJ3C9jG_DXWRev": "2026-12-01T08:53+03:00",
@@ -4690,7 +4690,7 @@
   "17949271758379406",
   "18121675532004567"
  ],
- "s1_g": 51,
+ "s1_g": 52,
  "s10_g": 51,
  "reply_error": {
   "at": "2026-12-22T12:57+03:00",
