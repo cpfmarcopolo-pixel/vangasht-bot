@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-24T13:41+03:00",
-   "slot": "p1",
-   "item": "tour:van.gasht.turkiye_b206d3e9339e4c8abaa9b0",
-   "media": "18068951987552189"
-  },
-  {
    "at": "2026-12-24T14:30+03:00",
    "slot": "s5",
    "item": "s5:شب روی آب چراغونه ✨",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:تو وان، هتل یا سوئیت؟",
    "media": "18113963483211910"
+  },
+  {
+   "at": "2026-12-29T13:44+03:00",
+   "slot": "p1",
+   "item": "tour:celikogluelif_e0dc59e4e99c44df84d452fa43",
+   "media": "17993357517121115"
   }
  ],
  "media_done": [
@@ -1111,7 +1111,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "ویدیوی یک گشت وان گشت؛ هماهنگی کامل به ف",
    "رانندگی کنار ساحل زیر آسمان نیمه‌ابری، ا",
    "ویدیوی نمای هوایی جزیرهٔ چارپاناک در دری",
    "ویدیوی تور آبشار مرادیه وان؛ آبشار پرآب ",
@@ -1130,7 +1129,8 @@
    "ساحل سنگریزه‌ای اینکوی در گواش، آب فیروز",
    "تور آبشار مرادیه: آبشار پهن روی رود بندی",
    "ویدیوی جزیرهٔ چارپاناک در دریاچهٔ وان: ل",
-   "ویدیوی گشت با وان‌گشت؛ سفر بدون دغدغه، ه"
+   "ویدیوی گشت با وان‌گشت؛ سفر بدون دغدغه، ه",
+   "بازار روس‌ها (Rus Pazarı) در وان؛ خرید ظ"
   ]
  },
  "s4_i": 10,
@@ -4759,7 +4759,7 @@
   "1K0ww_AS88b6f0G_2c0RRdETHx7pmn_dT": "2026-12-27T19:38+03:00",
   "1UN6Ow1TsbZhvqltFGDKkeHNbAcd2hpHO": "2026-12-28T13:38+03:00",
   "1DI7jPZdXOQGrlleaMk_BVolOUXuTglSE": "2026-12-28T19:38+03:00",
-  "1soe592POsPjSE537yXJDoqtfePwePvnE": "2026-12-12T19:38+03:00",
+  "1soe592POsPjSE537yXJDoqtfePwePvnE": "2026-12-29T13:39+03:00",
   "1pMbsfI5K8ykPObWc6mMTzmdGUBVJlD6x": "2026-12-13T13:38+03:00",
   "1F0unFx3_PHsit-8VqvB7XL0wufhQRnm4": "2026-12-13T19:38+03:00",
   "1_4HkGc9K_zNiBqCg1QmzAUFtsy9sMPgw": "2026-12-14T13:38+03:00",
@@ -4774,7 +4774,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-28T19:38+03:00",
+  "at": "2026-12-29T13:39+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4813,7 +4813,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "vandan.kareler_6139b8441f8b4f62a02b3faaab5431b2.mp4"
+  "chosen": "celikogluelif_e0dc59e4e99c44df84d452fa43d1a498.mp4"
  },
  "error_history": [
   {
