@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-24T19:40+03:00",
-   "slot": "p2",
-   "item": "tour:van_omrumun_milad_65_f4d6e4c8f6124b57a8e",
-   "media": "18106242359488440"
-  },
-  {
    "at": "2026-12-24T20:57+03:00",
    "slot": "s9",
    "item": "todayposts",
@@ -361,6 +355,12 @@
    "slot": "s8",
    "item": "s8:آبالی؛ برفِ بالای دریاچه ❄️",
    "media": "17975693763236907"
+  },
+  {
+   "at": "2026-12-29T19:44+03:00",
+   "slot": "p2",
+   "item": "tour:vanguzellleri_787787d7a81940eda1683ea6e2",
+   "media": "18151263136594066"
   }
  ],
  "media_done": [
@@ -865,7 +865,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-29T12:53+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-28T20:53+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-29T19:38+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-29T11:54+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-29T17:24+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
@@ -1111,7 +1111,6 @@
    "استوری شب بخیر شنبه ۱۶ آبان (شب‌های پایی"
   ],
   "post": [
-   "رانندگی کنار ساحل زیر آسمان نیمه‌ابری، ا",
    "ویدیوی نمای هوایی جزیرهٔ چارپاناک در دری",
    "ویدیوی تور آبشار مرادیه وان؛ آبشار پرآب ",
    "ویدیوی یک گشت وان‌گشت؛ دعوت به رزرو و هم",
@@ -1130,7 +1129,8 @@
    "تور آبشار مرادیه: آبشار پهن روی رود بندی",
    "ویدیوی جزیرهٔ چارپاناک در دریاچهٔ وان: ل",
    "ویدیوی گشت با وان‌گشت؛ سفر بدون دغدغه، ه",
-   "بازار روس‌ها (Rus Pazarı) در وان؛ خرید ظ"
+   "بازار روس‌ها (Rus Pazarı) در وان؛ خرید ظ",
+   "مجسمهٔ ماهی اینجی کفالی در ساحل دریاچهٔ "
   ]
  },
  "s4_i": 10,
@@ -4760,7 +4760,7 @@
   "1UN6Ow1TsbZhvqltFGDKkeHNbAcd2hpHO": "2026-12-28T13:38+03:00",
   "1DI7jPZdXOQGrlleaMk_BVolOUXuTglSE": "2026-12-28T19:38+03:00",
   "1soe592POsPjSE537yXJDoqtfePwePvnE": "2026-12-29T13:39+03:00",
-  "1pMbsfI5K8ykPObWc6mMTzmdGUBVJlD6x": "2026-12-13T13:38+03:00",
+  "1pMbsfI5K8ykPObWc6mMTzmdGUBVJlD6x": "2026-12-29T19:38+03:00",
   "1F0unFx3_PHsit-8VqvB7XL0wufhQRnm4": "2026-12-13T19:38+03:00",
   "1_4HkGc9K_zNiBqCg1QmzAUFtsy9sMPgw": "2026-12-14T13:38+03:00",
   "1_7vOZUqThy84BPeLJQrp8l-741pQ7EJL": "2026-12-14T19:38+03:00",
@@ -4774,7 +4774,7 @@
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2026-12-29T13:39+03:00",
+  "at": "2026-12-29T19:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4813,7 +4813,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "celikogluelif_e0dc59e4e99c44df84d452fa43d1a498.mp4"
+  "chosen": "vanguzellleri_787787d7a81940eda1683ea6e2f34628.mp4"
  },
  "error_history": [
   {
