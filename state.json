@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-25T17:25+03:00",
-   "slot": "s7",
-   "item": "vlog",
-   "media": "18245549380317499"
-  },
-  {
    "at": "2026-12-25T18:59+03:00",
    "slot": "s8",
    "item": "s8:قلعهٔ هوشاپ، بر فراز صخره 🏰",
@@ -361,6 +355,12 @@
    "slot": "s6",
    "item": "s6:صبحانهٔ وان؛ یک سفرهٔ کامل ☕",
    "media": "18024690791970602"
+  },
+  {
+   "at": "2026-12-30T17:25+03:00",
+   "slot": "s7",
+   "item": "vlog",
+   "media": "18216276097368127"
   }
  ],
  "media_done": [
@@ -832,46 +832,46 @@
   "d:1ChOqaQQm9aye-XQXpWj6sjIPTt2eOQCf": 3,
   "d:1PwyGW0A9pHZqxBj5bcp-317FHYj6Zj2m": 3,
   "d:1RjBdtgcKLJWFG5aPgucx8rs-7s2O2VIM": 3,
-  "d:1Pxhw96lYrCoHCg7BJ1NVgULEwf_9pKpz": 4,
-  "d:1EOTgLRm4q0ZKamqOP30yiMbMOy4Dhuoh": 4,
-  "d:15j8f8amnY6JBCIhjr9njc2Go5vmxF8Ge": 4,
-  "d:1G3obhxSwt3RvQ0IUbCaIQlUmvz9KR-fK": 4,
-  "d:14yG4ggOUbXRCFA3xIuQpP3Ogy1rEf93q": 4,
-  "d:1wqdHeCYlVLVNznss3wMW0ykIdC-h2vdV": 4,
-  "d:1OAygTKtho1IYd-pUh4XP1J1a6MPFc8ns": 4,
-  "d:12q0IYx3-bVXxJX5aa15Cx6RuISRTepIG": 4
+  "d:1Pxhw96lYrCoHCg7BJ1NVgULEwf_9pKpz": 5,
+  "d:1EOTgLRm4q0ZKamqOP30yiMbMOy4Dhuoh": 5,
+  "d:15j8f8amnY6JBCIhjr9njc2Go5vmxF8Ge": 5,
+  "d:1G3obhxSwt3RvQ0IUbCaIQlUmvz9KR-fK": 5,
+  "d:14yG4ggOUbXRCFA3xIuQpP3Ogy1rEf93q": 5,
+  "d:1wqdHeCYlVLVNznss3wMW0ykIdC-h2vdV": 5,
+  "d:1OAygTKtho1IYd-pUh4XP1J1a6MPFc8ns": 5,
+  "d:12q0IYx3-bVXxJX5aa15Cx6RuISRTepIG": 5
  },
  "pexels_used": [
+  "x4730",
   "x273476",
-  "x173358",
-  "x2576",
+  "x119190",
+  "x381054",
+  "x140186",
   "x156103",
-  "x267036",
-  "x118768",
-  "x34971",
-  "x71747",
+  "x173358",
   "x25",
-  "x7262",
-  "x67201",
-  "x222349",
-  "x11284",
-  "x371424",
-  "x170912",
+  "x118768",
   "x84906",
   "x236256",
-  "x381054",
+  "x7262",
   "x149938",
+  "x267036",
   "x50622",
-  "x4730",
+  "x371424",
+  "x2576",
+  "x71747",
+  "x222349",
+  "x34971",
+  "x31550",
+  "x170912",
   "x79899",
-  "x119190",
-  "x140186",
-  "x31550"
+  "x67201",
+  "x11284"
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-30T08:53+03:00",
   "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-30T12:56+03:00",
-  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-29T20:53+03:00",
+  "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-30T17:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-30T11:54+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
   "r_1l3THmi6GjqfKpjoZlRy25On7rsx6vdso": "2026-11-04T10:50+03:00"
@@ -1008,7 +1008,7 @@
   "1oK9PPUvJsLySVuI1oz7dVi5vLULVYxmO": "2026-12-26T22:53+03:00",
   "1WEhCWrr5pqu6ylK6LPDDOfn_8NfD6wG6": "2026-12-28T18:53+03:00"
  },
- "vlog_i": 10,
+ "vlog_i": 3,
  "card_log": {
   "s1": [
    "صبح بخیر چهارشنبه؛ پیشنهاد صبحانهٔ وانی",
