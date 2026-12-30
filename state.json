@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-25T12:58+03:00",
-   "slot": "s4",
-   "item": "s4:سفر به وان، بی‌دغدغه",
-   "media": "18148254655721566"
-  },
-  {
    "at": "2026-12-25T13:40+03:00",
    "slot": "p1",
    "item": "tour:van_omrumun_milad_65_ecb42788e3e44067a56",
@@ -361,6 +355,12 @@
    "slot": "s3",
    "item": "vlog",
    "media": "18395482336224848"
+  },
+  {
+   "at": "2026-12-30T12:59+03:00",
+   "slot": "s4",
+   "item": "s4:آکدامار، قصه‌ای وسط آبی ⛵",
+   "media": "18109782563526081"
   }
  ],
  "media_done": [
@@ -662,7 +662,8 @@
   "File:Akdamar Island Snowshoe Hare.jpg",
   "File:Panorama of Akdamar Island with 10th-Century Akdamar Church (Akdamar Kilisesi) - Lake Van - Turkey (5796238655).jpg",
   "File:Aghtamar Island, view from Arter Island, Lake Van - panoramio.jpg",
-  "File:Çadır Dağı seen from the island of Akdamar in lake Van.jpg"
+  "File:Çadır Dağı seen from the island of Akdamar in lake Van.jpg",
+  "File:Van Edremit.jpg"
  ],
  "last_error": {
   "at": "2026-12-14T08:55+03:00",
@@ -869,7 +870,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-30T08:53+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-29T19:38+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-30T12:56+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-29T20:53+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2026-12-30T11:54+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
@@ -1018,7 +1019,6 @@
    "شروع هفته؛ پیشنهاد دیدن شهر از بالای قلع"
   ],
   "s4": [
-   "راهنمای جیبی سفر به وان؛ دیدنی، خرید، غذ",
    "معرفی جاذبه‌ها و تورهای گردشگری وان در س",
    "راهنمای کامل سفر به وان ترکیه برای ایران",
    "خرید در وان: خیابان‌ها و مراکز خرید",
@@ -1037,7 +1037,8 @@
    "خرید در وان: مراکز خرید و خیابان‌های خری",
    "تبدیل تومان به لیر در وان: راهنمای صرافی",
    "بهترین زمان سفر به وان و جاهای دیدنی",
-   "اقامت در وان: هتل بگیریم یا سوئیت؟"
+   "اقامت در وان: هتل بگیریم یا سوئیت؟",
+   "جزیرهٔ آکدامار: راهنمای قایق، بلیت و بهت"
   ],
   "s5": [
    "تور آبشار مرادیه؛ پهنای آبشار روی رود بن",
@@ -1137,7 +1138,7 @@
    "مجسمهٔ ماهی اینجی کفالی در ساحل دریاچهٔ "
   ]
  },
- "s4_i": 10,
+ "s4_i": 11,
  "s5_i": 3,
  "s8_i": 8,
  "clip_info": {
