@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-26T15:55+03:00",
-   "slot": "s6",
-   "item": "s6:دریاچه‌ای که آبش سودایی‌ست",
-   "media": "17962188993323870"
-  },
-  {
    "at": "2026-12-26T17:25+03:00",
    "slot": "s7",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s5",
    "item": "s5:آبشار مرادیه، از بالا 🌊",
    "media": "18131265970682168"
+  },
+  {
+   "at": "2026-12-31T15:55+03:00",
+   "slot": "s6",
+   "item": "s6:این یا اون؟",
+   "media": "18037036769916638"
   }
  ],
  "media_done": [
@@ -946,7 +946,7 @@
   "1VZRypfqab_B2w-YW9rYKKRMtDhv93qLV": "2026-12-24T18:53+03:00",
   "1ffac4Km2vLb-jMiaCy-QVrGpbOYmW8Zf": "2026-12-13T22:53+03:00",
   "1UteFg3L9sQaUETQjnTt6Yxkm1zGkwaQv": "2026-12-11T08:53+03:00",
-  "1pBeuy6_ZMonVRDn0mB7PscSPFZ6ALJlS": "2026-12-19T15:53+03:00",
+  "1pBeuy6_ZMonVRDn0mB7PscSPFZ6ALJlS": "2026-12-31T15:53+03:00",
   "1aSAL6v2hX5ZK-5XQLO9OXxmbeRQ7i9jq": "2026-12-25T18:53+03:00",
   "1IM8F1t-HPmG9v8vpGsYXxWAScZ_Fggr9": "2026-12-14T22:53+03:00",
   "1QzZho0lf0FzeZNSJRP8O692VbUzZ1dGY": "2026-12-12T08:53+03:00",
