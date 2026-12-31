@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-26T18:56+03:00",
-   "slot": "s8",
-   "item": "s8:گربه‌های چشم‌رنگیِ وان 🐾",
-   "media": "18150831907540637"
-  },
-  {
    "at": "2026-12-26T19:40+03:00",
    "slot": "p2",
    "item": "tour:van_omrumun_milad_65_276d2d8b066f4a71a2f",
@@ -361,6 +355,12 @@
    "slot": "s7",
    "item": "vlog",
    "media": "17972658648238456"
+  },
+  {
+   "at": "2026-12-31T19:00+03:00",
+   "slot": "s8",
+   "item": "s8:ساحل ادرمیت",
+   "media": "18424870657084588"
   }
  ],
  "media_done": [
@@ -967,7 +967,7 @@
   "1eyfS_uYEJXqjH70ntQDZpcSjqXpK18Qx": "2026-12-30T18:53+03:00",
   "1yT1fPUG-P7dPl8slZHLKMAUEGqX3_m-e": "2026-12-18T22:53+03:00",
   "1BwIXCTLQP9BVbHvW1o6Ajw30jaTHz3UK": "2026-12-16T08:53+03:00",
-  "1kO5xNn3ByJTVmsO-5e1UQCQc2UfAKUdZ": "2026-12-16T18:53+03:00",
+  "1kO5xNn3ByJTVmsO-5e1UQCQc2UfAKUdZ": "2026-12-31T18:53+03:00",
   "1X2ZSiF1qFkRykwkkT2XGjOAwC4ZB-ZY7": "2026-12-18T22:53+03:00",
   "1_B8WogBjKsHa_a9G_eTuT9CN-kLJAvfd": "2026-12-18T22:53+03:00",
   "1_k37EJfm8n8bIBr_m8X20Iv87XbiRpWy": "2026-12-17T08:53+03:00",
@@ -1140,7 +1140,7 @@
  },
  "s4_i": 12,
  "s5_i": 5,
- "s8_i": 9,
+ "s8_i": 10,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
    "text": "",
