@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-27T15:56+03:00",
-   "slot": "s6",
-   "item": "s6:کیا دلتنگ بهار تپه‌ان؟ 🌷",
-   "media": "18105375770682679"
-  },
-  {
    "at": "2026-12-27T17:25+03:00",
    "slot": "s7",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s5",
    "item": "s5:تور آبشار مرادیه",
    "media": "18139849447670844"
+  },
+  {
+   "at": "2027-01-01T15:55+03:00",
+   "slot": "s6",
+   "item": "s6:کیا دوست دارن این روزا وان باشن؟ 🙋",
+   "media": "18207780715382262"
   }
  ],
  "media_done": [
@@ -952,8 +952,8 @@
   "1IM8F1t-HPmG9v8vpGsYXxWAScZ_Fggr9": "2026-12-14T22:53+03:00",
   "1QzZho0lf0FzeZNSJRP8O692VbUzZ1dGY": "2026-12-12T08:53+03:00",
   "1ijx7vQykVkWaSYbzq7KCoWQ-U-YCPINQ": "2026-12-12T08:53+03:00",
-  "1SBvTS4RHQzAIe0Zh4IMvKtd6om5uc3G0": "2026-12-20T15:55+03:00",
-  "1GXYJQrZXpv1yodSQBkhv7by5x0peCRNu": "2026-12-20T15:55+03:00",
+  "1SBvTS4RHQzAIe0Zh4IMvKtd6om5uc3G0": "2027-01-01T15:53+03:00",
+  "1GXYJQrZXpv1yodSQBkhv7by5x0peCRNu": "2027-01-01T15:53+03:00",
   "1FXt9lbzHEVYfudpg0QOjwZ7_MLakUklM": "2026-12-26T18:53+03:00",
   "1YO4NDbC8pHROirCjXj-gmXGHze_lafqC": "2026-12-15T22:53+03:00",
   "1JsfkqlOpP95SN4VUxZfddkFKwVMr3vU-": "2026-12-13T08:53+03:00",
