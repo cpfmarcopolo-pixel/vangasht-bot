@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-27T18:58+03:00",
-   "slot": "s8",
-   "item": "s8:خیابان صبحانه، صبحِ دل‌خواه ☕",
-   "media": "18137402648504576"
-  },
-  {
    "at": "2026-12-27T19:41+03:00",
    "slot": "p2",
    "item": "tour:van_omrumun_milad_65_e9a0bd10e833496eb9d",
@@ -361,6 +355,12 @@
    "slot": "s7",
    "item": "vlog",
    "media": "18116674364349697"
+  },
+  {
+   "at": "2027-01-01T18:57+03:00",
+   "slot": "s8",
+   "item": "s8:Van'da Kadınlara Özel Hamam 🧖‍♀️🫧",
+   "media": "17922662394560082"
   }
  ],
  "media_done": [
@@ -973,7 +973,7 @@
   "1_B8WogBjKsHa_a9G_eTuT9CN-kLJAvfd": "2026-12-18T22:53+03:00",
   "1_k37EJfm8n8bIBr_m8X20Iv87XbiRpWy": "2026-12-17T08:53+03:00",
   "1_tJmlHtsBCVEk7aE1wISAFsyoMubFEXA": "2026-11-22T12:52+03:00",
-  "1XeSaSq1TP4XMwZGFozQWilX4LIlAeWK8": "2026-12-17T18:53+03:00",
+  "1XeSaSq1TP4XMwZGFozQWilX4LIlAeWK8": "2027-01-01T18:53+03:00",
   "1xc74OJNApbE5fqZrkfiw3OHdshVlePei": "2026-12-19T22:53+03:00",
   "1XBt5JsIzL4E_KDoqqa3KTmkjlJA84OQ7": "2026-12-18T08:53+03:00",
   "1divJRPmZlrXkIgT9njRHgbkuoUcRaBcr": "2026-12-20T22:53+03:00",
@@ -1141,7 +1141,7 @@
  },
  "s4_i": 13,
  "s5_i": 3,
- "s8_i": 10,
+ "s8_i": 11,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
    "text": "",
