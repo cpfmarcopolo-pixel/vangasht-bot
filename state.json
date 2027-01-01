@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-27T12:57+03:00",
-   "slot": "s4",
-   "item": "s4:لیرتو با خیال راحت بگیر",
-   "media": "18131150731934850"
-  },
-  {
    "at": "2026-12-27T13:42+03:00",
    "slot": "p1",
    "item": "tour:van_omrumun_milad_65_a48f05c5415c4cb8b31",
@@ -361,6 +355,12 @@
    "slot": "s3",
    "item": "vlog",
    "media": "18108345566532197"
+  },
+  {
+   "at": "2027-01-01T12:58+03:00",
+   "slot": "s4",
+   "item": "s4:دیسکوهای وان ترکیه: قوانین، قیمت ورودی و",
+   "media": "18098417990351344"
   }
  ],
  "media_done": [
@@ -663,7 +663,8 @@
   "File:Panorama of Akdamar Island with 10th-Century Akdamar Church (Akdamar Kilisesi) - Lake Van - Turkey (5796238655).jpg",
   "File:Aghtamar Island, view from Arter Island, Lake Van - panoramio.jpg",
   "File:Çadır Dağı seen from the island of Akdamar in lake Van.jpg",
-  "File:Van Edremit.jpg"
+  "File:Van Edremit.jpg",
+  "File:Gevaş, isola di akdamar, 03.jpg"
  ],
  "last_error": {
   "at": "2026-12-14T08:55+03:00",
@@ -870,7 +871,7 @@
  ],
  "music_last": {
   "1DZTJ4ef0yYVG2xdl3IlbrnmWhvTIImvs": "2026-12-31T20:53+03:00",
-  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2026-12-31T12:54+03:00",
+  "1dkR0sggYnJv6PAPhkKiPNI1Qbu5nbVwi": "2027-01-01T12:54+03:00",
   "1fp4Ah5iQfFhH9Wv8srgJdSKSlru0RDHO": "2026-12-31T17:23+03:00",
   "1QUXCTr3hAjvM090ZbkBDmL190dxM9yXG": "2027-01-01T11:58+03:00",
   "r_16OqrXYzWRF5c20HNKbjBoWNaa_6pT9tp": "2026-11-04T00:15+03:00",
@@ -1138,7 +1139,7 @@
    "ویدیوی گشت با وان‌گشت؛ هماهنگی فارسی و ب"
   ]
  },
- "s4_i": 12,
+ "s4_i": 13,
  "s5_i": 5,
  "s8_i": 10,
  "clip_info": {
