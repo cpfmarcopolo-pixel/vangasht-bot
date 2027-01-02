@@ -3,12 +3,6 @@
  "story": 2,
  "log": [
   {
-   "at": "2026-12-28T15:59+03:00",
-   "slot": "s6",
-   "item": "s6:اولین قابت تو آکدامار؟",
-   "media": "18173776900488544"
-  },
-  {
    "at": "2026-12-28T17:26+03:00",
    "slot": "s7",
    "item": "vlog",
@@ -361,6 +355,12 @@
    "slot": "s5",
    "item": "s5:توری که به این ویدیو می‌خورد",
    "media": "17943295791202743"
+  },
+  {
+   "at": "2027-01-02T15:56+03:00",
+   "slot": "s6",
+   "item": "s6:این یا اون؟",
+   "media": "18115912507902606"
   }
  ],
  "media_done": [
@@ -885,7 +885,7 @@
   "1spub-PVCRgyWNIOKtUQKy8ekCyu8BTpp": "2026-12-03T22:53+03:00",
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": "2026-12-30T08:53+03:00",
   "1i-gDjubpjs_pZodC-V1PWWBqmgaAqgf4": "2026-12-24T14:23+03:00",
-  "1vb6bRaRQ2BChS41iAPHAhyaRWtEfP-kA": "2026-12-21T15:53+03:00",
+  "1vb6bRaRQ2BChS41iAPHAhyaRWtEfP-kA": "2027-01-02T15:54+03:00",
   "1U1ZO1_RPVlMbxTxTT4UgwViB9lg5-YvT": "2026-12-18T18:53+03:00",
   "1T7kkhCbRPAkU3hkd4BZcudSUVKQgF9Ei": "2026-12-03T22:53+03:00",
   "1nbObj54zW3Uk_pyTcAD8fzF6VmoXf9PK": "2026-12-31T08:54+03:00",
