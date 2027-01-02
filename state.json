@@ -3,12 +3,6 @@
  "story": 2,
  "log": [
   {
-   "at": "2026-12-28T18:55+03:00",
-   "slot": "s8",
-   "item": "s8:مرادیه، وقتی آب یخ می‌بنده ❄️",
-   "media": "18003257370059647"
-  },
-  {
    "at": "2026-12-28T19:43+03:00",
    "slot": "p2",
    "item": "tour:vandan.kareler_6139b8441f8b4f62a02b3faaa",
@@ -361,6 +355,12 @@
    "slot": "s7",
    "item": "vlog",
    "media": "18029115797716010"
+  },
+  {
+   "at": "2027-01-02T19:00+03:00",
+   "slot": "s8",
+   "item": "s8:آبشار مرادیه",
+   "media": "18120354593118400"
   }
  ],
  "media_done": [
@@ -886,7 +886,7 @@
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": "2026-12-30T08:53+03:00",
   "1i-gDjubpjs_pZodC-V1PWWBqmgaAqgf4": "2026-12-24T14:23+03:00",
   "1vb6bRaRQ2BChS41iAPHAhyaRWtEfP-kA": "2027-01-02T15:54+03:00",
-  "1U1ZO1_RPVlMbxTxTT4UgwViB9lg5-YvT": "2026-12-18T18:53+03:00",
+  "1U1ZO1_RPVlMbxTxTT4UgwViB9lg5-YvT": "2027-01-02T18:54+03:00",
   "1T7kkhCbRPAkU3hkd4BZcudSUVKQgF9Ei": "2026-12-03T22:53+03:00",
   "1nbObj54zW3Uk_pyTcAD8fzF6VmoXf9PK": "2026-12-31T08:54+03:00",
   "1xxSw_v73UWHsKmVlYum4Uynd34GsMyQO": "2026-12-25T14:23+03:00",
@@ -1141,7 +1141,7 @@
  },
  "s4_i": 4,
  "s5_i": 1,
- "s8_i": 11,
+ "s8_i": 3,
  "clip_info": {
   "1eww9Vvjb_m9JhLIMFLFn8JtiDB8nLddz": {
    "text": "",
