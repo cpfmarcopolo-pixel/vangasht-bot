@@ -3,12 +3,6 @@
  "story": 1,
  "log": [
   {
-   "at": "2026-12-28T08:56+03:00",
-   "slot": "s1",
-   "item": "s1:صبحتون قشنگ",
-   "media": "18130987084907535"
-  },
-  {
    "at": "2026-12-28T11:06+03:00",
    "slot": "s2",
    "item": "rates",
@@ -361,6 +355,12 @@
    "slot": "s10",
    "item": "s10:شبتون بخیر",
    "media": "18426072073084810"
+  },
+  {
+   "at": "2027-01-02T08:57+03:00",
+   "slot": "s1",
+   "item": "s1:صبح بخیر",
+   "media": "18111319943527470"
   }
  ],
  "media_done": [
@@ -494,7 +494,7 @@
   }
  ],
  "inspo": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "own": [
    {
     "user": null,
@@ -528,50 +528,50 @@
   "others": [
    {
     "user": "delfan_turizm",
-    "likes": 94130,
+    "likes": 94127,
     "comments": 3277,
     "caption": "#دلفان_توریزم #وان_ترکیه #توروان #فستیوال_رنگ #توربام",
     "type": "ریلز"
    },
    {
     "user": "istanbull.city",
-    "likes": 47197,
-    "comments": 2960,
+    "likes": 51696,
+    "comments": 3350,
     "caption": "🚨 بازداشت ۳۱ ایرانی در کارگاه غیرقانونی تولید سیگار در ترکیه! /  / نیروهای ژاندارمری ترکیه در استان آدانا، طی عملیاتی در یک کارگاه غیرقانونی تولید و بسته‌بندی سیگار، ۳۱ تبعه ایران و یک تبعه چین را بازداشت کردند. /  / اما نکته‌ای که بارها به شما گفته‌ام: /  / گول ویدیوهای فضای مجازی را نخورید که می‌گویند به ترکیه آمده‌اند، با فلان حقوق کار پیدا کرده‌اند و درآمد بالایی دارند. پشت هر وعده درآمدی، لزوماً یک فرصت شغلی قانونی وجود ندارد! /  / ما نمی‌گوییم مهاجرت نکنید؛ اتفاقاً مهاجرت می‌تواند فرصت خوبی برای ساختن آینده‌ای بهتر باشد، اما مهاجرت درست، آگاهانه، قانونی و از مسیر خودش. /  / قبل از مهاجرت تحقیق کنید، قوانین کشور مقصد را بشناسید و بدون بررسی، هر پیشنهاد کاری را قبول نکنید. /  / هیچ درآمدی ارزش به خطر انداختن آینده‌تان، بازداشت و احتمال اخراج از کشور را ندارد. /  / مهاجرت باید شروع یک زندگی بهتر باشد، نه آغاز مشکلات جدید! /  / این ویدیو را برای کسانی بفرستید که قصد مهاجرت و کار در ترکیه را دارند؛ شاید از یک تصمیم اشتباه جلوگیری کنید. /  / #استانبول_سیتی #ترکیه #مهاجرت #کار_در_ترکیه #مهاجرت_قانونی",
     "type": "ریلز"
    },
    {
     "user": "setare_van65",
-    "likes": 6267,
+    "likes": 6266,
     "comments": 1321,
     "caption": "سوئیت سه خواب مناسب تعداد بالا قیمت مناسب  / امکانات: مرکز شهر وای فای و آسانسور ✅  / حوله و شامپو ،ماشین لباس شویی،احاق گاز ،تلویزیون ،سرویس بهداشتی ایرانی .فرنگی سیار.✅ پنکه دارد ✅ صبحانه ندارد ❌  /  / آدرس سمت بشیول.. با جمهوریت مرکز خرید هفت دقیقه پیاده روی /  / #سوئیت_مبله #ارزان_قیمت #ترکیه #قیمت_مناسب #هتل_آپارتمان",
     "type": "ریلز"
    },
    {
     "user": "istanbull.city",
-    "likes": 3675,
-    "comments": 603,
+    "likes": 3748,
+    "comments": 606,
     "caption": "🚑 سیستم درمان ایران و ترکیه بهتره یا اروپا؟ /  / به نظر من، یکی از برتری‌های ایران و ترکیه نسبت به اروپا، دسترسی سریع‌تر به خدمات درمانیه! 🇮🇷🇹🇷 /  / توی بعضی کشورهای اروپایی، تا وضعیتت اورژانسی تشخیص داده نشه، آمبولانس اعزام نمی‌کنن و برای ویزیت پزشک هم ممکنه مدت زیادی منتظر بمونی. / من شخصاً سیستم درمان ایران و ترکیه رو بیشتر می‌پسندم. 👏 / 💬 شما چه تجربه‌ای دارید؟ موافقید یا مخالف؟ /  / Healthcare in Europe has been a huge disappointment for me! / As a tourist in Europe, I experienced how difficult it can be to get medical help when you’re sick. / I’ve lived in Iran and Türkiye, where getting medical attention has been much easier and faster in my experience. / When someone is sick, they need care, attention, and support — not endless waiting or being told to manage on their own. / Healthcare should be there for people when they need it, not only when their condition becomes critical! / This is my personal experience, and I believe the system needs to do better. /  / #سیستم_درمان #زندگی_در_اروپا #زندگی_در_ترکیه #بیمارستان #اورژانس",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 2693,
+    "likes": 2731,
+    "comments": 749,
+    "caption": "اگه بگم نصف خوش‌صداهای چهارمحال و بختیاری از یه شهرن، باورتون می‌شه؟ 🤔🎤 / . / . / . / . / . / . / . / . / . / #وانان#شهر_وانان#بختیاری #چهارمحال_و_بختیاری #شهرکرد",
+    "type": "ریلز"
+   },
+   {
+    "user": "the_puneh",
+    "likes": 2717,
     "comments": 271,
     "caption": "بازم شوهره ناامیدش کرد🥲😂 / . / . / #طنزتلخ#شوچله#شب_یلدا#یلدا#بختیاری",
     "type": "ریلز"
    },
    {
     "user": "the_puneh",
-    "likes": 1798,
-    "comments": 553,
-    "caption": "اگه بگم نصف خوش‌صداهای چهارمحال و بختیاری از یه شهرن، باورتون می‌شه؟ 🤔🎤 / . / . / . / . / . / . / . / . / . / #وانان#شهر_وانان#بختیاری #چهارمحال_و_بختیاری #شهرکرد",
-    "type": "ریلز"
-   },
-   {
-    "user": "the_puneh",
-    "likes": 2302,
-    "comments": 313,
+    "likes": 2318,
+    "comments": 314,
     "caption": "کی بلده؟😆 / . / . / #اصطلاح_فارسونی#بختیاری#لر#بختیاریها#اصالت",
     "type": "ریلز"
    },
@@ -584,7 +584,7 @@
    }
   ],
   "errors": {
-   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AqNdd3cLq"
+   "sehirvanturizm": "Instagram API error 400 on 17841403083824538: {\"error\":{\"message\":\"Invalid user id\",\"code\":110,\"type\":\"OAuthException\",\"error_subcode\":2207013,\"is_transient\":false,\"error_user_msg\":\"The user with username: sehirvanturizm cannot be found.\",\"error_user_title\":\"Cannot find user\",\"fbtrace_id\":\"AojjE6ajt"
   }
  },
  "photos_used": [
@@ -898,7 +898,7 @@
   "1cFbuOWVaetKLwBJ4q5btcoEE50TfA1c9": "2026-12-26T14:23+03:00",
   "11YaI4p2ZI-qjNXQ4bXRuejBf-UFAXDKR": "2026-12-23T15:53+03:00",
   "1BTYvwOgAh6duGg1HaS0o2OwIN5pQA7PF": "2026-12-05T22:53+03:00",
-  "1k-KyiRf0yyVTGLj6UMbJZJWLchhJ6vcS": "2026-12-04T08:52+03:00",
+  "1k-KyiRf0yyVTGLj6UMbJZJWLchhJ6vcS": "2027-01-02T08:54+03:00",
   "1ngL9kAa5rvCydUIuQHjnvQOwNC1_dmiz": "2026-12-27T11:01+03:00",
   "1jaaCnvkMJZiQRnYkl5VMOJwE-V_lUjin": "2026-12-27T14:23+03:00",
   "1sjAcrPqOpPKqux_uRgpKOTk65efReAqB": "2026-12-24T15:53+03:00",
@@ -4714,7 +4714,7 @@
   "17949271758379406",
   "18121675532004567"
  ],
- "s1_g": 55,
+ "s1_g": 56,
  "s10_g": 55,
  "reply_error": {
   "at": "2026-12-31T14:26+03:00",
