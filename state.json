@@ -1,13 +1,7 @@
 {
- "post": 4,
+ "post": 5,
  "story": 2,
  "log": [
-  {
-   "at": "2026-12-28T13:40+03:00",
-   "slot": "p1",
-   "item": "tour:van_omrumun_milad_65_361b9c7e83d84f38a89",
-   "media": "18101042324155255"
-  },
   {
    "at": "2026-12-28T14:29+03:00",
    "slot": "s5",
@@ -361,6 +355,12 @@
    "slot": "s4",
    "item": "s4:راهنمای سفر به وان",
    "media": "17964200937017267"
+  },
+  {
+   "at": "2027-01-02T13:41+03:00",
+   "slot": "p1",
+   "item": "shopping",
+   "media": "17899568712433530"
   }
  ],
  "media_done": [
@@ -4787,14 +4787,14 @@
   "1Xy8SbkHxKMDj0fee7t1r4hjFnq0YVVD_": "2026-12-31T19:38+03:00",
   "1PSQD1At-fbQ-7AYSjlZ31YXjLnhJsdqY": "2027-01-01T13:38+03:00",
   "1u4e01ihl2jJjS7ytdKEUCGG00sJ2r2Wa": "2027-01-01T19:38+03:00",
-  "1_oaxLX6yTm3uzPi6O7r0j2F0b826gZ5p": "2026-12-16T19:38+03:00",
+  "1_oaxLX6yTm3uzPi6O7r0j2F0b826gZ5p": "2027-01-02T13:38+03:00",
   "16VIIe96YEBsOYRUiG2DYtJ6_g96YPnfz": "2026-12-17T13:38+03:00",
   "1YK1LPP2KzpOiT5J3hJoex2T6XZCGW9gV": "2026-12-17T19:45+03:00",
   "1wyjQzHbqmNGKPs2wmCjCnb0W-UW2uDA-": "2026-12-18T13:38+03:00",
   "1mUypHWiEe-7N1eA1TPF3RZl_gpSvksX6": "2026-12-18T19:38+03:00"
  },
  "post_debug": {
-  "at": "2027-01-01T19:38+03:00",
+  "at": "2027-01-02T13:38+03:00",
   "p_videos": [
    "van_omrumun_milad_65_548698e8fe6d48bab0e8d6911211bc02.mp4",
    "van.gasht.turkiye_5f536099e6ac4d069b15fe4975810bb5.mp4",
@@ -4833,7 +4833,7 @@
    "bsrklcdndr_47d6b48818eb4bd9a0d10d1cc16a0245.mp4",
    "vangasht-xerxes-film-voice.mp4"
   ],
-  "chosen": "edremit4.mp4"
+  "chosen": "Untitled"
  },
  "error_history": [
   {
@@ -4850,8 +4850,8 @@
   }
  ],
  "ai_error": {
-  "at": "2027-01-02T11:02",
-  "slot": "story",
-  "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CidEvQtqd7wBtxcRbhWRk\"}"
+  "at": "2027-01-02T13:38",
+  "slot": "post",
+  "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CidSpVjXUwZAbzXYd6jt3\"}"
  }
 }
