@@ -1,13 +1,7 @@
 {
  "post": 4,
- "story": 1,
+ "story": 2,
  "log": [
-  {
-   "at": "2026-12-28T11:06+03:00",
-   "slot": "s2",
-   "item": "rates",
-   "media": "18151681876574949"
-  },
   {
    "at": "2026-12-28T11:55+03:00",
    "slot": "s3",
@@ -361,6 +355,12 @@
    "slot": "s1",
    "item": "s1:صبح بخیر",
    "media": "18111319943527470"
+  },
+  {
+   "at": "2027-01-02T11:05+03:00",
+   "slot": "s2",
+   "item": "suite-week",
+   "media": "17975057553239623"
   }
  ],
  "media_done": [
@@ -4850,8 +4850,8 @@
   }
  ],
  "ai_error": {
-  "at": "2027-01-01T19:38",
-  "slot": "post",
-  "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cic2SqsLKRzVEgGkpN1WB\"}"
+  "at": "2027-01-02T11:02",
+  "slot": "story",
+  "error": "HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CidEvQtqd7wBtxcRbhWRk\"}"
  }
 }
